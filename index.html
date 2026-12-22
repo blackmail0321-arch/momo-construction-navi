@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.8.0｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.8.1｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -2813,7 +2813,40 @@ main:is(.expanded, :fullscreen) .lesson {
     
     
     
-  </head>
+  <style>.finder{margin:0 0 20px;position:relative}
+#quick{display:flex;align-items:center;background:white;border:2px solid #9ac1eb;padding:5px 7px 5px 15px;border-radius:18px;gap:5px;box-shadow:0 4px 14px #124a7c09}
+#quick:focus-within{border-color:#1269cc}
+#quick input{min-width:0;flex:1;border:none;background:white;box-shadow:none;font-size:17px;padding:8px}
+#quick span{font-size:0;color:#1b68ba}
+#quick span:before{content:"";display:block;width:15px;height:15px;border:2px solid;border-radius:50%}
+#quick span:after{content:"";display:block;width:9px;height:2px;background:currentColor;transform:translate(14px,-1px) rotate(45deg)}
+#quick button{min-width:42px;flex:none}
+#matches,#versions081,#fieldNote{background:white;padding:18px;border-radius:16px;margin:10px 0 20px;overflow-wrap:anywhere}
+.finder button,#versions081 button,.zoomer button,.zoom081{min-height:44px}
+.finder summary,#versions081 summary{cursor:pointer;color:#165da8;padding:12px 0;font-weight:bold}
+.finder button:not(.primary),.zoom081{color:#195897;background:#edf5fe;margin:3px}
+.fgrid,#versions081 dl,.phase{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px;margin:12px 0}
+.fgrid select{display:block;width:100%;min-width:0}
+#versions081 dl>div,.phase div,.watch{padding:12px;background:#edf6ff;border-radius:10px}
+#versions081 dd{margin:0;font-size:17px;font-weight:bold}
+.hit{display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid #deebf4;color:#173458;text-decoration:none}
+.hit strong{font-size:19px}.hit b,.phase b,.watch{color:#125fa6}
+.hit p{margin:5px 0}.hpic{flex:0 0 145px}.hpic svg{width:100%;height:auto}
+.hit:hover{background:#f5f9ff}
+.zoomer{border:0;border-radius:20px;width:min(94vw,1060px);max-height:92dvh;color:#193a58}
+.zoomer::backdrop{background:#0d243ab5}
+.zoomer .between{position:sticky;top:0;background:white;padding:5px;z-index:1}
+.zoomArt{overflow:auto}.zoomArt svg{display:block;width:100%;height:auto;min-width:680px;max-height:none}
+.zoom081{display:block;margin:6px auto}
+@media(max-width:620px){#quick{padding:3px 4px 3px 11px;gap:1px}#quick input{font-size:16px}#matches{padding:12px}.hit{display:block}.hpic{float:right;width:85px;margin-left:6px}.hit:after{content:"";display:block;clear:both}#quick button{padding:7px}.finder{margin-bottom:14px}}
+#versions081 dl{grid-template-columns:repeat(3,minmax(0,1fr));background:none;border:none;padding:0}
+#versions081 dt,#versions081 dd{background:transparent;padding:3px;border:none;line-height:1.4}
+#versions081 dt{font-size:15px;color:#455e78}
+#quick input:focus{outline:none}
+.hit em{font-style:normal;background:#fff1be}
+.matchLine{color:#405873;font-size:15px}
+@media(max-width:760px){#versions081 dl{grid-template-columns:repeat(2,minmax(0,1fr))}#versions081 dd{font-size:15px}#versions081 dl>div{padding:6px}#versions081{padding:12px}}
+</style></head>
   <body>
     <header></header>
     <main>教材を読み込んでいます…</main>
@@ -2829,7 +2862,7 @@ const pagesStorage=(()=>{
  };
 })();
 </script><script>const icons={"house": "  <path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" />\n  <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" />\n", "book-open": "  <path d=\"M12 5v16\" />\n  <path d=\"M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\" />\n", "library-big": "  <rect width=\"8\" height=\"18\" x=\"3\" y=\"3\" rx=\"1\" />\n  <path d=\"M7 3v18\" />\n  <path d=\"M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z\" />\n", "history": "  <path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" />\n  <path d=\"M3 3v5h5\" />\n  <path d=\"M12 7v5l4 2\" />\n", "bookmark": "  <path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\" />\n", "settings": "  <path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\" />\n  <circle cx=\"12\" cy=\"12\" r=\"3\" />\n", "search": "  <path d=\"m21 21-4.34-4.34\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />\n", "arrow-right": "  <path d=\"M5 12h14\" />\n  <path d=\"m12 5 7 7-7 7\" />\n", "chevron-right": "  <path d=\"m9 18 6-6-6-6\" />\n", "chevron-left": "  <path d=\"m15 18-6-6 6-6\" />\n", "play": "  <path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\" />\n", "pause": "  <rect x=\"14\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\" />\n  <rect x=\"5\" y=\"3\" width=\"5\" height=\"18\" rx=\"1\" />\n", "square": "  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n", "volume-2": "  <path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" />\n  <path d=\"M16 9a5 5 0 0 1 0 6\" />\n  <path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" />\n", "presentation": "  <path d=\"M2 3h20\" />\n  <path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\" />\n  <path d=\"m7 21 5-5 5 5\" />\n", "headphones": "  <path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" />\n", "book-open-text": "  <path d=\"M12 5v16\" />\n  <path d=\"M16 13h2\" />\n  <path d=\"M16 9h2\" />\n  <path d=\"M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z\" />\n  <path d=\"M6 13h2\" />\n  <path d=\"M6 9h2\" />\n", "panels-top-left": "  <rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  <path d=\"M3 9h18\" />\n  <path d=\"M9 21V9\" />\n", "clipboard-check": "  <rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" />\n  <path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" />\n  <path d=\"m9 14 2 2 4-4\" />\n", "menu": "  <path d=\"M4 5h16\" />\n  <path d=\"M4 12h16\" />\n  <path d=\"M4 19h16\" />\n", "x": "  <path d=\"M18 6 6 18\" />\n  <path d=\"m6 6 12 12\" />\n", "download": "  <path d=\"M12 15V3\" />\n  <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" />\n  <path d=\"m7 10 5 5 5-5\" />\n", "upload": "  <path d=\"M12 3v12\" />\n  <path d=\"m17 8-5-5-5 5\" />\n  <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" />\n", "star": "  <path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z\" />\n", "zap": "  <path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" />\n", "fan": "  <path d=\"M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618z\" />\n  <path d=\"M12 12v.01\" />\n", "building-2": "  <path d=\"M10 12h4\" />\n  <path d=\"M10 8h4\" />\n  <path d=\"M14 21v-3a2 2 0 0 0-4 0v3\" />\n  <path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\" />\n  <path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\" />\n", "check": "  <path d=\"M20 6 9 17l-5-5\" />\n", "circle-check": "  <circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"m16 9-5.5 5.5L8 12\" />\n", "paw-print": "  <circle cx=\"11\" cy=\"4\" r=\"2\" />\n  <circle cx=\"18\" cy=\"8\" r=\"2\" />\n  <circle cx=\"20\" cy=\"16\" r=\"2\" />\n  <path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z\" />\n", "hard-hat": "  <path d=\"M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5\" />\n  <path d=\"M14 6a6 6 0 0 1 6 6v3\" />\n  <path d=\"M4 15v-3a6 6 0 0 1 6-6\" />\n  <rect x=\"2\" y=\"15\" width=\"20\" height=\"4\" rx=\"1\" />\n", "layers": "  <path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\" />\n  <path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\" />\n  <path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\" />\n", "chart-no-axes-column": "  <path d=\"M5 21v-6\" />\n  <path d=\"M12 21V3\" />\n  <path d=\"M19 21V9\" />\n", "refresh-cw": "  <path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\" />\n  <path d=\"M21 3v5h-5\" />\n  <path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\" />\n  <path d=\"M8 16H3v5\" />\n", "rotate-ccw": "  <path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" />\n  <path d=\"M3 3v5h5\" />\n", "maximize": "  <path d=\"M8 3H5a2 2 0 0 0-2 2v3\" />\n  <path d=\"M21 8V5a2 2 0 0 0-2-2h-3\" />\n  <path d=\"M3 16v3a2 2 0 0 0 2 2h3\" />\n  <path d=\"M16 21h3a2 2 0 0 0 2-2v-3\" />\n", "expand": "  <path d=\"m15 15 6 6\" />\n  <path d=\"m15 9 6-6\" />\n  <path d=\"M21 16v5h-5\" />\n  <path d=\"M21 8V3h-5\" />\n  <path d=\"M3 16v5h5\" />\n  <path d=\"m3 21 6-6\" />\n  <path d=\"M3 8V3h5\" />\n  <path d=\"M9 9 3 3\" />\n", "map": "  <path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\" />\n  <path d=\"M15 5.764v15\" />\n  <path d=\"M9 3.236v15\" />\n", "file-text": "  <path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\" />\n  <path d=\"M14 2v5a1 1 0 0 0 1 1h5\" />\n  <path d=\"M10 9H8\" />\n  <path d=\"M16 13H8\" />\n  <path d=\"M16 17H8\" />\n", "blocks": "  <path d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\" />\n  <rect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\" />\n", "monitor-play": "  <path d=\"M15.033 9.44a.647.647 0 0 1 0 1.12l-4.065 2.352a.645.645 0 0 1-.968-.56V7.648a.645.645 0 0 1 .967-.56z\" />\n  <path d=\"M12 17v4\" />\n  <path d=\"M8 21h8\" />\n  <rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\" />\n", "list": "  <path d=\"M3 5h.01\" />\n  <path d=\"M3 12h.01\" />\n  <path d=\"M3 19h.01\" />\n  <path d=\"M8 5h13\" />\n  <path d=\"M8 12h13\" />\n  <path d=\"M8 19h13\" />\n", "filter": "  <path d=\"M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z\" />\n", "graduation-cap": "  <path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\" />\n  <path d=\"M22 10v6\" />\n  <path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\" />\n"}</script>
-<script>function fig(id, n = 5) {
+<script>function fig(id, n = 5) { if(find(id)?.labels && n!==4) return detail081(find(id));
   if (find(id)?.arena || find(id)?.hall || find(id)?.office)
     return arenaDetail(find(id), n === 5 ? 3 : n, "overview");
   const gray = "#b6c9da",
@@ -8260,7 +8293,7 @@ function arenaView(s, animate = false) {
     "</svg>"
   );
 }
-function arenaDetail(l, n = 3, purpose) {
+function arenaDetail(l, n = 3, purpose) { if(l.labels && n===5 && !purpose)return detail081(l);
   const bad = n === 4,
     c = bad ? "#d54232" : arenaOrange,
     k = l.id,
@@ -9801,7 +9834,7 @@ function atlasHome() {
       "<small>今日の建築知識</small><b>" + item.title + "</b>　" + item.summary,
     ) +
     '<div class="bar">' +
-    link("atlas/new", "新着教材 " + atlas().release.added.length) +
+    link("atlas/new", "前回追加 " + atlas().release.added.length) +
     link("atlas/updated", "更新教材 " + atlas().release.updated.length) +
     link("requests", "教材追加依頼") +
     link("releases", "更新・校閲") +
@@ -10281,13 +10314,13 @@ function releases() {
         btn("download(\'content\')", "全教材JSON", "download", "primary") +
         "</div><p>前版 " +
         r.previous +
-        " ・ 学校・アリーナ・ホール74教材。技術基準の変更情報は登録されていません。各教材末尾で照合先と条件をご確認ください。</p><p>" +
+        " ・ 4モデル100教材。技術基準の変更情報は登録されていません。各教材末尾で照合先と条件をご確認ください。</p><p>" +
         fieldLimit +
         "</p><p>本文・図版はアプリに同梱。用途別の補足は配信元から別に確認できます。クラウド定期収集は未稼働です。</p>" +
         supplementPanel(),
     ) +
     fieldCard(
-      "<h3>更新教材 ・ 庁舎の用途別補足</h3><div class='bar'>" +
+      "<h3>更新教材 ・ 図解と現場補足</h3><div class='bar'>" +
         r.updated
           .map((k) => link("lesson/" + k, find(k).title, "book-open"))
           .join("") +
@@ -10304,7 +10337,7 @@ function releases() {
           .join("") +
         "</details>",
     ) +
-    "<h3>新規教材</h3>" +
+    "<h3>前回追加の庁舎教材</h3>" +
     lessons
       .filter((l) => r.added.includes(l.id))
       .map((l) => row(l, "read"))
@@ -10336,7 +10369,7 @@ function validateNotes(pack) {
   return pack;
 }
 function applyNotes(pack) {
-  notesNow = pack;
+  Finder.invalidate(); notesNow = pack;
   for (const id of atlas().noteIds)
     atlas().lessons[id].supplement.arena = pack.notes[id];
 }
@@ -11597,7 +11630,7 @@ function reviewExport(i) {
       null,
       null,
       a.hallRelease.added,
-      a.hallDesign.items,null,null,null,null,a.release.added,[...a.release.added,...a.release.updated],
+      a.hallDesign.items,null,null,null,null,a.release.added,lessons.filter(l=>a.lessons[l.id].buildings.includes("office")).map(l=>l.id),
     ][i];
   const out = {
     appVersion: data.version,
@@ -11806,7 +11839,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.8.0</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.8.1</small></span>',
       null,
       "brand",
     ) +
@@ -11829,7 +11862,7 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.8.0　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.8.1　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
@@ -11888,6 +11921,7 @@ function render() {
   )
     catalog(route);
   else home();
+  enhance081(route,id,type,p);
   animateMomo(route === "home" ? 3 : route === "stars" ? 8 : 0);
   window.scrollTo(0, 0);
 }
@@ -12219,9 +12253,9 @@ function lesson() {
         "</p>"
       : "") +
     (mode==="read" && atlas().lessons[l.id].supplement.office ? "<h3>庁舎での補足</h3><p>"+safe(atlas().lessons[l.id].supplement.office)+"</p>":"") +
-    (mode==="read" && l.office ? officeInfo(l):"") +
+    (mode==="read"?note081(l):"")+(mode==="read" && l.office ? officeInfo(l):"") +
     ((l.arena || l.hall || l.office) && mode === "read"
-      ? "<h3>施工比較</h3>" +
+      ? '<h3 class="compare081">施工比較</h3>' +
         paired(
           "<b>確認例</b>" + scene(l, 3) + l.comparison[0],
           "<b>要協議の例</b>" +
@@ -12826,7 +12860,7 @@ function settings() {
    .join("、")}</p></details>
  <p class="sampleText">${sampleText}</p><div class="bar">${btn("fillVoices()", "音声を再検出", "refresh-cw")}${btn("runTest=false;speak(null,true)", "短文を試聴", "volume-2", "primary")}${btn("pauseVoice()", "一時停止", "pause", "pause")}${btn("stopVoice()", "停止", "square")}</div><small id="status" role="status"></small>
  <div class="bar">${link("vault", "全データの保存・復旧", "download", "soft")}</div><h3>教材・資料出力とバックアップ</h3><div class="bar">${link("releases", "教材の更新・校閲", "download", "soft")}${link("atlas", "分類別の教材JSON", "book-open", "soft")}</div><div class="bar">${btn("download('content')", "教材JSON", "download")}${btn("download('backup')", "バックアップ保存", "download")}<label class="soft">JSON復元<input type="file" accept=".json" onchange="restore(this.files[0])"></label></div>
- <h3>桃の建築ナビ　Ver.0.8.0</h3><p>全12章100教材と6コマ漫画100本を収録。案件別記録・工事写真ガイド・理解度テスト223問に対応。PDF・PowerPointは今後対応予定です。</p>${btn("updateApp()", "更新確認", "refresh-cw", "soft")} <small id="sw"></small><details class="sheet"><summary>桃ちゃんの権利と利用条件</summary><p>桃ちゃんの権利と利用条件　© 桃ちゃんの制作者（原画像・動画および加工画像）。「桃の建築ナビ」の一部としての公開・配布について制作者本人の許諾を得ています。アプリ本体およびアイコンのライセンスは桃ちゃんには適用されません。第三者による二次利用・改変・再配布には、法令等で認められる場合を除き、権利者の許諾が必要です。</p></details><p>教材版 ${safe(atlas().release.version)} ・ 独立技術校閲済み　教材 0/100件、講座 0/8件、問題 0/223問。施工承認・検査判定には使用できません。</p><details class="sheet"><summary>更新履歴</summary>${atlas().history.map(([t,b])=>"<p><b>"+safe(t)+"</b><br>"+safe(b)+"</p>").join("")}</details><p>配信先を変更する前に「全データ保存」でバックアップしてください。復元すると現在の端末の記録を上書きします。</p></article>`;
+ <h3>オフラインと利用条件</h3><small id="sw"></small><details class="sheet"><summary>桃ちゃんの権利と利用条件</summary><p>桃ちゃんの権利と利用条件　© 桃ちゃんの制作者（原画像・動画および加工画像）。「桃の建築ナビ」の一部としての公開・配布について制作者本人の許諾を得ています。アプリ本体およびアイコンのライセンスは桃ちゃんには適用されません。第三者による二次利用・改変・再配布には、法令等で認められる場合を除き、権利者の許諾が必要です。</p></details><p>独立技術校閲前です。施工承認・検査判定には使用できません。</p><p>配信先を変更する前に「全データ保存」でバックアップしてください。復元すると現在の端末の記録を上書きします。</p></article>`;
   fillVoices();
   pagesRegistration().then((r) => {
     if ($("#sw"))
@@ -12879,11 +12913,11 @@ async function updateApp(){
     worker.addEventListener("statechange",check);check();
   });
   if(reg.waiting){
-   if(!confirm("更新を適用して読み込み直しますか？ 他のタブの入力も保存し、先に全データをバックアップしてください。"))return notice("更新はすべてのタブを閉じた後に適用されます。");
+   checkStamp("更新あり");if(!confirm("更新を適用して読み込み直しますか？ 他のタブの入力も保存し、先に全データをバックアップしてください。"))return notice("更新はすべてのタブを閉じた後に適用されます。");
    requestedActivation=true;
    reg.waiting.postMessage("momo-activate");
-  } else notice("配信元に新しい更新はありません。");
- }catch{notice("更新を確認できません。現在の版で続けられます。接続と配信状況を確認してください。")}
+  } else {checkStamp("最新版（確認時点）");notice("配信元に新しい更新はありません。")}
+ }catch{checkStamp("確認失敗");notice("更新を確認できません。現在の版で続けられます。接続と配信状況を確認してください。")}
 }
 if(navigator.serviceWorker){
  let controlled=navigator.serviceWorker.controller?.scriptURL===pagesScript;
@@ -12897,6 +12931,221 @@ function hallPoint(n){
  const [topic,body,record,id]=atlas().hallCoordination[n-1];
  return '<details class="sheet"><summary>電気担当者の協議例 ・ '+safe(topic)+'</summary><p>'+safe(body)+'</p><p><b>残す記録の例</b>　'+safe(record)+'</p><div class="bar">'+link("lesson/"+id,find(id).title)+link("guide/"+id,"監督員チェック")+"</div><small>独立校閲前。必要な記録は契約図書で確認してください。</small></details>";
 }
+// Index public material only. Never index local projects or custom courses.
+const Finder=(()=>{
+ const norm=x=>normalizeTerm(x).replace(/[.。・\/／_()（）－ー〜、,]/g,"");
+ const groups=[
+ "P.BOX PBOX プルボックス ぷるぼっくす", "ECP 押出成形セメント板 いーしーぴー","ALC 軽量気泡コンクリート えーえるしー",
+ "型枠建込み 型枠立て込み 型枠建て込み かたわくたてこみ","かぶり 鉄筋かぶり厚さ 鉄筋のかぶり厚さ","シーリング コーキング シール",
+ "幹線布設 幹線敷設 かんせんふせつ","EPS 電気シャフト いーぴーえす","吊りボルト つりボルト 吊ボルト","全熱交換器 ぜんねつこうかんき"
+ ].map(x=>x.split(" ").map(norm))
+ const hints={pb:["プルボックス","PBは複数の意味があります。プルボックスの関連箇所を表示"],アスロック:["ECP","製品名の関連候補。個別製品の仕様は未確認"],ロスナイ:["全熱交換器","製品名の関連候補。機種ごとの仕様は未確認"],全ねじ:["吊りボルト","用途が関連する用語です。形状と用途を区別してください"],延線:["幹線布設","幹線布設に関連する作業です"]}
+ const models={school:data=>data.stages,arena:()=>atlas().arena,hall:()=>atlas().hall,office:()=>atlas().office}
+ const kinds=['教材・用語','現場補足','漫画','図解・断面','施工比較','工程・アニメ','講座','監督員チェック','写真','提出書類','理解度テスト']
+ const trades=['建築','電気','機械','舞台','外構','仮設','改修・維持管理']
+ const text=x=>Array.isArray(x)?x.map(text).join(' '):x&&typeof x==='object'?text(Object.values(x)):typeof x==='string'?x:''
+ let cache,query='',filters={},limit=10,back=false,scroll=0,request='',open=false
+ const stages=()=>Object.entries(models).flatMap(([b,f])=>f(data).map((s,i)=>({b,s,i,key:b+(i+1)})))
+ function build(list=lessons){
+  const a=atlas(), rows=[],qs=new Map()
+  for(const q of F.questions){if(!qs.has(q.lessonId))qs.set(q.lessonId,[]);qs.get(q.lessonId).push(q)}
+  function row(title,kana,alias,tr,buildings,steps,summary,review,l){
+   const parts=[],head=[title,kana,alias].map(x=>norm(text(x)))
+   const r={title,kana,tr,buildings,steps,summary,review,l,parts,head}
+   rows.push(r)
+   return (kind,url,body,label=kinds[kind],related=false)=>{
+    const raw=text(body);parts.push({kind,url,raw,key:norm(raw),label,related})
+   }
+  }
+  for(const l of list){
+   const id=l.id,m=a.lessons[id],t=F.templates[id],base='lesson/'+id,types=m.categories
+   const tr=[...l.trades,...['site','temporary','renovation','maintenance'].filter(k=>types.includes(k)).map(k=>k==='site'?'外構':k==='temporary'?'仮設':'改修・維持管理')]
+   const keys=['steps','arenaSteps','hallSteps','officeSteps'].flatMap((k,i)=>(m[k]||[]).map(n=>Object.keys(models)[i]+n))
+   const add=row(l.title,l.kana,[l.alias,l.formalName],tr,m.buildings,keys,l.summary,l.review,l)
+   add(0,base,[l.title,l.kana,l.alias,l.formalName,l.summary,l.detail,l.purpose,l.timing,l.before,l.after,l.narration,l.discussion,m.supplement,types.map(k=>a.categories[k]),tr])
+   if(l.fieldNote)add(1,base+'/read/note',l.fieldNote.body)
+   l.comic.forEach((c,i)=>add(2,base+'/comic/'+i,[c,l.sceneTitles[i]],'漫画 '+(i+1)+'コマ'))
+   add(3,base,[l.diagram,l.labels,l.focus,l.photo,l.summary])
+   if(l.comparison)add(4,base+'/read/compare',l.comparison)
+   add(7,'guide/'+id+'/check',[l.checks,t.checks])
+   add(8,'guide/'+id,t.photo)
+   add(9,'guide/'+id+'/docs',t.docs.map(i=>F.docs[i]))
+   for(const q of qs.get(id)||[])add(10,'quiz/'+id+'/single/'+q.id,[q.title,q.explanation,q.options?.map(o=>o.reason)])
+   add(0,base,l.related.map(k=>find(k)?.title),'関連教材',true)
+  }
+  for(const {b,s,i,key} of stages()){
+   let name=a.buildings[b],url=(b==='school'?'map':b)+'/'+(i+1)
+   const add=row(s.title,'',name,['建築','電気','機械',...(b==='hall'?['舞台']:[])],[b],[key],name+' ・ 第'+(i+1)+'工程','未校閲')
+   add(5,url,[name,s,(s.ids||s.parts||[]).map(k=>find(k.id||k)?.title)])
+  }
+  for(const c of presets){
+   const refs=c.items.map(slideData),ids=refs.map(s=>s.lessonId).filter(k=>a.lessons[k])
+   const add=row(c.name,'','講座'+c.id,[...new Set(ids.flatMap(k=>find(k).trades))],[...new Set(ids.flatMap(k=>a.lessons[k].buildings))],[], '講座'+c.id+' ・ '+refs.length+'枚','未校閲')
+   refs.forEach((s,i)=>add(6,'present/'+c.id+'/page/'+i,[c.name,'講座'+c.id,s.title,s.body,s.narration,s.notes],'講座 '+(i+1)+'枚目'))
+  }
+  for(const r of rows)r.all=r.head.concat(r.parts.map(p=>p.key)).join('|')
+  return rows
+ }
+ function match(rows,q,f={}){
+  const raw=q.trim().split(/\s+/).map(norm).filter(Boolean),full=raw.join(''),hint=Object.entries(hints).find(([k])=>norm(k)===full)?.[1]
+  if(q.trim()&&!full)return {out:[]}
+  const terms=[...raw,full].filter(Boolean).map(k=>[...new Set([k,...(groups.find(g=>g.includes(k))||[]),...(hint?[norm(hint[0])]:[])])])
+  const has=(str,g)=>g.some(k=>str.includes(k))
+  const fits=str=>!terms.length||has(str,terms.at(-1))||terms.slice(0,-1).every(g=>has(str,g))
+  const out=[]
+  for(const r of rows){
+   if(f.trade&&!r.tr.includes(f.trade)||f.build&&!r.buildings.includes(f.build)||f.step&&!r.steps.includes(f.step)||f.review&&(r.review==='独立技術校閲済み'?'校閲済み':'未校閲')!==f.review)continue
+   if(!fits(r.all))continue
+   const ps=f.kind?r.parts.filter(p=>p.kind===+f.kind):r.parts
+   if(!ps.length)continue
+   const head=r.head.join('|')
+   if(f.kind&&!fits(head+'|'+ps.map(p=>p.key).join('|')))continue
+   const direct=ps.find(p=>fits(p.key)&&!p.related)
+   const p=direct||ps.find(p=>terms.some(g=>has(p.key,g)))||ps[0]
+   const partial=raw.some(k=>r.head[0].includes(k))
+   const keyword=ps.find(x=>x.kind===1&&fits(x.key))
+   const score=!full?0:r.head[0]===full?0:r.head.includes(full)||terms.at(-1).includes(r.head[0])?1:fits(head)?2:partial?2.2:keyword?2.5:p.related?6:direct?3:4
+   out.push({r,p:keyword||p,score})
+  }
+  return {out:out.sort((x,y)=>x.score-y.score),hint}
+ }
+ const recent=()=>{try{return JSON.parse(pagesStorage.getItem('search081')||'[]').filter(x=>typeof x==='string')}catch{return []}}
+ function store(v){try{pagesStorage.setItem('search081',JSON.stringify(v.slice(0,12)))}catch{notice('検索履歴を保存できません')}}
+ function remember(){let v=query.trim();if(v)store([v,...recent().filter(x=>x!==v)])}
+ function mount(){
+  const a=atlas()
+  const select=(k,name,opts)=>'<label>'+name+'<select name="'+k+'"><option value="">すべて</option>'+Object.entries(opts).map(([v,s])=>'<option value="'+safe(v)+'">'+safe(s)+'</option>').join('')+'</select></label>'
+  const dict=arr=>Object.fromEntries(arr.map(x=>[x,x]))
+  main.insertAdjacentHTML('afterbegin',`<section class="finder"><form role="search" id="quick" autocomplete="off"><span aria-hidden="true">⌕</span><input id="word" aria-label="全教材横断検索" placeholder="施工用語・略称を検索" maxlength="100" spellcheck="false" autocapitalize="off"><button type="button" data-do="clear" aria-label="入力をクリア">×</button><button class="primary">検索</button></form>
+  <div id="matches" hidden><div class="between"><strong aria-live="polite" id="total"></strong><button data-do="close">閉じる</button></div>
+  <details id="refine"><summary>絞り込み</summary><div class="fgrid">${select('trade','工種',dict(trades))+select('build','建築物',a.buildings)+select('step','工程',Object.fromEntries(stages().map(({key,b,i,s})=>[key,a.buildings[b]+' '+(i+1)+' '+s.title])))+select('kind','教材形式',kinds)+select('review','独立技術校閲',dict(['未校閲','校閲済み']))}</div><button data-do="reset">条件を解除</button></details><div id="hits"></div></div></section>`)
+  const box=$('.finder'),word=$('#word')
+  if('requestIdleCallback' in window)requestIdleCallback(()=>{if(box.isConnected)cache??=build()})
+  word.value=query
+  for(const el of box.querySelectorAll('select'))el.value=filters[el.name]||''
+  let composing=false
+  word.oncompositionstart=()=>composing=true
+  word.oncompositionend=()=>{composing=false;word.oninput()}
+  word.onfocus=()=>{if(!open)paint()}
+  word.oninput=()=>{if(!composing){query=word.value;limit=10;paint()}}
+  word.onkeydown=e=>{if(e.key==='Escape')close();if(e.key==='ArrowDown'&&!composing){e.preventDefault();$('#hits a,#hits button')?.focus()}}
+  function close(){open=false;$('#matches').hidden=true;word.blur()}
+  $('#quick').onsubmit=e=>{e.preventDefault();if(!composing){remember();paint()}}
+  box.onchange=e=>{if(e.target.tagName==='SELECT'){filters[e.target.name]=e.target.value;limit=10;paint()}}
+  box.onclick=e=>{
+   const el=e.target.closest('a,button');if(!el)return
+   if(el.tagName==='A'){remember();back=true;scroll=scrollY;if(el.hash==='#request')request=query.trim();return}
+   const {do:act,term,del}=el.dataset
+   if(act==='close')return close()
+   if(act==='more'){limit+=10;return paint()}
+   if(act==='reset'){filters={};box.querySelectorAll('select').forEach(s=>s.value='')}
+   else if(act==='all')store([])
+   else if(del!=null)store(recent().filter((_,i)=>i!==+del))
+   else if(term!=null||act==='clear'){word.value=query=term||'';word.focus()}
+   else return
+   limit=10;paint()
+  }
+  if(back){back=false;$('#refine').open=Object.values(filters).some(Boolean);paint();requestAnimationFrame(()=>window.scrollTo(0,scroll))}
+  else {limit=10;open=false;word.value=query='';filters={};box.querySelectorAll('select').forEach(s=>s.value='')}
+ }
+ function paint(){
+  open=true;$('#matches').hidden=false
+  const q=query.trim(),active=Object.values(filters).some(Boolean)
+  const chip=v=>'<button data-term="'+safe(v)+'">'+safe(v)+'</button>'
+  if(!q&&!active){
+   $('#total').textContent='最近の検索'
+   $('#hits').innerHTML=recent().map((v,i)=>'<div class="between">'+chip(v)+'<button data-del="'+i+'">削除</button></div>').join('')+(recent().length?'<button data-do="all">履歴をすべて削除</button>':'履歴はありません')+'<p>検索例</p>'+['EPS','かぶり','型枠建込み','P.BOX'].map(chip).join('')
+   return
+  }
+  const {out,hint}=match(cache??=build(),q,filters)
+  $('#total').textContent=out.length+' 件'+(active?' ・ 絞り込み中':'')
+  const snippet=p=>{
+   if(!q||p.kind===10)return ''
+   const chunk=p.raw.split(/[。！？]/).find(t=>norm(t).includes(norm(q)))||''
+   const i=chunk.toLowerCase().indexOf(q.toLowerCase())
+   if(i<0)return ''
+   return '<p class="matchLine">'+(i>18?'…':'')+safe(chunk.slice(Math.max(i-18,0),i))+'<em>'+safe(chunk.slice(i,i+q.length))+'</em>'+safe(chunk.slice(i+q.length,i+q.length+24))+'…</p>'
+  }
+  const first=out.find(x=>x.r.l)?.r.l
+  const near=first?first.related.map(k=>find(k)).filter(Boolean):lessons.map(l=>({l,n:[...new Set(norm(q))].filter(c=>norm(l.title+l.kana).includes(c)).length})).filter(v=>v.n>=Math.min(2,norm(q).length)&&v.n).sort((x,y)=>y.n-x.n).map(v=>v.l)
+  $('#hits').innerHTML=(hint?'<p>'+safe(hint[1])+'</p>':'')+(near.length?'関連候補 '+near.slice(0,3).map(l=>chip(l.title)).join(''):'')+
+  (!out.length?(active?'<p>条件に一致しません。</p><button data-do="reset">絞り込みを解除</button>':'<p>該当する教材がありません。</p>'):'')+
+  out.slice(0,limit).map(({r,p})=>`<article><a href="#${p.url}" class="hit">${r.l?'<div class="hpic">'+fig(r.l.id)+'</div>':''}<div><strong>${safe(r.title)}</strong> <small>${safe(r.kana)}</small><br><small>${safe(r.tr.join('・'))}　${safe(r.review)}</small><p>${safe(r.summary)}</p>${snippet(p)}<b>${safe(p.label)}${q?' ・ '+safe(q):''} →</b></div></a></article>`).join('')+
+  (out.length>limit?'<button data-do="more">もっと見る</button>':'')+(q?'<p><a href="#request">「'+safe(q)+'」の教材追加依頼へ</a></p>':'')
+ }
+ function route(route,id,type,p){
+  if($('.hero'))mount()
+  else if(back&&!['present','quiz'].includes(route))main.insertAdjacentHTML('afterbegin','<a class="soft" href="#home">‹ 検索結果に戻る</a>')
+  if(route==='request'&&request){$('#requestForm [name=term]').value=request;request='';duplicateCheck()}
+  if(route==='present'&&type==='page'&&show&&Number.isInteger(+p))jumpTo(+p)
+  if(route==='quiz'&&type==='single'){
+    const q=F.questions.find(x=>x.id===p&&x.lessonId===id)
+    if(q){round={items:[q],at:0,correct:0,chosen:[],answered:false,review:false};displayQuestion()}
+  }
+  const target=route==='lesson'?(type==='comic'?document.querySelectorAll('.panel')[+p]:p==='note'?$('#fieldNote'):p==='compare'?$('.compare081'):null):route==='guide'&&type!=='read'?[...main.querySelectorAll('h3,summary')].find(x=>x.textContent.includes(type==='docs'?'書類':'学習用チェック')):null
+  if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'center'}))
+ }
+ return {route,build,match,invalidate(){cache=null}}
+})();
+
+function checkStamp(status){
+ const stamp={version:data.version,book:atlas().release.version,time:Date.now(),status}
+ try{pagesStorage.setItem('lastCheck',JSON.stringify(stamp))}catch{}
+ drawVersions(stamp)
+}
+function drawVersions(stamp){
+ const el=$('#versions081');if(!el)return
+ const r=atlas().release
+ try{stamp??=JSON.parse(pagesStorage.getItem('lastCheck'))}catch{}
+ const same=stamp?.version===data.version&&stamp?.book===r.version
+ el.innerHTML='<h2>バージョンと更新</h2><dl>'+[
+ ['アプリ','Ver.'+data.version],['教材版',r.version],['教材更新日時',whenStr(r.generatedAt)],['収録数',lessons.length+' 教材'],['最終更新確認',stamp?whenStr(stamp.time):'未確認'],['確認結果',same?stamp.status:'この版では未確認']
+ ].map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+safe(v)+'</dd></div>').join('')+'</dl><button class="primary" onclick="updateApp()">更新確認</button> <small>アプリと同梱教材が対象です</small><details><summary>更新履歴</summary>'+atlas().history.map(([k,v])=>'<p><b>'+safe(k)+'</b> '+safe(v)+'</p>').join('')+'</details>'
+}
+function enhance081(route,id,type,p){
+ if(['settings','releases'].includes(route)){
+  main.insertAdjacentHTML('afterbegin','<section class="card" id="versions081"></section>')
+  drawVersions()
+ }
+ Finder.route(route,id,type,p)
+ if(route!=='lesson'||!current||mode==='slide')return
+ const l=current
+ for(const [i,panel] of [...main.querySelectorAll('.panel')].entries()){
+  if(l.focus){
+   const detail=[l.focus[0],l.before,l.focus[1],l.photo,l.comparison[2],l.focus[2]][i]
+   panel.querySelector('.sceneHeader').insertAdjacentHTML('afterend','<div class="watch">'+safe(detail)+'</div>')
+  }
+ }
+ if(l.focus&&mode==='read'){
+  const pic=main.querySelector('figure')
+  if(pic)pic.insertAdjacentHTML('afterend','<div class="phase">'+l.focus.map((s,i)=>'<div><b>'+['① 施工前','② 施工中','③ 施工後'][i]+'</b><br>'+safe(s)+'</div>').join('')+'</div>')
+ }
+ for(const svg of main.querySelectorAll('.workScene,figure svg,.panel>svg,.detailFigure svg')){
+  const btn=document.createElement('button');btn.className='zoom081';btn.textContent='＋ 図を拡大'
+  btn.onclick=()=>{
+   const d=document.createElement('dialog');d.className='zoomer'
+   d.innerHTML='<div class="between"><strong>'+safe(l.title)+'</strong><button>閉じる ×</button></div><div class="zoomArt"></div><p></p>'
+   d.querySelector('.zoomArt').append(svg.cloneNode(true))
+   d.querySelector('p').textContent=svg.closest('.panel')?.querySelector('.caption')?.innerText||l.photo||l.summary
+   d.querySelector('button').onclick=()=>d.close();d.onclose=()=>d.remove();document.body.append(d);d.showModal()
+  }
+  svg.after(btn)
+ }
+}
+function note081(l){
+ const x=l.fieldNote
+ return x?'<section class="card" id="fieldNote"><h3>現場で見るポイント</h3><p>'+safe(x.body)+'</p><a target="_blank" rel="noopener noreferrer" href="'+x.url+'">'+safe(x.name+' '+x.section)+' ↗</a><p>契約で採用された版・特記・製品条件を確認してください。独立校閲前の学習例です。</p></section>':''
+}
+function detail081(l){
+ const art=officeArt(l.id,false).a
+ const labels=l.labels.map(([name,x,y],i)=>{
+  const cx=i?564:76,col=i?'#006858':'#175399',cy=i?301:40
+  const path='M'+cx+' '+cy+' V'+y+' H'+x
+  return arPath(path,'white',7)+arPath(path,col,3)+arDot(x,y,8,'white')+arDot(x,y,5,col)+arBox(cx-71,cy-21,142,42,col,9)+arText(cx,cy+7,name,20,'white')
+ }).join('')
+ return '<svg class="workScene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="'+safe(l.title+' '+l.labels.map(a=>a[0]).join('・'))+'">'+arBox(0,0,640,340,'#eff7ff',12)+art+labels+'</svg>'
+}
+
 window.onhashchange = render;
 window.onpagehide = () => {
   if (show) haltShow();
@@ -12905,7 +13154,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    data = d;
+    if(d.version!=="0.8.1")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

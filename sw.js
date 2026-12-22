@@ -1,8 +1,8 @@
 // The build stamps every runtime response with its expected SHA-256.
-const expected = {"supplements.json":"d61ad57c5db49a6d27bf5076f7e39d78d6bcbcba21ca8bc4c3a1cd84b215f926","manifest.webmanifest":"6f02d60bfc67f2ab9fdbd268cbc08259407c24238892f0a766eb8cf41e4da356","icon192.png":"bfa415621bb21cdc01b12fa9cd6d2af15c8854061716d4fb2bb23dd211cfad76","icon512.png":"d735a6513ccfe3a182010c7a851962ac5ccde96f3daec30c973690d2c42d1402","content.json":"cf2bf81a2f0036a2ddcc141ee73b5f9e74f2ae56d2df4e44570e7020321ac0bd","index.html":"480960cc48b9291c85c187f62af18c9272ba914d4c8e9102bf5dd6c9ac64ea88"};
+const expected = {"supplements.json":"d61ad57c5db49a6d27bf5076f7e39d78d6bcbcba21ca8bc4c3a1cd84b215f926","manifest.webmanifest":"6f02d60bfc67f2ab9fdbd268cbc08259407c24238892f0a766eb8cf41e4da356","icon192.png":"bfa415621bb21cdc01b12fa9cd6d2af15c8854061716d4fb2bb23dd211cfad76","icon512.png":"d735a6513ccfe3a182010c7a851962ac5ccde96f3daec30c973690d2c42d1402","content.json":"4dbf516d89161cbf854cfcdaf9d49242702675e2cff2c2245956bdc80baa9d28","index.html":"31987b8cb2f401a4331af3163004bef48edf3a5c1b2553a34b5b0117902b33b5"};
 const base=self.registration.scope;
 const prefix="momo-pages:"+base+":";
-const cache=prefix+"4970aabf1cc937816d5f";
+const cache=prefix+"81d923744488ec73d189";
 const paths=new Map(Object.keys(expected).map(path=>[new URL(path,base).href,path]));
 paths.set(base,"index.html");
 self.addEventListener("install",event=>event.waitUntil((async()=>{
@@ -22,7 +22,7 @@ self.addEventListener("install",event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener("message",event=>{
  if(event.data==="momo-activate")event.waitUntil(self.skipWaiting());
- if(event.data==="momo-revision")event.ports[0]?.postMessage("4970aabf1cc937816d5f");
+ if(event.data==="momo-revision")event.ports[0]?.postMessage("81d923744488ec73d189");
 });
 self.addEventListener("activate",event=>event.waitUntil((async()=>{
  await self.clients.claim();

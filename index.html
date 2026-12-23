@@ -13545,7 +13545,7 @@ cv.onpointerup=e=>{
  const hit=hits.find(h=>!h.object.material.transparent)||hits[0]
  if(hit)choose(hit.object.userData.id,false)
 }
-cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001))};cv.ondblclick=()=>views[0].click()
+cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001));request()};cv.ondblclick=()=>views[0].click()
 cv.onwebglcontextlost=()=>{if(cv.isConnected){stop();fallback()}}
 dispose=()=>{clearTimeout(fullSize);clearTimeout(timer);cancelAnimationFrame(raf);ro.disconnect();meshes.forEach(m=>{m.geometry.dispose();m.material.dispose()});renderer.dispose();renderer.forceContextLoss()}
 refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.15.0｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.16.0｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -2935,6 +2935,48 @@ main:is(.expanded, :fullscreen) .lesson {
 .guard13 label,.guard13 details{display:block;margin:12px 0}.guard13 input[type=checkbox]{width:20px;height:20px;vertical-align:middle}
 .guard13 section{border-top:1px solid #acd;margin-top:16px;overflow-wrap:anywhere}.guard13 button:disabled{opacity:.45}
 @media(min-width:740px){.grid10.pair13{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style><style>/* Page content and actions use shared sizing; compact links in prose stay inline. */
+:root{--gutter16:clamp(14px,2.45vw,24px);--action16:46px}
+main :is(.bar,.between,.grid10)>*{min-width:0}
+main :is(.bar a,a.primary,a.soft,button){max-width:100%;overflow-wrap:anywhere}
+main a.primary:where(:not(.hero a)),main .action16{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:var(--action16);
+ padding:10px 15px;border-radius:11px;font-size:15px;line-height:1.5;font-weight:600;text-align:center
+}
+main :focus-visible{outline:3px solid #125bb6;outline-offset:3px}
+main :is(.action16,.bar a) .icon{flex:none}
+main .routes16{display:flex;align-items:stretch;gap:10px;margin:16px 0}
+main .routes16 a{color:#115eba;background:#fff;border:1px solid #cadaeb;box-shadow:0 2px 5px #17385807}
+main .routes16 a:hover{background:#edf6ff;border-color:#77a9ec}
+main .surface16,main>section.card:not(.hero):where(:not(.choice)){padding:var(--gutter16);overflow-wrap:anywhere}
+.surface16{line-height:1.75}
+.surface16 h1{font-size:clamp(23px,3vw,34px);line-height:1.4;margin:8px 0 12px}
+.surface16 h2{font-size:clamp(19px,2vw,24px);line-height:1.5;margin:26px 0 14px}
+.surface16 p{margin:8px 0 14px}
+.surface16 .bar{margin:16px 0 0}
+.houseLead{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:var(--gutter16)}
+.houseLead figure{background:#f5f9fc;border-radius:14px;padding:12px;text-align:center;border:1px solid var(--border)}
+.houseLead figure svg{display:block;width:100%;max-height:290px}
+.houseLead figcaption,.houseLead small{color:#426587;font-size:14px}
+.houseLead small{font-weight:700;letter-spacing:.05em}
+.hCompare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hCompare article,.part16 details{border:1px solid var(--border);border-radius:13px;overflow:hidden}
+.hCompare h3{background:#eff6fd;padding:10px 15px;font-size:17px}
+.hCompare p{padding:0 15px;margin:13px 0;line-height:1.65}
+.hCompare b{display:block;color:#105bb7;font-size:14px}
+.hCompare p+p{border-top:1px solid #dce7f0;padding-top:11px}
+.hCompare p+p b{color:#057569}
+.part16{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.part16 summary{cursor:pointer;padding:12px 14px;font-weight:650}
+.part16 summary:hover,.part16 details[open] summary{background:#f0f6ff}
+.part16 details>div{padding:5px 14px 15px}
+.part16 summary:focus-visible{outline-offset:-4px}
+@media(max-width:900px){.houseLead{grid-template-columns:1fr}.houseLead figure{display:grid;justify-items:center}.hCompare{grid-template-columns:1fr}.hCompare article{display:grid;grid-template-columns:1fr 1fr}.hCompare h3{grid-column:1/-1}.hCompare p+p{border:0;border-left:1px solid var(--border);padding-top:0}}
+@media(max-width:680px){.part16,.hCompare article{grid-template-columns:1fr}.hCompare p+p{border:0;margin-top:0}.routes16 a{flex:1 1 140px}.routes16 a:nth-child(6){flex-basis:100%}.surface16 .bar a{flex:auto}.houseLead figure{padding:6px}main .routes16{gap:8px}main .action16{padding:9px 10px;font-size:14px}}
+@media(max-width:320px){.routes16 a{flex-basis:100%}}
+@media(min-width:681px){main .routes16 a{flex:1 1 auto}main .routes16 a:nth-child(6){flex-grow:2}}
+@media(min-width:1100px){main .routes16 a{padding:10px 8px;font-size:14px;gap:5px}}
+main>div.card:has(>.cut90){padding:var(--gutter16);overflow-wrap:anywhere}
 </style></head>
   <body>
     <header></header>
@@ -11702,7 +11744,7 @@ const reviewSets = [
   "漫画",
   "図解",
   "ナレーション",
-  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲","最優先5教材","改修・試験 新規6教材","集合住宅 新規3教材",
+  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲","最優先5教材","改修・試験 新規6教材","集合住宅 新規3教材","集合住宅 設備5教材",
 ];
 function reviewOptions() {
   return fieldCard(
@@ -11733,7 +11775,7 @@ function reviewExport(i) {
       null,
       a.hallRelease.added,
       a.hallDesign.items,null,null,null,null,lessons.filter(l=>l.office).map(l=>l.id),lessons.filter(l=>a.lessons[l.id].buildings.includes("office")&&!l.field90).map(l=>l.id),["pbox","hanger","cfix","ecp","seal","grate","crossbrace","erv","cassette","refrigerant","drain","spiral","flex","chamber"],lessons.filter(l=>l.trades[0]==='電気'||a.lessons[l.id].categories.includes('fire')).map(l=>l.id).sort((x,y)=>Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(y))-Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(x))),
-      ["firealarm","firestop","emergency-light","exit-sign","substation"], ["insulation-test","earth-test","lux-test","led-renew","protect-zone","waste-sort"],a.release.added,
+      ["firealarm","firestop","emergency-light","exit-sign","substation"], ["insulation-test","earth-test","lux-test","led-renew","protect-zone","waste-sort"],["partywall","tv-distribution","soil-stack"],a.release.added,
     ][i];
   const out = {
     appVersion: data.version,
@@ -11948,7 +11990,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.15.0</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.16.0</small></span>',
       null,
       "brand",
     ) +
@@ -11971,13 +12013,13 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.15.0　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.16.0　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
   chapter = 0;
   filter = "";
-  apart.stop();town.stop();ceilingLab.stop();field90.stop(); if(route==='housing')housing15();else if(route==='apart')apart.open(id,type);else if(route==='assist')PhotoUI.open(id);else if(route==='town')town.open(id,type);else if(route==='plan11')plan11(id);else if(route==='renew')renew11(Number(id)||0);else if(route==='audit11')audit11();else if(route==="ceiling3d")ceilingLab.open(id);else if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if(route==="community") compare11();else if (route === "buildings") {buildings();main.insertAdjacentHTML('afterbegin',link('community','公民館・図書館 3D ／ 新築と改修',null,'soft'))}
+  apart.stop();town.stop();ceilingLab.stop();field90.stop(); if(route==='housing')housing15();else if(route==='repair')apart.open('repair');else if(route==='apart')apart.open(id,type);else if(route==='assist')PhotoUI.open(id);else if(route==='town')town.open(id,type);else if(route==='plan11')plan11(id);else if(route==='renew')renew11(Number(id)||0);else if(route==='audit11')audit11();else if(route==="ceiling3d")ceilingLab.open(id);else if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if(route==="community") compare11();else if (route === "buildings") {buildings();main.insertAdjacentHTML('afterbegin',link('community','公民館・図書館 3D ／ 新築と改修',null,'soft'))}
   else if (route === "inside") insidePage(id);
   else if (route === "office") arenaPage(id,type,false,true);
   else if (route === "office-inside") officeInside(id);
@@ -12031,7 +12073,7 @@ function render() {
     catalog(route);
   else home();
   enhance081(route,id,type,p);
- if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar">'+link('community','公民館・図書館',null,'soft')+link('renew','照明更新',null,'soft')+link('ceiling','天井内設備を探る','layers','soft')+link('ceiling3d','天井内 3D',null,'soft')+link('feeder','幹線施工の10工程','zap','soft')+'</div>');
+ if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar routes16">'+[['community','公民館・図書館','library-big'],['renew','照明更新','zap'],['ceiling','天井内設備を探る','layers'],['ceiling3d','天井内 3D','blocks'],['feeder','幹線施工の10工程','list'],['housing','集合住宅・市営住宅 新築と改修','building-2'],['apart','集合住宅 3Dを体験','blocks']].map(([k,t,i])=>link(k,t,i,'soft action16')).join('')+'</div>');
   if(main.querySelector('.hero')) PhotoUI.home()
   if(route==='vault')main.insertAdjacentHTML('afterbegin','<div class="ph11"><p>全データJSONに写真・注釈・相談記録は含まれません。両方のJSONを保存してください。'+link('assist/history','写真専用バックアップ・復元')+'</p></div>')
   document.getElementById('backPhoto111')?.remove()
@@ -12070,7 +12112,7 @@ function home() {
  <h1>見て、聞いて、<br>学んで、<em>現場で活かす。</em></h1>
  <p>学校・アリーナ・ホールの工事を、一緒に学ぼう！</p>
  ${link(resume(l), (state.history.length ? "続きから学習する" : "学習をはじめる") + icon("arrow-right"), null, "primary")}${dog}</section>
- <p class="muted">研修用・独立技術校閲前です。施工承認や検査の合否判定には使用しないでください。</p>${link('housing','集合住宅・市営住宅　新築と改修',null,'soft')} ${link('apart','集合住宅 3Dを体験',null,'primary')}${atlasHome()}<div class="sectiontitle">${heading("学び方を選ぶ", "graduation-cap")}</div>
+ <p class="muted">研修用・独立技術校閲前です。施工承認や検査の合否判定には使用しないでください。</p>${atlasHome()}<div class="sectiontitle">${heading("学び方を選ぶ", "graduation-cap")}</div>
  <div class="menus">${[
    ["map", "建物ができるまで", "施工工程マップ"],
    ["comic", "漫画で学ぶ", "6コマで理解する"],
@@ -13274,7 +13316,32 @@ const art90=(()=>{
  const bad=n===4,c=bad?warn:teal,slab=r(85,55,430,24),beam=p('M105 78V220H495V78'),rod=p('M202 80V204M398 80V204'),pipe=r(95,135,130,22)+r(375,135,130,22),unit=r(175,125,250,75,'#b2e7e2')
  let a,b,e,h,caption
  switch(l.id){
-  case 'partywall':
+  case 'kwh':
+ a=p('M60 145H142',ink,5)+t(100,121,'幹線')
+ b=r(142,88,135,110,'#d2edf8')+t(210,126,'電力量計')+t(210,163,'kWh',25,blue)+p('M277 145H380',teal,6)+r(380,88,140,110)+t(450,123,'分電盤')
+ e=t(210,228,'住戸 A')+t(450,163,bad?'住戸 B':'住戸 A',20,c)
+ h=[450,163];caption='計量対象と住戸の照合';break
+case 'timesw':
+ a=r(68,83,192,135,'#d2edf8')+t(164,116,'タイムスイッチ')+t(164,151,'18:00',25,blue)
+ b=p('M260 140H332V86H538',ink,5)+rep(2,i=>r(365+i*99,102,71,19,gold)+p('M'+(400+i*99)+' 125l-28 60h56Z','#daa12c',2))+t(448,216,'共用廊下')
+ e=t(164,190,bad?'手動のまま':'自動に復帰',18,c)
+ h=[164,183];caption='時刻は例・制御系統の模式図';break
+case 'intercom':
+ a=r(95,84,98,135)+t(145,66,'玄関子機')+r(121,154,46,28,blue)
+ b=rep(2,i=>r(378,54+i*100,155,84,'#c8e9fa')+t(456,103+i*100,'親機 '+(i?'B':'A')))+p('M193 164H285V'+(bad?196:96)+'H378',c,6)
+ e=t(145,115,'住戸 A')
+ h=[368,bad?196:96];caption='呼出先を一戸ずつ照合';break
+case 'hotwater':
+ a=r(70,218,450,19)+t(140,196,'給水',17,blue)
+ b=r(201,59,127,158,'#cde6ee')+t(264,125,'貯湯部')+p('M89 207H201',blue,7)+p('M328 85H505',warn,7)+t(440,70,'給湯')+r(387,137,115,78,bad?warn:'#b3e5cf')+t(445,182,bad?'障害物':'点検空間',17)
+ e=rep(2,i=>r(191+i*119,209,27,12,teal))
+ h=[394,179];caption='点検面をふさがない';break
+case 'balcony':
+ a=r(103,53,28,163)+r(103,213,402,24)+r(477,106,28,124)
+ b=p('M135 152V190L428 209V231',blue,6)+t(218,166,'防水端部')+t(395,145,'排水口')+p('M278 178l67 7 -13 -10',teal,5)
+ e=bad?r(382,161,82,46,warn):p('M427 153v47',teal,3)
+ h=[426,195];caption='雨水の経路を追う';break
+case 'partywall':
  a=slab+r(85,225,430,14)+t(174,172,'住戸 A')+t(424,172,'住戸 B')
  b=p('M85 113H271 M329 113H515',blue,6)+r(280,bad?113:80,40,bad?112:145,teal)
  e=bad?r(280,80,40,28,warn)+t(405,101,'上端を要確認',15,warn):t(175,105,'天井',15)+t(396,103,'上端納まり',15)
@@ -14024,10 +14091,10 @@ function fallback(){main.innerHTML='<section class="card"><h1>施設</h1>3Dを�
 async function open(mode,stageId){
  const token=++generation
  main.innerHTML='施設を読み込んでいます… '+link('housing','2Dに戻る')
- try{const T=await import('./three.module.min.js');if(token===generation)build(T,stageId)}
+ try{const T=await import('./three.module.min.js');if(token===generation)build(T,stageId,mode==="repair")}
  catch(e){if(token===generation){stop();fallback();console.warn(e.message)}}
 }
-function geometry(T,scene){
+function geometry(T,scene,repairMode){
 const box=new T.BoxGeometry(),tube=new T.CylinderGeometry(.5,.5,1,12),meshes=[]
 const colors=[0x546f92,0xa3bbce,0xff8138,0xd69134,0xf1a33e,0xc1772b,0xf2a037,0x26a89d,0x299785,0x76c5bd,0xcf6248,0x328eb9,0x8196b1,0xffcd58,0xff9664,0x7190af]
 const V=(...a)=>new T.Vector3(...a)
@@ -14092,6 +14159,28 @@ for(const j of [2,1,0]){
  }
  if(j<2)b(15,-4.65,y+1,.31,1.16,.14,.53,stone)
 }
+if(repairMode){
+ const dynamic=meshes.filter(m=>[9,18].includes(m.userData.id))
+ const counts={}
+ function tag(m,kind){
+  const {x,y,z}=m.position
+  Object.assign(m.userData,{kind,x,y,z,index:counts[kind]||0,startScale:m.scale.clone(),anchor:V(0,0,0)})
+  counts[kind]=(counts[kind]||0)+1
+ }
+ for(const m of dynamic){
+  const lamp=m.userData.id===18
+  tag(m,lamp?'oldLamp':'oldWire')
+  m.material.color.setHex(0x69788a)
+  const n=m.clone();n.material=m.material.clone();scene.add(n);meshes.push(n)
+  n.userData={...m.userData}
+  if(lamp)n.scale.set(1.22,.075,.23)
+  n.material.color.setHex(lamp?0xffde8b:0xd8752b)
+  tag(n,lamp?'newLamp':'newWire')
+ }
+ for(let j=0;j<3;j++)tag(b(7,0,j*2-1.39,-2.48,7.8,.03,.8,0xe5ac42),'cover')
+ for(const m of meshes)if(!m.userData.kind)m.userData.anchor=V(0,0,0)
+ return meshes
+}
 const batches=new Map()
 for(const m of meshes){
  const {id,at}=m.userData,key=id+'/'+at
@@ -14116,10 +14205,10 @@ return Array.from(batches.values(),b=>{
 })
 }
 
-function build(T,stageId){
+function build(T,stageId,repairMode){
 const names=['全工種','建築','電気','機械']
-main.innerHTML=`<section class="lab10"><div class="between"><h1>集合住宅 <small>3D</small></h1>${link('housing','2D平面へ',null,'soft')}</div>
-<div class="bar">${link('housing','平面・新築と改修')}${link('renew','照明更新')}</div><div class="bar" id="trade10"></div>
+main.innerHTML=`<section class="lab10"><div class="between"><h1>集合住宅 ${repairMode?"改修":"新築"} <small>3D</small></h1>${link('housing','2D平面へ',null,'soft')}</div>
+<div class="bar">${link('housing','平面・新築と改修')}${link(repairMode?'apart':'repair',repairMode?'新築の12工程':'改修の6工程')}${link('renew','照明更新')}</div><div class="bar" id="trade10"></div>
 <div class="grid10"><div><div class="viewer10"><canvas aria-label="施設の立体模型"></canvas><span id="label10"></span><output id="pin10"></output><small>ドラッグで回転 ・ タップで選択</small></div>
 <div class="bar" id="views10"></div><div class="bar" id="layers10"></div></div>
 <section class="card"><small id="tag10"></small><h2 id="name10"></h2><p id="txt10"></p><div class="bar" id="rel10"></div><label>部材を選ぶ<select id="select10"></select></label><small>一覧から選ぶと必要な工程まで進みます。</small></section></div>
@@ -14127,7 +14216,7 @@ main.innerHTML=`<section class="lab10"><div class="between"><h1>集合住宅 <sm
 <p>教育用の模式モデルです。施工図・BIMではありません。支持や開口補強等は一部省略。順序は現場条件により変わります。独立校閲前。</p></section>`
 PhotoUI.side13();const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
 const scene=new T.Scene(),cam=new T.OrthographicCamera(-6,6,5,-5,.1,100)
-const ray=new T.Raycaster(),meshes=geometry(T,scene)
+const ray=new T.Raycaster(),meshes=geometry(T,scene,repairMode)
 let step=12,trade=0,sel=23,angle=-.48,pitch=.39,zoom=1,roof=false,wall=true,inside=false,skin=false,cut=false,ghost=false,explode=false,playing=false,timer,raf,started=0,focus=false
 const V=(...a)=>new T.Vector3(...a)
 const dir=new T.DirectionalLight(0xffffff,2.15);dir.position.set(5,9,4)
@@ -14158,12 +14247,12 @@ function refresh(){
  $('#prev10').disabled=step===1;$('#next10').disabled=step===12
  $('#stage10').value=step-1;$('#select10').value=sel
  const [name,g,id,,,desc]=parts[sel],info=stages[step-1]
- $('#tag10').textContent=names[g]+'　・　第'+birth[sel]+'工程から'
+ if(!repairMode)$('#tag10').textContent=names[g]+'　・　第'+birth[sel]+'工程から'
  $('#name10').textContent=(sel+1)+'　'+name
  $('#txt10').textContent=desc
  $('#rel10').innerHTML=link('lesson/'+id,'関連教材',null,'primary')+link('guide/'+id+'/check','監督員チェック',null,'soft')
  $('#how10').textContent=info[1];$('#audit10').textContent=info[2]
- $('#label10').textContent=step+' / 12　'+info[0]
+ if(!repairMode)$('#label10').textContent=step+' / 12　'+info[0]
  renderer.clippingPlanes=cut?[plane]:[]
  for(const m of meshes){
  const {id,at,y}=m.userData,selected=id===sel
@@ -14190,7 +14279,7 @@ function draw(now){
  for(const m of meshes)if(m.visible&&m.userData.at===step)m.position.y=m.userData.y+.65*(1-k)**2
  if(k<1)request();else started=0
  }
- renderer.render(scene,cam)
+ if(repairMode)run16(now);renderer.render(scene,cam)
  const pin=$('#pin10'),id=meshes.find(m=>m.userData.id===sel&&m.visible)
  if(!id){pin.hidden=true;return}
  const pos=id.userData.anchor.clone().add(id.position).project(cam)
@@ -14227,6 +14316,86 @@ const backView=addControl('視点を呼び出す',()=>{
 })
 backView.disabled=true
 backView.title='このモデルを開いている間のみ有効'
+
+const sequence=[
+['現地調査・照合',18,'共用廊下の既設灯と幹線ルートを、各階の盤・住戸番号に対応させます。','点滅区分と非常用の別、天井裏の配管と固定位置を確認。'],
+['入居中の養生',7,'床に養生材を敷き、作業範囲と通行帯を分離します。仮照明と避難経路を確保します。','停電の影響を受ける給水ポンプやオートロックを確認。断水の要否と代替手段、日時を管理者・居住者と調整。'],
+['既設設備撤去',7,'旧器具を取り外し、区分した既存幹線を撤去する例です。実際の切替順は仮設計画に従います。','専門作業者の停止・誤投入防止・無電圧確認が前提。残置回路、撤去跡と廃棄区分を記録。'],
+['幹線設備更新',9,'縦幹線と各階への分岐を順に表示します。住戸系統と共用動力の受電範囲を区別します。','支持、曲げ、区画貫通を照合。給排水管・換気経路との離隔、点検性を隠蔽前に確認。'],
+['共用灯のLED化',18,'廊下の新しい器具を順に取り付けます。既存開口を補修し、下地と支持位置を照合します。','負荷・突入電流と点滅器の適合を確認。非常用照明や誘導灯は別に扱います。'],
+['試験・検査',18,'責任者の復電判断を経て、区画ごとに点灯を確認。設備復旧を照合して養生を撤去します。','所定の電気試験、時刻制御と自動復帰、必要な照度、給水・共用設備の復旧を確認し、完成図に反映。']]
+let phase=0,elapsed=0,origin16=null,auto16=false,paused16=false
+const duration16=3900,reduce16=matchMedia('(prefers-reduced-motion: reduce)').matches
+function change16(i,auto=false){
+ phase=i;auto16=auto;paused16=false;elapsed=0;origin16=performance.now()
+ angle=2.92;pitch=.30;zoom=1.12;trade=0;inside=skin=roof=ghost=explode=cut=focus=false;wall=true
+ sel=sequence[i][1];refresh();sync16()
+}
+function sync16(){
+ const [name,,method,check]=sequence[phase]
+ $('#label10').textContent=(phase+1)+' / 6　'+name
+ $('#tag10').textContent=names[parts[sel][1]]+'　・　改修例'
+ $('#memo16').textContent=method
+ $('#audit16').textContent=check
+ $('#play16').textContent=paused16?'再開':origin16!==null?'一時停止':'連続再生'
+ phases16.forEach((b,i)=>pressed(b,i===phase))
+ $('#timeline16').value=elapsed/duration16
+}
+function run16(now){
+ if(origin16!==null){
+  elapsed=Math.min(duration16,Math.max(0,now-origin16))
+  if(elapsed===duration16){
+   origin16=null
+   if(auto16&&phase<5){change16(phase+1,true);return}
+   auto16=false
+  }else request()
+ }
+ if(origin16===null)sync16();else $('#timeline16').value=elapsed/duration16
+ const progress=reduce16?1:elapsed/duration16,lim=x=>Math.max(0,Math.min(1,x))
+ for(const m of meshes){
+  const {id,x,y,z,kind,index}=m.userData
+  if(!kind)continue
+  const t=lim((progress-index*.08)*2)
+  m.position.set(x,y,z);m.scale.copy(m.userData.startScale)
+  let show=true
+  if(kind==='oldLamp'||kind==='oldWire'){
+   const f=kind==='oldLamp'?t:lim((progress-.5)*2)
+   show=phase<2||(phase===2&&f<1)
+   if(phase===2){if(kind==='oldLamp'){m.position.y-=.9*f;m.position.z-=1.3*f*f}else m.scale.y*=1-f}
+  }else if(kind==='newLamp'){
+   show=phase>=4
+   if(phase===4){m.position.y-=.94*(1-t);m.position.z-=.45*(1-t)}
+   m.material.emissive.setHex(phase===5&&t>.5?0xffdb78:0)
+  }else if(kind==='newWire'){
+   show=phase>=3
+   if(phase===3){
+    const f=Math.abs(m.quaternion.w)>.99?lim(progress*2.3):lim((progress-.43)*2)
+    const dy=m.scale.y*(1-f)/2
+    m.position.add(V(0,-dy,0).applyQuaternion(m.quaternion));m.scale.y*=f;show=f>.001
+   }
+  }else{
+   const f=phase===1?t:phase===5?1-lim((progress-.62)*3):1
+   show=phase>0&&f>.001;m.scale.x*=f;m.position.x-=3.9*(1-f)
+  }
+  m.visible=show&&!inside&&(!trade||parts[id][1]===trade)
+ }
+}
+let phases16=[]
+if(repairMode){
+ const el=document.createElement('section');el.className='card';el.innerHTML='<div class="bar" id="steps16"></div><div class="bar"><button class="primary" id="play16">連続再生</button><button id="redo16">この工程を再生</button><progress id="timeline16" aria-label="工程進捗" max="1"></progress></div><p id="memo16"></p><b>監督員の確認</b><p id="audit16"></p>'
+ $('#trade10').before(el)
+ phases16=controls('#steps16',sequence.map(p=>p[0]),i=>change16(i))
+ $('#stage10').closest('section').removeAttribute('class')
+ $('#stage10').closest('section').style.display='none'
+ $('#select10').parentElement.hidden=true
+ $('#select10').parentElement.nextElementSibling.hidden=true
+ $('#play16').onclick=()=>{
+ if(origin16!==null){origin16=null;paused16=true;sync16()}
+ else if(paused16){paused16=false;origin16=performance.now()-elapsed;sync16();request()}
+ else change16(phase===5?0:phase,true)
+ }
+ $('#redo16').onclick=()=>change16(phase)
+}
 
 function pause(){clearTimeout(timer);playing=false;$('#play10').textContent=step===12?'最初から再生':'連続再生'}
 function stage(n,auto=false){
@@ -14272,23 +14441,24 @@ cv.onpointerup=e=>{
 cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001));request()};cv.ondblclick=()=>views[0].click()
 cv.onwebglcontextlost=()=>{if(cv.isConnected){stop();fallback()}}
 dispose=()=>{clearTimeout(fullSize);clearTimeout(timer);cancelAnimationFrame(raf);ro.disconnect();meshes.forEach(m=>{m.geometry.dispose();m.material.dispose()});renderer.dispose();renderer.forceContextLoss()}
-refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
+if(repairMode){change16(0);origin16=null;elapsed=duration16;sync16()}refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
 }
 return {open,stop,stages,parts}
 })()
 
 
 function housing15(){
-const list=apart.parts
-main.innerHTML=`<section class="card"><small>集合住宅・市営住宅　／　教育用試作</small><h1>住戸と共用部をつなぐ設備</h1>
-<p>架空のRC造3階・6戸。廊下側を上にした平面です。住戸の境、縦に通る配管、住戸への分岐を追いましょう。</p>
-${link('apart','3Dで建物を開く',null,'primary')}
-<svg viewBox="0 0 490 238" style="width:100%;max-height:300px" role="img" aria-label="基準階の平面"><rect x="64" y="5" width="418" height="42" fill="#d5e9f0"/><rect x="6" y="5" width="55" height="110" fill="#c9d4e0"/><rect x="64" y="49" width="418" height="143" fill="#fcf0d7"/><rect x="64" y="194" width="418" height="36" fill="#d3ece6"/><path d="M273 48V192" stroke="#925c50" stroke-width="9"/><path d="M145 74V40H355V74" stroke="#e48a15" stroke-width="6" fill="none"/><g font-size="15" text-anchor="middle" fill="#153550"><text x="34" y="38">階段</text><text x="265" y="25">共用廊下・幹線</text><text x="144" y="93">盤</text><text x="355" y="93">盤</text><text x="236" y="78">PS</text><text x="448" y="78">PS</text><text x="153" y="141">住戸 A</text><text x="388" y="141">住戸 B</text><text x="235" y="173">界壁 →</text><text x="270" y="218">バルコニー</text></g></svg>
-<h2>新築と改修の違い</h2>
-${[['調査','設備シャフトと住戸割りを上下階で照合','既存図と現地の違いを住戸ごとに調査'],['工事中','躯体施工前に開口・支持を協議','入居者と断水・停電・立入りを調整し、共用経路を確保'],['更新・試験','隠蔽前の記録と系統試験','仮照明、残す回路、既設開口の補修と復旧範囲を確認']].map(([n,a,b])=>'<details open><summary><b>'+n+'</b></summary><p>新築　'+a+'<br>改修　'+b+'</p></details>').join('')}
-<h2>部材から学ぶ</h2>${list.map(([name,g,id,,,txt],i)=>'<details><summary style="padding:12px">'+(i+1)+'　'+name+'</summary><p>'+txt+'</p>'+link('lesson/'+id,'関連教材')+link('guide/'+id+'/check','監督員チェック')+'</details>').join('')}
-<p>模式図は設備の位置関係の一例です。施工図・法令判定には使えません。</p></section>`
+const compare=[['現地調査','幹線と立て管の経路を上下階で照合。住戸ごとの分岐を図面で追います。','既存図と現地を照合し、残す設備と撤去範囲を住戸ごとに記録します。'],['工事中','躯体の施工前に開口・支持位置を協議し、配管と配線の交差を調整します。','居住者と停電・断水・入室を調整。仮照明を用意し、共用の避難経路を確保します。'],['試験・引渡し','隠蔽前の写真と系統ごとの試験記録を住戸番号に対応させます。','既存回路への影響、点灯制御、開口の復旧を確認し、変更点を完成図に残します。']]
+main.innerHTML=`<section class="card surface16"><div class="houseLead"><div><small>集合住宅・市営住宅　／　RC造 3階・6戸</small><h1>住戸と共用部をつなぐ設備</h1>
+<p>廊下側の幹線から、各住戸の分電盤へ。隣戸との界壁や、上下階を通る配管の位置を平面と立体で見比べましょう。</p>
+<div class="bar">${link('apart','新築を3Dで見る','blocks','primary')}${link('repair','改修の6工程','refresh-cw','soft')}</div></div>
+<figure><svg viewBox="0 0 490 238" style="width:100%;max-height:300px" role="img" aria-label="基準階の平面"><rect x="64" y="5" width="418" height="42" fill="#d5e9f0"/><rect x="6" y="5" width="55" height="110" fill="#c9d4e0"/><rect x="64" y="49" width="418" height="143" fill="#fcf0d7"/><rect x="64" y="194" width="418" height="36" fill="#d3ece6"/><path d="M273 48V192" stroke="#925c50" stroke-width="9"/><path d="M145 74V40H355V74" stroke="#e48a15" stroke-width="6" fill="none"/><g font-size="17" text-anchor="middle" fill="#153550"><text x="34" y="38">階段</text><text x="265" y="25">共用廊下・幹線</text><text x="144" y="93">盤</text><text x="355" y="93">盤</text><text x="236" y="78">PS</text><text x="448" y="78">PS</text><text x="153" y="141">住戸 A</text><text x="388" y="141">住戸 B</text><text x="229" y="173">界壁 →</text><text x="270" y="218">バルコニー</text></g></svg><figcaption>基準階の模式図　｜　橙は幹線と分岐、PSは配管スペース</figcaption></figure></div>
+<h2>新築と改修の違い</h2><div class="hCompare">${compare.map(([h,n,r])=>'<article><h3>'+h+'</h3><p><b>新築</b>'+n+'</p><p><b>改修</b>'+r+'</p></article>').join('')}</div>
+<h2>住戸と共用部の教材</h2><div class="bar">${['kwh','timesw','intercom','hotwater','balcony','partywall','tv-distribution','soil-stack'].map(k=>link('lesson/'+k,find(k).title,'book-open','soft')).join('')}</div>
+<h2>部材から学ぶ</h2><div class="part16">${apart.parts.map(([name,g,id,,,txt],i)=>'<details><summary>'+(i+1)+'　'+name+'</summary><div><p>'+txt+'</p><div class="bar">'+link('lesson/'+id,'関連教材','book-open')+link('guide/'+id+'/check','監督員チェック','clipboard-check')+'</div></div></details>').join('')}</div>
+<p>架空の教育用モデルです。実際の施工には設計図書と適用条件を確認してください。</p></section>`
 }
+
 
 const commitNormal12=values=>persist(values,true);
 const PhotoUI=(()=>{
@@ -15440,7 +15610,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.15.0")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.16.0")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.11.1｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.12.0｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -2913,6 +2913,17 @@ main:is(.expanded, :fullscreen) .lesson {
 .ph11 .pbtn.trial11{background:#fff5e5;color:#8a4e00;border-color:#f3d69f}
 @media(max-width:900px){.ph11 .doors11{grid-template-columns:1fr 1fr}.ph11 .portal11{padding:14px}.ph11 .doors11 .pbtn{font-size:15px}}
 @media(max-width:700px){.ph11 .ptwo{grid-template-columns:1fr}.ph11 .flow11 li{font-size:12px}.ph11 .pfoot{padding-inline:0}.ph11 .pfoot .pbtn,.ph11 .pbtn{font-size:14px;padding:8px}.ph11 .pfoot .pbtn:last-child{min-width:0}.ph11 .portal11{padding:12px}.ph11 .doors11{gap:6px}.ph11 .doors11 .pbtn{font-size:14px;padding:9px 3px;gap:4px}.ph11 .portal11 .pi{width:17px}.ph11 .pen11 .pbtn{font-size:14px;padding:9px}.ph11 .ptwo .pbtn.big11{min-height:60px;font-size:17px}.ph11 .pfoot .pi{display:none}.ph11 .flow11 li span{display:block}.ph11 .pbtn.choice11{min-height:49px}}
+</style><style>.ph11 .answer12{border-top:1px solid var(--edge);padding:14px 0}
+.ph11 .bubble12{margin:4px 0 14px 12%;padding:12px 15px;background:#e4f2ff;border-radius:15px 15px 0 15px;font-weight:700}
+.ph11 .answer12 h3{color:#1263ac;margin:10px 0}
+.ph11 .src12{padding:12px;background:#f2f6fc;margin:6px 0;border-radius:8px}
+.ph11 .matrix12{table-layout:fixed;width:100%;min-width:0;border-collapse:collapse;font-size:16px}
+.ph11 .matrix12 td,.ph11 .matrix12 th{padding:9px;border:1px solid var(--edge);white-space:normal}
+.ph11 .matrix12 th{background:#ebf4ff;color:var(--navy)}
+.ph11 .matrix12 th:first-child{width:23%}
+.ph11 #side12,.ph11 #phmsg{scroll-margin-top:95px}
+.ph11 .pbox textarea{white-space:pre-wrap}
+@media(max-width:600px){.ph11 .matrix12 td,.ph11 .matrix12 th{padding:5px;font-size:14px}}
 </style></head>
   <body>
     <header></header>
@@ -6946,6 +6957,18 @@ const fieldLimit =
   "独立技術校閲前の参考例です。施工可否や合否は契約図書、適用基準、関係者との協議に基づき判断してください。";
 const privateNote =
   "案件情報とメモはこのブラウザ内に保存します。同一オリジンの別アプリからも読み取れる可能性があります。保存キーの区別は機密保護になりません。組織の情報管理規則と専用配信環境の必要性を確認し、許可を得るまでは架空のデータだけを使用してください。正式な公文書管理システムの代替にはなりません。JSONは暗号化されません。取扱規程に従い、共有端末や保存先にご注意ください。";
+function ordinary12(){return {
+      format: bundle,
+      saved: nowStamp(),
+      stores: {
+        [requestKey]: requests,
+        [jobKey]: jobs,
+        [practiceKey]: practice,
+        [attemptKey]: attempts,
+        [key]: state,
+        [courseKey]: custom,
+      },
+    }}
 function exportJobs(id) {
   if (id)
     return saveFile("momo-" + id + ".json", {
@@ -7067,8 +7090,9 @@ function vault() {
     privateNote +
     '</p><div class="bar">' +
     btn("exportJobs()", "全データ保存", "download", "primary") +
+    btn("PhotoUI.zip12()", "通常＋写真を一括保存（ZIP）", "download") +
     fileLabel("JSONを復元") +
-    "</div><p>全データ・案件別・旧版学習バックアップに対応。講座単体のJSONは研修画面で復元します。直前の保存版は同じブラウザ内の1世代です。端末の消去には備えられないため定期的に書き出してください。</p>" +
+    `</div><p>ZIPは未暗号化です。持ち出しに注意。校閲・検索履歴を含み、80MBまで（写真JSONは64MB）。容量超過時は個別に保存してください。</p><div class="ph11"><label class="soft">一括ZIPを復元<input id="zip12" hidden type="file" accept=".zip" onchange="PhotoUI.restoreSet12(this)"></label><div id="restore12" role="status"></div></div><p>保存済みの記録のみ対象です。全データ・案件別・旧版学習バックアップに対応。講座単体のJSONは研修画面で復元します。直前の保存版は同じブラウザ内の1世代です。端末の消去には備えられないため定期的に書き出してください。</p>` +
     Object.entries(vaultNames())
       .map(
         ([k, v]) =>
@@ -11913,7 +11937,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.11.1</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.12.0</small></span>',
       null,
       "brand",
     ) +
@@ -11936,7 +11960,7 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.11.1　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.12.0　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
@@ -12000,7 +12024,7 @@ function render() {
   if(main.querySelector('.hero')) PhotoUI.home()
   if(route==='vault')main.insertAdjacentHTML('afterbegin','<div class="ph11"><p>全データJSONに写真・注釈・相談記録は含まれません。両方のJSONを保存してください。'+link('assist/history','写真専用バックアップ・復元')+'</p></div>')
   document.getElementById('backPhoto111')?.remove()
-  if(route!=='assist'&&PhotoUI.paused)main.insertAdjacentHTML('beforebegin','<p id="backPhoto111" style="text-align:center;margin:14px 0">'+link('assist/resume','写真と教材の比較に戻る')+'</p>')
+  if(route!=='assist'&&PhotoUI.paused)main.insertAdjacentHTML('beforebegin','<p id="backPhoto111" style="text-align:center;margin:14px 0">'+link('assist/resume','相談・写真の比較に戻る')+'</p>')
   animateMomo(route === "home" ? 3 : route === "stars" ? 8 : 0);
   window.scrollTo(0, 0);
 }
@@ -13666,6 +13690,7 @@ cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001));request()};cv.
 cv.onwebglcontextlost=()=>{if(cv.isConnected){stop();fallback()}}
 dispose=()=>{clearTimeout(fullSize);clearTimeout(timer);cancelAnimationFrame(raf);ro.disconnect();meshes.forEach(m=>{m.geometry.dispose();m.material.dispose()});renderer.dispose();renderer.forceContextLoss()}
 refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
+if(/^part[0-9]+$/.test(stageId)&&parts[+stageId.slice(4)]){choose(+stageId.slice(4),true);views[6].click()}
 }
 return {open,stop,stages}
 })()
@@ -13965,6 +13990,7 @@ return {open,stop,stages,parts}
 })()
 
 
+const commitNormal12=values=>persist(values,true);
 const PhotoUI=(()=>{
 const paths={
  camera:'M3 7h4l2-3h6l2 3h4v13H3Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
@@ -13996,7 +14022,7 @@ let r=fresh(),root,token=0,dbp,draft=null,busy=false,mode='arrow',color='#ef3324
 const opt=(k,x)=>'<option value="'+safe(k)+'">'+safe(x)+'</option>'
 const date=k=>new Date(k).toLocaleString('ja-JP')
 const msg=(t,ok=true)=>{const q=root?.querySelector('#phmsg');if(q){q.className=ok?'ok11':'hint11';q.textContent=t;q.hidden=!t;if(!ok&&t)q.scrollIntoView({block:"center"})}}
-function leave(){terms=null;token++;resize?.disconnect();resize=draw=im=null;root=null;hero=false}
+function leave(){silence12();terms=null;token++;resize?.disconnect();resize=draw=im=null;root=null;hero=false}
 function bind(el){
  root=el
  el.onclick=e=>{
@@ -14009,7 +14035,7 @@ function bind(el){
 function home(){
  const heroEl=main.querySelector('.hero')
  let seen=false;try{seen=!!pagesStorage.getItem('momo.assist111.guide')}catch{}
- heroEl.insertAdjacentHTML('afterend','<section class="ph11" id="portal11"><div class="pbox portal11"><div class="pbetween"><h2>桃ちゃんのAI現場アシスト</h2>'+intro+'</div><div class="doors11">'+B('camera','写真を撮って相談','camera','blue')+B('gallery','写真を選んで相談','gallery','green')+B('history','過去の相談記録','history')+B('guide','使い方ガイド','guide')+'</div><div class="pbetween"><span class="muted11">'+(seen?'教材と比較して端末に記録。自動回答はありません。':'初めての方へ　写真に印を付け、教材と見比べて保存できます。')+'</span>'+B('demo','写真なしで体験','sample','trial11')+'</div><p id="phmsg" role="status" hidden></p></div></section>')
+ heroEl.insertAdjacentHTML('afterend','<section class="ph11" id="portal11"><div class="pbox portal11"><div class="pbetween"><h2>桃ちゃんのAI現場アシスト</h2>'+intro+'</div><div class="doors11">'+B('camera','写真を撮って相談','camera','blue')+B('gallery','写真を選んで相談','gallery','green')+B('history','過去の相談記録','history')+B('guide','使い方ガイド','guide')+'</div><div class="pbetween"><span class="muted11">'+(seen?'教材と比較して端末に記録。自動回答はありません。':'初めての方へ　写真に印を付け、教材と見比べて保存できます。')+'</span>'+B('quick','かんたん相談','dot','blue')+B('practice12','模擬相談を体験','sample','mild')+B('demo','写真なしで体験','sample','trial11')+'</div><p id="phmsg" role="status" hidden></p></div></section>')
  bind($('#portal11'));hero=true
  try{pagesStorage.setItem('momo.assist111.guide','1')}catch{}
 }
@@ -14017,7 +14043,9 @@ function open(which){
  main.innerHTML='<section class="ph11" id="assist111"></section>'
  bind($('#assist111'))
 
- if(which==='history')historyPage().catch(()=>msg('端末内の記録を開けません。',false))
+ if(which==='quick')begin12()
+ else if(which==='practice12'){begin12();demo().catch(()=>msg('練習画像を開けません。',false))}
+ else if(which==='history')historyPage().catch(()=>msg('端末内の記録を開けません。',false))
  else if(which==='guide')guide()
  else if(which==='demo')demo().catch(()=>msg('練習画像の作成に失敗しました。',false))
  else if(which==='resume')step(r.step)
@@ -14025,6 +14053,7 @@ function open(which){
 }
 function reset(){expert=false;r=fresh();draft=null;mode='arrow';text='';step(1)}
 function show(html,notice=''){
+ silence12()
  token++;resize?.disconnect();resize=draw=im=null
  root.innerHTML='<div class="pbetween"><b>AI現場アシスト</b>'+intro+'</div><div id="phmsg" role="status" hidden></div>'+html
  msg(notice);window.scrollTo(0,0)
@@ -14054,7 +14083,7 @@ async function shrink(file,sample=false){
  }finally{URL.revokeObjectURL(src)}
 }
 async function demo(){
- r=fresh();draft=null;r.trial=true;r.lesson='pbox';r.keyword='P.BOX';mode='box'
+ const quick=!!r.quick;r=fresh();draft=null;r.trial=true;if(quick){r.quick=true;r.chat=new12();Object.assign(r.chat,{topic:'pbox',question:'この箱の用途と支持方法は？',fact:'左右に管が接続されている'})}r.lesson='pbox';r.keyword='P.BOX';mode='box'
  r.notes=['天井内の配管と箱','左右に配管が見える','プルボックスかもしれない','この箱の用途と支持方法を確認したい','']
  show('<p>練習用イラストを準備しています…</p>')
  const t=token,s=await shrink(new Blob([sampleSVG()],{type:'image/svg+xml'}),true)
@@ -14096,7 +14125,7 @@ function thumbs(){
 }
 function one(){
  const has=r.photos.length
- return '<p>撮影またはライブラリから選択します。1件4枚まで。</p><div class="ptwo">'+B('camera',has?'追加撮影':'写真を撮る','camera','blue big11')+B('gallery',has?'写真を追加':'写真を選択','gallery','green big11')+'</div><div class="pbetween"><b>登録済み '+has+' / 4枚</b><span id="space11" class="muted11"></span></div>'+thumbs()+(has?'<img class="preview11" alt="選択中の写真" src="'+r.photos[r.ix]+'"><div class="prow">'+B('replace','入替','gallery')+B('delete','削除','trash','danger')+'</div>':'<div class="prow">'+B('demo','サンプルで体験','sample','trial11')+B('free','写真なしで自由入力','pen')+'</div>')+'<small class="muted11">1枚32MBまで。長辺1600px以内のJPEGに縮小します。HEIC等は端末が開ける場合のみ。撮影できない場合はカメラ権限を確認し、写真選択に切り替えてください。</small><small class="muted11">'+limits+'</small>'
+ return (r.quick?'<h2>かんたん相談</h2><p>写真 → 印 → 質問。回答は教材を使った模擬例です。練習用画像をお使いください。</p>':'')+'<p>撮影またはライブラリから選択します。1件4枚まで。</p><div class="ptwo">'+B('camera',has?'追加撮影':'写真を撮る','camera','blue big11')+B('gallery',has?'写真を追加':'写真を選択','gallery','green big11')+'</div><div class="pbetween"><b>登録済み '+has+' / 4枚</b><span id="space11" class="muted11"></span></div>'+thumbs()+(has?'<img class="preview11" alt="選択中の写真" src="'+r.photos[r.ix]+'"><div class="prow">'+B('replace','入替','gallery')+B('delete','削除','trash','danger')+'</div>':'<div class="prow">'+B('demo','サンプルで体験','sample','trial11')+B('free','写真なしで自由入力','pen')+'</div>')+'<small class="muted11">1枚32MBまで。長辺1600px以内のJPEGに縮小します。HEIC等は端末が開ける場合のみ。撮影できない場合はカメラ権限を確認し、写真選択に切り替えてください。</small><small class="muted11">'+limits+'</small>'
 }
 function editor(){
  return thumbs()+'<div class="pen11">'+Object.entries(tools).map(([k,v])=>B('tool:'+k,v,k,'','aria-pressed="'+(mode===k)+'"')).join('')+'</div><div id="penTools" class="prow" style="margin-top:8px"><div class="pick11"><label for="phColor">色変更</label><input id="phColor" type="color" value="'+color+'"></div>'+B('undo','取消','undo')+B('redo','やり直し','redo')+B('wipe','全消去','trash')+'</div><input id="phText" aria-label="書き込む文字" maxlength="40" placeholder="文字を入力して写真をタップ" value="'+safe(text)+'" hidden><div id="phMove" class="prow" hidden>'+B('zoomout','− 縮小')+B('zoomin','＋ 拡大')+B('reset','全体表示')+'</div><small id="how11" class="muted11"></small><canvas class="pad11" aria-label="選択中の写真に注釈を書く"></canvas><div class="pbetween"><small>元画像は変更しません。注釈は取り消せます。</small>'+B('marksave','注釈を下書き保存','save','mild')+'</div>'
@@ -14195,7 +14224,7 @@ async function mount(){
 }
 function purpose(){return '<p>近いものを1つ選ぶと次へ進めます。あとから変更できます。</p><div class="ptwo">'+purposes.map((s,i)=>B('purpose:'+i,s,'','choice11','aria-pressed="'+(r.purpose===s)+'"')).join('')+'</div>'}
 function fields(){
- return '<p>必要な項目だけ入力できます。推定は確認できた事実と分けてください。</p>'+[3,0,1,2,4].map(i=>'<label>'+labels[i]+'<textarea rows="2" maxlength="1500" data-note="'+i+'" placeholder="'+['例　研修室の天井裏','例　箱に２本の管が接続されている','例　プルボックスかもしれない','例　どこで支持しているか確認したい','例　支持部の拡大写真を依頼'][i]+'">'+safe(r.notes[i])+'</textarea></label>').join('')+'<label>案件との紐付け<select id="phJob">'+opt('','案件未指定')+jobs.map(j=>opt(j.id,j.name)).join('')+(r.job&&!jobs.some(j=>j.id===r.job)?opt(r.job,'参照先の案件がありません'):'')+'</select></label>'
+ return B('start12','模擬相談へ','dot','mild')+'<p>必要な項目だけ入力できます。推定は確認できた事実と分けてください。</p>'+[3,0,1,2,4].map(i=>'<label>'+labels[i]+'<textarea rows="2" maxlength="1500" data-note="'+i+'" placeholder="'+['例　研修室の天井裏','例　箱に２本の管が接続されている','例　プルボックスかもしれない','例　どこで支持しているか確認したい','例　支持部の拡大写真を依頼'][i]+'">'+safe(r.notes[i])+'</textarea></label>').join('')+'<label>案件との紐付け<select id="phJob">'+opt('','案件未指定')+jobs.map(j=>opt(j.id,j.name)).join('')+(r.job&&!jobs.some(j=>j.id===r.job)?opt(r.job,'参照先の案件がありません'):'')+'</select></label>'
 }
 function compare(){
  return '<div class="pbetween"><p>キーワードを入力し、見比べたい教材を選んでください。</p>'+B('wide','説明モード','zoom')+'</div><div class="ptwo"><div class="photoCompare11">'+(r.photos.length?thumbs()+'<div class="scroll11"><img class="picture11" id="comparePhoto" alt="相談写真と注釈"></div>'+B('large','写真を拡大','zoom'):'<p>写真なしの記録です。</p>')+'<p>'+safe(r.notes[3]||r.purpose)+'</p></div><div><label>教材を検索<input id="phWord" maxlength="100" type="search" placeholder="例　P.BOX、ダクト、ECP" value="'+safe(r.keyword)+'"></label><select id="phLesson" aria-label="教材選択"></select><div id="phCompare"></div></div></div><small class="muted11">教材への移動時には相談を下書き保存します。ホームの「過去の相談記録」から再開できます。</small>'
@@ -14215,12 +14244,13 @@ function illustration(comic=false){
  $('#phCompare').innerHTML=l?'<div class="lesson11"><h3>'+safe(l.title)+'</h3><div class="prow">'+B('diagram','図解','','','aria-pressed="'+!comic+'"')+B('comic','漫画','','','aria-pressed="'+comic+'"')+'</div>'+(comic?l.comic.map(([who,x],i)=>scene(l,i)+'<p><b>'+safe(who)+'</b>　'+safe(x)+'</p>').join(''):fig(l.id)+'<p>'+safe(expert?l.detail||l.summary:l.summary)+'</p>'+B('expert',expert?'初心者向けに戻す':'詳しい解説'))+'<details open><summary>監督員の確認事項</summary><ul>'+l.checks.map(x=>'<li>'+safe(x)+'</li>').join('')+'</ul></details><small>独立校閲前。現場の良否は判定しません。</small><div class="prow">'+B('lesson','教材を開く','guide','mild')+B('check','監督員チェック')+B('model','天井内3D')+B('facility','施設3D')+'</div></div>':'<p>教材は任意です。未選択でも保存できます。</p>'
 }
 function summary(){
- return '<div class="ptwo"><div>'+thumbs()+(r.photos.length?'<img class="preview11" id="comparePhoto" alt="保存する注釈付き写真">':'写真なし')+'</div><div><b>'+safe(r.purpose||'自由入力')+'</b><p>'+r.photos.length+'枚 ・ 注釈'+r.marks.flat().length+'件</p>'+r.notes.map((x,i)=>x?'<p><b>'+labels[i]+'</b><br>'+safe(x)+'</p>':'').join('')+'<p>関連教材　'+safe(find(r.lesson)?.title||'未選択')+'</p><p>案件　'+safe(jobBy(r.job)?.name||(r.job?'参照先なし':'未指定'))+'</p></div></div><p class="hint11">端末内に新規保存します。写真の縮小コピーと注釈は別データです。端末のサイトデータを消す前に写真専用バックアップを取得してください。</p><span id="space11" class="muted11"></span>'
+ return (r.chat?B('start12','相談履歴と文案を開く（'+r.chat.turns.length+'件）','history','mild'):'')+'<div class="ptwo"><div>'+thumbs()+(r.photos.length?'<img class="preview11" id="comparePhoto" alt="保存する注釈付き写真">':'写真なし')+'</div><div><b>'+safe(r.purpose||'自由入力')+'</b><p>'+r.photos.length+'枚 ・ 注釈'+r.marks.flat().length+'件</p>'+r.notes.map((x,i)=>x?'<p><b>'+labels[i]+'</b><br>'+safe(x)+'</p>':'').join('')+'<p>関連教材　'+safe(find(r.lesson)?.title||'未選択')+'</p><p>案件　'+safe(jobBy(r.job)?.name||(r.job?'参照先なし':'未指定'))+'</p></div></div><p class="hint11">端末内に新規保存します。写真の縮小コピーと注釈は別データです。端末のサイトデータを消す前に写真専用バックアップを取得してください。</p><span id="space11" class="muted11"></span>'
 }
 function step(n,notice=''){
  r.step=n;redos=[];pan=[0,0];zoom=1
+ if(r.quick&&n===4)return desk12()
  const html=[one,editor,purpose,fields,compare,summary][n-1]()
- show('<div class="pbetween" style="margin-top:14px"><h1>STEP '+n+' / 6　'+headings[n-1]+'</h1>'+B('pause','中断して保存','pause')+'</div><ol class="flow11">'+['写真','注釈','目的','入力','比較','保存'].map((s,i)=>'<li '+(i===n-1?'aria-current="step"':i<n-1?'class="done"':'')+'>'+(i+1)+' <span>'+s+'</span></li>').join('')+'</ol>'+(r.trial?'<span class="badge11">練習用の記録 ・ 架空のイラスト</span>':'')+'<article id="phPanel" class="pbox">'+html+'</article><div class="pfoot">'+B('prev',n===1?'ホーム':'戻る','back')+B('continue','再開','history')+(n===6?B('save','相談記録を保存','save','blue'):B('next','次へ','next','blue',n===1&&!r.photos.length||n===3&&!r.purpose?'disabled':''))+'</div>',notice)
+ show('<div class="pbetween" style="margin-top:14px"><h1>STEP '+n+' / 6　'+headings[n-1]+'</h1>'+B('pause','中断して保存','pause')+'</div><ol class="flow11">'+['写真','注釈','目的','入力','比較','保存'].map((s,i)=>'<li '+(i===n-1?'aria-current="step"':i<n-1?'class="done"':'')+'>'+(i+1)+' <span>'+s+'</span></li>').join('')+'</ol>'+(r.quick?'<p>かんたん相談では目的選択を省略できます。</p>':'')+(r.trial?'<span class="badge11">練習用の記録 ・ 架空のイラスト</span>':'')+'<article id="phPanel" class="pbox">'+html+'</article><div class="pfoot">'+B('prev',n===1?'ホーム':'戻る','back')+B('continue','再開','history')+(n===6?B('save','相談記録を保存','save','blue'):B('next','次へ','next','blue',n===1&&!r.photos.length||n===3&&!r.purpose?'disabled':''))+'</div>',notice)
  const t=token
  if(n===1||n===6)space()
  if(n===1&&notice&&r.photos.length)requestAnimationFrame(()=>{if(token===t)$('#phmsg').scrollIntoView({block:'start'})})
@@ -14288,13 +14318,13 @@ async function historyPage(notice=''){
  const t=token,list=await all()
  if(t!==token)return
  list.sort((a,b)=>(b.record.modified||b.id)-(a.record.modified||a.id))
- show('<div class="pbetween"><h1>過去の相談記録　'+list.length+'件</h1>'+B('begin','新しい相談','camera','blue')+'</div><div class="pbox"><b>写真専用バックアップ　'+mb(bytes(list))+'</b><p>写真の縮小コピー・注釈・相談記録・下書きをまとめて保存します。通常の全データJSONには含まれません。案件・教材はIDのみです。</p><div class="prow">'+B('export','一括保存（JSON）','save','mild',list.length?'':'disabled')+B('import','復元するファイルを選択','history')+'</div><p id="space11"></p><small>未暗号化のため取扱注意。端末内データはブラウザの消去や容量不足で失われます。1ファイル64MBまで。共用端末や同じサイトの他アプリとの機密分離は保証されません。</small></div><div id="phImport"></div><div class="records11">'+(list.map(x=>'<article class="pbox">'+info(x)+'<div class="prow">'+B('load:'+x.id,x.record.status==='draft'?'再開':'内容を見る・複製','history','blue')+B('copy:'+x.id,'個別保存','save')+B('remove:'+x.id,'削除','trash','danger')+'</div></article>').join('')||'<p>まだ記録はありません。</p>')+'</div><a href="#home">ホームへ</a>',notice)
- const capacity=$('#space11');capacity.textContent='容量情報を取得中…'
+ show('<div class="pbetween"><h1>過去の相談記録　'+list.length+'件</h1>'+B('begin','新しい相談','camera','blue')+'</div><div class="pbox"><b>写真専用バックアップ　'+mb(bytes(list))+'</b><p>写真の縮小コピー・注釈・相談記録・模擬対話・文案・下書きをまとめて保存します。通常の全データJSONには含まれません。案件・教材はIDのみです。</p><div class="prow">'+B('export','一括保存（JSON）','save','mild',list.length?'':'disabled')+B('import','復元するファイルを選択','history')+'</div><p id="space11"></p><small>未暗号化のため取扱注意。端末内データはブラウザの消去や容量不足で失われます。1ファイル64MBまで。共用端末や同じサイトの他アプリとの機密分離は保証されません。</small></div><div id="phImport"></div><div class="records11">'+(list.map(x=>'<article class="pbox">'+info(x)+'<div class="prow">'+B('load:'+x.id,x.record.status==='draft'?'再開':'内容を見る・複製','history','blue')+B('copy:'+x.id,'個別保存','save')+B('remove:'+x.id,'削除','trash','danger')+'</div></article>').join('')||'<p>まだ記録はありません。</p>')+'</div><a href="#home">ホームへ</a>',notice)
+ findCases12(list);const capacity=$('#space11');capacity.textContent='容量情報を取得中…'
  try{const q=await navigator.storage.estimate();capacity.textContent=q.quota?'サイト全体の空き目安 '+mb(q.quota-q.usage):'空き容量は端末設定でご確認ください。'}catch{capacity.textContent='空き容量は端末設定でご確認ください。'}
 }
 function valid({id,record:v}){
  const str=x=>typeof x==='string'
- return Number.isSafeInteger(id)&&id>0&&id<8640000000000000&&v&&Array.isArray(v.notes)&&v.notes.length===5&&v.notes.every(str)&&str(v.lesson)&&(v.job==null||str(v.job)||Number.isSafeInteger(v.job))&&Array.isArray(v.photos)&&v.photos.length<=4&&v.photos.every(s=>str(s)&&/^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+=*$/.test(s))&&
+ return Number.isSafeInteger(id)&&id>0&&id<8640000000000000&&v&&Array.isArray(v.notes)&&v.notes.length===5&&v.notes.every(str)&&str(v.lesson)&&(v.job==null||str(v.job)||Number.isSafeInteger(v.job))&&Array.isArray(v.photos)&&v.photos.length<=4&&valid12(v)&&v.photos.every(s=>str(s)&&/^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+=*$/.test(s))&&
  (v.marks===undefined||Array.isArray(v.marks)&&v.photos.length===v.marks.length&&v.marks.every(ms=>Array.isArray(ms)&&ms.length<=150&&ms.every(m=>['pen','box','dot','arrow','text'].includes(m.type)&&str(m.text)&&m.text.length<=40&&str(m.color)&&/^#[0-9a-f]{6}$/i.test(m.color)&&Array.isArray(m.points)&&m.points.length>0&&m.points.length<=4001&&m.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isFinite(n)&&n>=0&&n<=1))))&&str(v.keyword)&&str(v.purpose)&&['saved','draft'].includes(v.status)&&Number.isSafeInteger(v.modified)&&Number.isInteger(v.step)&&v.step>=1&&v.step<=6&&Number.isInteger(v.ix)&&v.ix>=0&&v.ix<Math.max(1,v.photos.length)&&(v.step!==2||v.photos.length))
 }
 async function download11(id){
@@ -14315,13 +14345,13 @@ function restore11(){
  const data=JSON.parse(await f.text())
  if(data.format!=='momo-photos-v1'||!Array.isArray(data.items)||!data.items.length||!data.items.every(valid))throw Error()
  const old=await all(),ids=new Set(old.map(x=>x.id)),add=[]
- const fingerprint=v=>JSON.stringify([v.photos,v.notes,v.marks,v.lesson,v.job,v.purpose,v.status])
+ const fingerprint=v=>JSON.stringify([v.photos,v.notes,v.marks,v.lesson,v.job,v.purpose,v.status,v.chat?{...v.chat,approved:false}:null])
  const seen=new Set(old.map(x=>fingerprint(x.record)))
  for(const item of data.items){
  const {id,record:v}=item,key=fingerprint(v)
  if(ids.has(id)||seen.has(key))continue
  for(const pic of v.photos){const image=await decode(pic);if(Math.max(image.width,image.height)>4096)throw Error()}
- add.push(item);ids.add(id);seen.add(key)
+ if(v.chat)v.chat.approved=false;add.push(item);ids.add(id);seen.add(key)
  }
  if(t!==token)return
  msg('内容を確認してください。まだ復元していません。')
@@ -14337,6 +14367,240 @@ function restore11(){
  }
  input.click()
 }
+const cases12=[
+ [/防火区画|区画貫通|防火処理/,'防火区画貫通処理','firestop','区画の種類、壁床の構成、貫通物と開口寸法、認定範囲は？','既設開口と適用可能な工法を照合','経路・開口位置の再設計を協議','認定条件と実際の組合せの一致','新しい区画貫通の要否と構造確認'],
+ [/ダクト.*(幹線|ケーブル|ラック)|(幹線|ケーブル|ラック).*ダクト/,'空調ダクトと幹線の干渉','duct','保温・吊り材込みの断面、曲げと保守に必要な空間、梁下高さは？','ダクトの経路変更を協議','幹線のルート変更を協議','風量・圧損、点検口の位置','許容曲げ、支持荷重、離隔と電圧降下'],
+ [/電線管.*梁|梁.*電線管/,'電線管と鉄骨梁','steel','梁下の有効寸法と設計済みの設備開口は？ 無断穿孔はできません。','梁下の迂回を検討','計画済み開口の利用を照合','天井高さ・管の曲げ・支持先','構造担当の確認、開口と補強の設計条件'],
+ [/プルボックス|pbox/,'プルボックスの空間','pbox','ふたの開閉方向、通線時の作業範囲、固定先は？','向きと点検口の調整を協議','箱の位置と配管経路を再検討','工具の動作とふたの取外し','通線・支持・点検経路の再確認'],
+ [/照明.*(撤去|開口)|天井開口/,'照明撤去後の天井開口','led-renew','開口と器具の寸法、天井材、下地、撤去前調査の結果は？','開口対応部材の適用を確認','下地と仕上げの補修を協議','製品適合・重量と固定方法','天井性能・意匠・利用制限'],
+ [/室外機/,'室外機の設置空間','outdoor','型式、周囲の障害物、吸排気方向と保守寸法は？','現位置で向きの調整を検討','配置変更を協議','再循環の防止とメーカーの条件','配管長・荷重・騒音・搬出経路'],
+ [/外壁.*(防水|貫通)|貫通.*防水/,'外壁貫通部の防水','hood','外壁構成、貫通材、止水層と雨水経路は？','承認済み貫通詳細との照合','貫通位置・納まりの変更協議','止水層の連続と材料の相性','外壁保証と再施工の範囲'],
+ [/ケーブルラック|ラック.*支持/,'ケーブルラックの支持','rack','積載荷重、支持間隔、構造体と耐震条件は？','計画支持点で納まりを照合','支持計画変更を構造担当と協議','支持点の許容荷重と施工空間','追加荷重と耐震支持の再検討'],
+ [/点検.*(スペース|空間)|天井内.*点検/,'天井内の点検空間','service','手と工具が届く範囲、機器の取外し寸法、点検頻度は？','点検口の移動を協議','機器配置の見直しを協議','天井下地と防火・意匠条件','交換経路と接続部の変更範囲']
+]
+const stages12=['未確認','検討中','要協議','対応中','解決済み']
+const classify12=q=>cases12.find(x=>x[0].test(q.normalize('NFKC').toLowerCase().replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)).replace(/[.．\s]/g,'')))
+const caseFor12=t=>cases12.find(x=>x[1]===t?.issue)
+function detect12(q){
+ const text=normalizeTerm(q)
+ const auto=lessons.filter(l=>l.title.length>=2&&text.includes(normalizeTerm(l.title))).sort((a,b)=>b.title.length-a.title.length)[0]
+ return auto?.id||(/p\.?box/i.test(q.normalize('NFKC'))?'pbox':'')
+}
+function focus12(t){
+ const l=find(t.topic)
+ if(!l)return ''
+ const k=field90.parts.findIndex(p=>p[2]===l.id)
+ return '<div class="prow">'+B('to12:diagram','施工図解')+B('to12:comic','漫画')+B('to12:guide','写真・監督員チェック')+B('to12:scene',k>=0?'天井3Dで強調':'天井3D（参考）')+B('to12:town','図書館3D・施工順序')+B('to12:training','研修講座')+'</div>'
+}
+function findCases12(list){
+ const area=root.querySelector('.records11')
+ if(!area||!list.length)return
+ area.insertAdjacentHTML('beforebegin','<div class="pbox"><label>相談と類似事例を検索<input id="filter12" type="search" placeholder="案件・工種・部材・問題・採否・協議結果"></label><select id="state12" aria-label="対応状況">'+opt('','すべての状況')+stages12.map(x=>opt(x,x)).join('')+'</select><p id="total12"></p><small>過去の事例は適用条件を現場ごとに再確認してください。</small></div>')
+ const rows=list.map(({record:v},i)=>{
+ const c=v.chat||{},status=c.status||stages12[0],node=area.children[i]
+ node.insertAdjacentHTML('afterbegin','<span class="badge11">'+safe(status)+'</span>')
+ const terms=[jobBy(v.job)?.name,v.purpose,...v.notes,status,c.site,c.building,c.phase,c.result,c.pending,c.reason,choices12[c.plan],c.memo,find(v.lesson)?.title]
+ for(const t of c.turns||[]){const l=find(t.topic);terms.push(t.q,t.issue,t.ask,t.answer,t.site,l?.title,l?.timing,...(l?.trades||[]),...(caseFor12(t)||[]).slice(3))}
+ return {status,node,text:normalizeTerm(terms.join(' '))}
+ })
+ function run(){
+ const words=$('#filter12').value.trim().split(/\s+/).map(normalizeTerm),state=$('#state12').value
+ let n=0
+ for(const x of rows){x.node.hidden=!!((state&&x.status!==state)||!words.every(w=>x.text.includes(w)));if(!x.node.hidden)n++}
+ $('#total12').textContent=n+' / '+rows.length+'件'
+ }
+ $('#state12').onchange=run;$('#filter12').oninput=run;run()
+}
+function result12(c){
+ return '<div class="pbox"><h2>対応状況・案件</h2><div class="ptwo"><label>状況<select id="status12">'+stages12.map(x=>opt(x,x)).join('')+'</select></label><label>案件<select id="project12">'+opt('','未指定')+jobs.map(j=>opt(j.id,j.name)).join('')+'</select></label></div>'+[['building','建築物'],['phase','工程'],['pending','未解決事項'],['result','協議結果・採否']].map(([k,h])=>'<label>'+h+'<input maxlength="1500" data-c12="'+k+'" value="'+safe(c[k]||'')+'"></label>').join('')+'</div>'
+}
+let rec12=null,talk12=null
+function silence12(){
+ if(rec12){rec12.onresult=rec12.onerror=rec12.onend=null;try{rec12.abort()}catch{}rec12=null}
+ if(talk12){speechSynthesis.cancel();speechSynthesis.resume();talk12=null}
+}
+const choices12=['保留','A案を検討','B案を検討','両案を見送る']
+const docs12=['業者への質問','施工方法の検討依頼','施工協議事項','是正検討事項','工事打合簿','関係部署への説明','同行者への説明','要確認事項一覧','メール送付文']
+const prompts12=['どの部材ですか？','他設備と干渉しそうです','監督員は何を確認しますか？','施工方法を知りたい','業者への質問は？']
+const meta12=[['fact','見えていること（自分の観察）','例　箱の両側に管がある'],['size','寸法・離隔','実測値と単位。未測定なら空欄'],['drawing','図面・特記仕様書','図番、版、支持・点検条件など'],['site','現場条件・施工段階','例　天井を閉じる前、ダクトが近い']]
+function new12(){return {turns:[],question:'',topic:'',fact:'',size:'',drawing:'',site:'',plan:0,reason:'',doc:0,memo:'',approved:false}}
+const line12=(x,max=1500)=>typeof x==='string'&&x.length<=max
+function valid12(v){
+ if(v.quick!==undefined&&typeof v.quick!=='boolean')return false
+ const c=v.chat
+ if(!c)return !v.quick&&c===undefined
+ if(!v.marks||Array.isArray(c)||c.status!==undefined&&!stages12.includes(c.status)||!['building','phase','pending','result'].every(k=>c[k]===undefined||line12(c[k])))return false
+ return ['question','fact','size','drawing','site','reason','topic'].every(k=>line12(c[k]))&&line12(c.memo,16000)&&typeof c.approved==='boolean'&&[c.doc,c.plan].every((x,i)=>Number.isInteger(x)&&x>=0&&x<(i?4:7))&&Array.isArray(c.turns)&&c.turns.length<=30&&c.turns.every(t=>t&&t.kind==='local-example'&&[t.issue,t.via].every(x=>x===undefined||line12(x,120))&&['q','fact','size','drawing','site','topic','version','answer','ask'].every(k=>line12(t[k],6000))&&Number.isInteger(t.pic)&&t.pic>=-1&&t.pic<v.photos.length&&Number.isInteger(t.marks)&&t.marks>=0&&t.marks<=150&&Number.isSafeInteger(t.time))
+}
+function begin12(){
+ r=fresh();r.quick=true;r.chat=new12();draft=null;text='';mode='arrow';step(1)
+}
+function start12(){
+ r.quick=true
+ if(!r.chat){r.chat=new12();Object.assign(r.chat,{topic:r.lesson,question:r.notes[3],fact:r.notes[1],site:r.notes[0]})}
+ step(4)
+}
+function reference12(l){
+ if(!l)return '<p>対象教材が未指定です。根拠は未確認です。</p>'
+ return '<h3>照合する資料候補</h3><p>教材登録情報です。この相談への適用は未確認です。</p>'+((l.sources||[]).map(s=>'<div class="src12"><b>'+safe(s.name||'資料名未確認')+'</b><br>版　'+safe(s.edition||'未確認')+' ／ 該当箇所　'+safe(s.section||'未確認')+'<br>条件　'+safe(s.scope||'要照合')+'<br>参照先　'+safe(s.url||'個別の資料を確認')+'</div>').join('')||'登録資料なし')+'<p>一般資料とは別に、案件の契約図書・特記仕様書、採用機器の施工要領書を照合してください。</p>'
+}
+function thought12(c){
+ const q=c.question.trim()
+ const issue=classify12(q),topic=issue?.[2]||detect12(q)||c.topic,l=find(topic)
+ const scenario=issue||(!detect12(q)&&topic===c.turns.at(-1)?.topic?caseFor12(c.turns.at(-1)):null)
+ if(!q)return
+ const missing=[]
+ if(scenario)missing.push(scenario[3]);if(!topic)missing.push('部材候補を教材一覧から選べますか。')
+ if(!c.fact.trim())missing.push('実際に見えているものは何ですか。')
+ if(!c.size.trim())missing.push('実測した空き寸法と必要な点検寸法は分かりますか。')
+ if(!c.drawing.trim())missing.push('承認図・特記仕様書の版と該当箇所は分かりますか。')
+ if(!c.site.trim())missing.push('施工段階と近くの設備を教えてください。')
+ const caution='施工可否・適合性は判断できません。契約図書・適用基準を確認し、構造・防災・電気安全は専門技術者と協議してください。'
+ const lead=/干渉|重な|当た|ぶつか/.test(q)?'双方の外形に加え、支持位置と点検時の動作範囲を同じ断面図で確認します。':/業者|質問/.test(q)?'取付詳細図と現地の照合結果、変更の有無を業者に確認しましょう。':/監督|不良|問題|安全|通電|違反|良否/.test(q)?'現状を写真と図面に記録し、施工者に判定根拠と確認記録を求めましょう。':'図面記号、取付面や接続先と照らして部材を確認しましょう。'
+ const intro=/順序|順番|手順/.test(q)&&l?'工程例　'+l.before+' → '+l.title+' → '+l.after+'。現場条件により前後します。':/用途|何のため|説明|何という/.test(q)&&l?'用途　'+l.purpose+'。':lead
+ const answer=intro+(l?' 選択教材「'+l.title+'」では、'+l.summary+' '+(/方法|施工/.test(q)?l.detail:'')+' 確認例　'+l.checks.join(' ／ '):' 写真から部材を特定していません。')+' '+caution
+ return {kind:'local-example',time:Date.now(),q,pic:r.photos.length?r.ix:-1,marks:r.marks[r.ix]?.length||0,topic,issue:scenario?.[1]||'',via:issue||detect12(q)?'入力語の照合':'選択・前回の候補',version:atlas().release.version,answer,ask:missing.join(' ')||'入力条件は未照合です。変更権限と関係工種の合意を確認してください。',fact:c.fact,size:c.size,drawing:c.drawing,site:c.site}
+}
+function turns12(c){
+ return c.turns.map((t,i)=>{
+ const l=find(t.topic)
+ return '<article class="answer12"><div class="bubble12">'+safe(t.q)+'</div><b class="badge11">模擬回答 '+(i+1)+' ・ AI未接続</b><p>'+safe(date(t.time))+' ／ '+(t.pic<0?'写真なし':'写真'+(t.pic+1)+'・回答時の印'+t.marks+'件')+'</p><h3>先に確認したいこと</h3><p>'+safe(t.ask)+'</p><b>観察記録（利用者入力）</b><p>'+safe(t.fact||'未入力')+'</p><b>推定・候補</b><p>'+safe(l?l.title+'（'+(t.via||'入力情報')+'）':'未指定')+'。画像解析なし。</p><b>未確認</b><p>寸法・材質・型式・性能・良否・法令適合性</p><p>'+safe(t.answer)+'</p>'+(l?'<p><b>関連工種・施工時期の例</b><br>'+safe(l.trades.join('・')+' ／ '+l.timing)+'</p>':'')+'<details><summary>入力条件と資料候補 ／ 教材版 '+safe(t.version)+'</summary>'+meta12.slice(1).map(([k,h])=>'<p>'+h+'　'+safe(t[k]||'未入力')+'</p>').join('')+reference12(l)+'</details></article>'
+ }).reverse().join('')
+}
+const matrix12=[
+ ['施工性','支持先と施工余地を再確認','経路と曲がり、搬入条件を再検討'],
+ ['安全性','既存支持の強度と落下防止を照合','新しい支持先・区画・作業範囲を照合'],
+ ['品質','現位置で仕様を満たせるか確認','変更後の性能と許容範囲を照合'],
+ ['維持管理','点検口から手が届くか確認','移動先の取外し空間を確認'],
+ ['取り合い','断面を重ねて干渉を確認','関係工種と総合図を修正'],
+ ['工事費','追加支持・手戻りを見積り','材料増減・再施工を見積り'],
+ ['工程','確認に要する期間を調整','再設計・調達の期間を調整'],
+ ['設計変更','契約範囲との差分を照合','変更要否を発注者と事前協議'],
+ ['業者協議','現状寸法と根拠を依頼','代案図と工期・費用の差分を依頼'],
+ ['追加確認','未確認条件があれば保留','承認前に移設しない']]
+function plans12(c){
+ const t=c.turns.at(-1)
+ if(!t)return ''
+ const issue=caseFor12(t),a=issue?.[4]||'現位置の照合',b=issue?.[5]||'配置変更の協議'
+ const compare=[['施工方法',a,b],['採用条件',issue?.[6]||'現況と設計の一致',issue?.[7]||'変更手続きと適合確認'],['利点と難点','変更範囲を抑えられる可能性。既存の空間条件に制約','干渉解消の余地。再調整と費用の検討が必要'],...matrix12.slice(1)]
+ return '<div class="pbox"><h2>'+safe(issue?.[1]||'納まりの検討例')+'</h2><p>独立校閲前の比較例です。現場に当てはまらなければ保留してください。施工承認には使えません。</p><table class="matrix12"><thead><tr><th>観点</th><th>A案</th><th>B案</th></tr></thead><tbody>'+compare.map(row=>'<tr>'+row.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table><label>検討状況<select id="decision12">'+choices12.map((x,i)=>opt(i,x)).join('')+'</select></label><label>検討理由・保留条件<input maxlength="1500" data-c12="reason" value="'+safe(c.reason)+'"></label></div><div class="pbox"><h2>協議用の下書き</h2><p>自動送信・施工指示は行いません。</p><select aria-label="文書の種類" id="doc12">'+docs12.map((s,i)=>opt(i,s)).join('')+'</select>'+B('compose','文章案を作る','pen','mild')+'<textarea rows="7" aria-label="編集用の下書き" data-c12="memo" maxlength="16000">'+safe(c.memo)+'</textarea><label><input type="checkbox" id="approved12" style="width:auto;min-height:auto" '+(c.approved?'checked':'')+'> 文面を確認し、下書きの利用を承認</label>'+B('copy12','承認後にコピー')+B('download12','確認済み文案を端末に保存','save','','disabled')+'</div>'
+}
+function desk12(){
+ const c=r.chat,t=c.turns.at(-1)
+ show('<div class="pbetween"><h1>かんたん相談</h1>'+B('pause','中断して保存','pause')+'</div><div class="hint11">端末内の教材照合と模擬回答です。AI未接続。写真の自動認識・外部送信はありません。候補は検討用で、写真から施工の良否や法令適合性は判定できません。機密情報や個人情報は入力しないでください。</div><div class="ptwo"><div><div class="pbox">'+(r.photos.length?thumbs()+'<img class="preview11" id="comparePhoto" alt="相談する写真と注釈">'+B('edit12','印を付ける','pen'):'')+B('add12','写真を追加','camera')+'<p>選択中の写真と印の数を記録します。写真の内容は読み取りません。</p></div><div class="pbox"><h2>何を確認しますか？</h2><label>関連教材を絞る<input id="term12" type="search" placeholder="例　P.BOX、ダクト"></label><select id="topic12" aria-label="部材候補"></select><div class="prow">'+prompts12.map((s,i)=>B('prompt12:'+i,s,'','mild')).join('')+'</div><label>質問・追加質問<textarea data-c12="question" rows="3" maxlength="1500">'+safe(c.question)+'</textarea></label>'+B('mic12','音声入力を試す')+'<small id="micNote12" role="status"> 日本語の端末内認識のみ。非対応時は文字入力。</small><details '+(t?'open':'')+'><summary>観察したこと・寸法・図面・現場条件</summary>'+meta12.map(([k,h,p])=>'<label>'+h+'<textarea data-c12="'+k+'" placeholder="'+p+'" rows="2" maxlength="1500">'+safe(c[k])+'</textarea></label>').join('')+'</details>'+B('ask12',t?'追加質問の模擬回答を見る':'模擬回答を見る','next','blue big11')+'</div></div><div id="side12"><div class="pbox"><h2>相談の記録　'+c.turns.length+' / 30</h2>'+(t?'<div class="prow">'+B('read12','模擬回答を読む')+B('stop12','停止')+B('resume12','再開')+'</div><p id="sub12" role="status"></p>'+focus12(t)+turns12(c):'<p>質問を選ぶか、文章を入力してください。選んだ教材とキーワードを使い、確認の進め方を例示します。</p>')+'</div></div></div>'+plans12(c)+result12(c)+'<div class="prow">'+B('detail12','詳細相談へ','back')+B('compare12','図解・3Dと比較','guide','mild')+B('save','相談記録を保存','save','blue')+'</div>')
+ if(!t){const side=$('#side12');side.prepend(side.previousElementSibling.lastElementChild)}
+ $('#status12').value=c.status||stages12[0];$('#status12').onchange=e=>c.status=e.target.value
+ $('#project12').value=r.job||'';$('#project12').onchange=e=>{r.job=e.target.value||null;resetApproval()}
+ const target=$('#comparePhoto')
+ if(target)rendered(r.photos[r.ix],r.marks[r.ix]).then(s=>target.src=s).catch(()=>msg('画像を開けません。',false))
+ const resetApproval=()=>{c.approved=false;if($('#approved12')){$('#approved12').checked=false;sync()}}
+ const sync=()=>{root.querySelector('[data-act=copy12]').disabled=!c.approved||!c.memo.trim();root.querySelector('[data-act="download12"]').disabled=!c.approved||!c.memo.trim()}
+ for(const el of root.querySelectorAll('[data-c12]'))el.oninput=()=>{c[el.dataset.c12]=el.value;resetApproval()}
+ const list=$('#topic12')
+ function filter(){
+ const word=$('#term12').value.trim(),rows=word?Finder.match(terms??=Finder.build(),word).out.map(x=>x.r.l).filter(Boolean):lessons
+ list.innerHTML=opt('',rows.length?'部材候補を選ぶ（任意）':'一致なし・未指定')+rows.map(l=>opt(l.id,l.title)).join('')
+ if(!rows.some(l=>l.id===c.topic)){c.topic='';resetApproval()}
+ list.value=c.topic
+ }
+ filter();$('#term12').oninput=filter;list.onchange=()=>{c.topic=list.value;resetApproval()}
+ if(t){
+ $('#decision12').value=c.plan;$('#decision12').onchange=e=>{c.plan=+e.target.value;resetApproval()}
+ $('#doc12').value=c.doc;$('#doc12').onchange=e=>{c.doc=+e.target.value;resetApproval()}
+ $('#approved12').onchange=e=>{c.approved=e.target.checked;sync()};sync()
+ }
+}
+async function listen12(){
+ const S=window.SpeechRecognition,note=$('#micNote12'),el=root.querySelector('[data-c12="question"]')
+ note.textContent='端末内の日本語認識を確認中…'
+ try{
+ if(!S||!('processLocally' in S.prototype)||!S.available||await S.available({langs:['ja-JP'],processLocally:true})!=='available')throw Error()
+ if(!note.isConnected)return
+ if(!confirm('端末内認識で日本語を入力します。マイクを使いますか？')){note.textContent='取り消しました。文字入力できます。';return}
+ silence12();const s=rec12=new S();s.lang='ja-JP';s.processLocally=true
+ if(s.processLocally!==true)throw Error()
+ note.textContent='話してください。終了後に文章を確認してください。'
+ s.onresult=e=>{el.value=(el.value+e.results[0][0].transcript).slice(0,1500);el.oninput();note.textContent='文字を確認・修正してから模擬回答を開いてください。'}
+ s.onerror=()=>note.textContent='認識できません。文字入力をお使いください。'
+ s.start()
+ }catch{note.textContent='端末内の日本語認識が利用できません。文字入力をお使いください。'}
+}
+function actions12(a,i){
+ const c=r.chat,t=c?.turns.at(-1)
+ if(a==='start12'){if(r.step===4&&r.chat){r.chat.question=r.notes[3];r.chat.fact=r.notes[1];r.chat.site=r.notes[0]}return start12()}
+ if(a==='practice12'){begin12();return demo()}
+ if(a==='prompt12'){const f=root.querySelector('[data-c12="question"]');f.value=prompts12[+i];f.oninput();f.focus()}
+ if(a==='add12')step(1)
+ if(a==='edit12')step(2)
+ if(a==='mic12')return listen12()
+ if(a==='detail12'){r.quick=false;if(c.question)r.notes[3]=c.question;step(3)}
+ if(a==='compare12'){r.lesson=c.topic;r.keyword='';step(5)}
+ if(a==='ask12'){
+ if(c.memo&&c.approved&&!confirm('追加質問すると文案の承認が解除されます。続けますか？'))return
+ if(!c.question.trim()){msg('質問を入力するか、質問例を押してください。',false);return}
+ if(c.turns.length>=30){msg('30件に達しました。保存して別の相談を開始してください。',false);return}
+ const reply=thought12(c)
+ c.topic=reply.topic;c.turns.push(reply);r.lesson=c.topic;r.keyword='';r.notes[3]=reply.q;r.notes[1]=c.fact;r.notes[0]=c.site;c.question='';c.approved=false
+ desk12();$('#side12').scrollIntoView({block:'start'})
+ }
+ if(a==='compose'){
+ if(c.memo&&!confirm('現在の下書きを置き換えますか？'))return
+ const lead=['寸法・支持先と判断根拠をお知らせください。','代替案と施工性・安全性・工費・工程の差を提示願います。','関係工種で総合図を照合し、変更要否を協議したい。','現状と設計条件の差を照合し、是正の要否を検討願います。','協議結果・担当・期限は未決定。','施設利用への影響と必要な調整を共有します。','現地で注目箇所と図面を照合しましょう。','以下の未確認事項を担当者・期限とともに整理してください。','ご担当者様　以下の施工条件と検討案について、ご確認のうえ回答をお願いいたします。'][c.doc]
+ const el=root.querySelector('[data-c12="memo"]')
+ el.value=['【'+docs12[c.doc]+'・下書き／施工指示ではありません】',lead,'相談　'+t.q,'対象候補　'+(find(t.topic)?.title||'未指定'),...meta12.map(([k,h])=>h+'　'+(t[k]||'未確認')),'追加確認　'+t.ask,'候補　'+(caseFor12(t)?.slice(4,6).join(' ／ ')||'現位置の確認・変更協議'),'未解決　'+(c.pending||'未入力'),'協議結果　'+(c.result||'未入力'),'検討　'+choices12[c.plan]+' '+c.reason,'正式判断には契約図書・適用基準と専門技術者の確認が必要です。'].join('\n')
+ el.oninput();el.focus()
+ }
+ if(a==='copy12'&&c.approved&&c.memo.trim())return navigator.clipboard.writeText(c.memo).then(()=>{root.querySelector('[data-act=copy12]').textContent='コピー済み'}).catch(()=>msg('コピーできません。端末に保存してください。',false))
+ if(a==='download12'&&c.approved&&c.memo.trim()){
+ const e=document.createElement('a');e.download='momo-draft.txt';e.href=URL.createObjectURL(new Blob([c.memo],{type:'text/plain;charset=utf-8'}));e.click();setTimeout(()=>URL.revokeObjectURL(e.href),30000)
+ }
+ if(a==='read12'){
+ silence12()
+ const out=$('#sub12'),voice=window.speechSynthesis?.getVoices().find(v=>v.localService&&/^ja/i.test(v.lang))
+ if(!voice){out.textContent='端末内の日本語話者が見つかりません。本文をご覧ください。';return}
+ const s=talk12=new SpeechSynthesisUtterance('模擬回答。'+t.ask+' '+t.answer)
+ s.voice=voice;s.lang='ja-JP';out.textContent=s.text
+ s.onerror=()=>out.textContent='読み上げできません。本文をご覧ください。'
+ s.onend=()=>{if(talk12===s)talk12=null}
+ speechSynthesis.speak(s)
+ }
+ if(a==='stop12'&&talk12)speechSynthesis.pause()
+ if(a==='resume12'&&talk12)speechSynthesis.resume()
+}
+// ZIP32, stored entries. Keep each existing JSON independently restorable.
+function pack12(entries){
+ const table=Uint32Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=(n>>>1)^((n&1)?0xedb88320:0);return n})
+ const words=(...nums)=>new Uint8Array(nums.flatMap(x=>[x&255,(x>>>8)&255]))
+ const u32=x=>words(x,x>>>16),enc=new TextEncoder()
+ const files=[],directory=[]
+ let offset=0
+ const now=new Date(),time=(now.getHours()<<11)|(now.getMinutes()<<5)|(now.getSeconds()>>1),day=((now.getFullYear()-1980)<<9)|((now.getMonth()+1)<<5)|now.getDate()
+ for(const [filename,json] of entries){
+ const name=enc.encode(filename),data=enc.encode(json)
+ let crc=0xffffffff
+ for(let i=0;i<data.length;i++)crc=(crc>>>8)^table[(crc^data[i])&255]
+ const more=[words(20,0,0,time,day),u32(~crc),u32(data.length),u32(data.length),words(name.length,0)]
+ files.push(u32(0x04034b50),...more,name,data)
+ directory.push(u32(0x02014b50),words(20),...more,words(0,0,0,0,0),u32(offset),name)
+ offset+=30+name.length+data.length
+ }
+ const size=directory.reduce((n,v)=>n+v.length,0)
+ return new Blob([...files,...directory,u32(0x06054b50),words(0,0,entries.length,entries.length),u32(size),u32(offset),words(0)],{type:'application/zip'})
+}
+async function zip12(){
+ if(!confirm('案件・写真・注釈・相談履歴を含む暗号化されていないZIPです。許可された保存先でのみ保管しますか？'))return
+ try{
+ const records=await all(), photos=JSON.stringify({format:'momo-photos-v1',items:records})
+ 
+ if(new Blob([photos]).size>max){alert('写真JSONが64MBを超えます。個別保存と全データ保存を併用してください。');return}
+ const a=document.createElement('a')
+ a.download='momo-set-'+Date.now()+'.zip'
+ const zip=pack12([['momo-all.json',JSON.stringify(ordinary12())],['momo-photos.json',photos],['momo-extra.json',JSON.stringify(extra12())]])
+ if(zip.size>80*1024**2)throw Error()
+ a.href=URL.createObjectURL(zip)
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+ }catch{alert('一括保存できません。通常JSONと写真専用JSONを個別に保存してください。')}
+}
 async function act(a,i){
  if(hero){
  history.pushState(null,'','#assist/'+(keys().includes(a)?'start':a))
@@ -14346,6 +14610,11 @@ async function act(a,i){
  }
  const m=r.marks[r.ix]
  if(keys().includes(a))return picker(a==='camera')
+ if((a.endsWith('12')&&a!=='to12')||a==='compose')return actions12(a,i)
+ if(a==='next'&&r.step===2&&r.quick)return step(4)
+ if(a==='free'&&r.quick)return step(4)
+ if(a==='prev'&&r.step===5&&r.quick)return step(4)
+ if(['replace','delete'].includes(a)&&r.chat?.turns.some(t=>t.pic>=r.ix)){msg('質問に紐付いた写真番号を保持するため、追加または新しい相談をお使いください。',false);return}
  if(a==='begin')return reset()
  if(a==='demo')return demo()
  if(a==='guide')return guide()
@@ -14361,6 +14630,7 @@ async function act(a,i){
  if(a==='delete'&&confirm('この写真と注釈を編集画面から外しますか？')){
  r.photos.splice(r.ix,1);r.marks.splice(r.ix,1);r.ix=Math.max(0,r.ix-1);return step(1)
  }
+ if(a==='next'&&r.step===5&&r.quick)r.chat.topic=r.lesson
  if(a==='purpose'){r.purpose=purposes[+i];return step(3,'目的を選びました。「次へ」で相談内容を入力します。')}
  if(a==='tool'){mode=i;toolState();if(mode==='text')$('#phText').focus();return}
  if(['undo','redo','wipe','zoomin','zoomout','reset'].includes(a)){
@@ -14389,8 +14659,10 @@ async function act(a,i){
  mode='arrow';text=''
  return step(draft?r.step:6,draft?'下書きから再開しました。':'保存済みの記録です。「戻る」で編集し、別の記録として保存できます。')
  }
- const routes={request:'request',lesson:'lesson/'+r.lesson,check:'guide/'+r.lesson+'/check',model:'ceiling3d',facility:'town/library'}
- if(a==='continue'&&!r.photos.length&&!r.notes.some(Boolean)&&!r.purpose)return historyPage()
+ const target=r.chat?.turns.at(-1)?.topic,part=field90.parts.findIndex(p=>p[2]===target)
+ const dest={diagram:'lesson/'+target,comic:'lesson/'+target+'/comic',guide:'guide/'+target,scene:'ceiling3d/'+(part<0?'':'part'+part),town:'town/library',training:'training'}
+ const routes={to12:dest[i],request:'request',lesson:'lesson/'+r.lesson,check:'guide/'+r.lesson+'/check',model:'ceiling3d',facility:'town/library'}
+ if(a==='continue'&&!r.chat&&!r.photos.length&&!r.notes.some(Boolean)&&!r.purpose)return historyPage()
  if(['continue','marksave','pause','save'].includes(a)||routes[a]){
  busy=true
  try{
@@ -14403,7 +14675,127 @@ async function act(a,i){
  }finally{busy=false}
  }
 }
-return {open,home,leave,term:'',get paused(){return !!draft}}
+const reviewKey12='momo-construction-navi:review11'
+const readReview12=()=>JSON.parse(localStorage.getItem(reviewKey12)||'[]')
+const auditFields12='lessonId version location issue proposal source section severity status recheck reviewer method'.split(' ')
+function extra12(){
+ return {format:'momo-extra-v1',reviews:readReview12(),recent:JSON.parse(pagesStorage.getItem('search081')||'[]')}
+}
+const must12=ok=>{if(!ok)throw Error('format')}
+const crc12=data=>{
+ let crc=0xffffffff
+ for(const b of data){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+ return (~crc)>>>0
+}
+async function unpack12(file){
+ must12(file.size>0&&file.size<=80*1024**2)
+ const buf=await file.arrayBuffer(),d=new DataView(buf),u=i=>d.getUint32(i,true),w=i=>d.getUint16(i,true),decoder=new TextDecoder('utf-8',{fatal:true})
+ let pos=0;const json=[],starts=[],end=buf.byteLength-22
+ must12(u(end)===0x06054b50&&!w(end+20)&&!u(end+4)&&[2,3].includes(w(end+10))&&w(end+8)===w(end+10))
+ const names=['momo-all.json','momo-photos.json','momo-extra.json']
+ for(const name of names.slice(0,w(end+10))){
+  starts.push(pos)
+  const size=u(pos+18)
+  must12(u(pos)===0x04034b50&&!u(pos+6)&&size===u(pos+22)&&w(pos+26)===name.length&&!w(pos+28)&&size<=max)
+  must12(decoder.decode(new Uint8Array(buf,pos+30,name.length))===name)
+  const bytes=new Uint8Array(buf,pos+30+name.length,size)
+  must12(crc12(bytes)===u(pos+14))
+  json.push(JSON.parse(decoder.decode(bytes),(k,v)=>{must12(!['__proto__','constructor','prototype'].includes(k));return v}))
+  pos+=30+name.length+size
+ }
+ must12(u(end+16)===pos&&u(end+12)===end-pos)
+ for(const [i,start] of starts.entries()){
+  must12(u(pos)===0x02014b50&&u(pos+42)===start&&!u(pos+30)&&!w(pos+34))
+  for(let j=0;j<26;j++)must12(d.getUint8(pos+6+j)===d.getUint8(start+4+j))
+  must12(decoder.decode(new Uint8Array(buf,pos+46,names[i].length))===names[i]);pos+=46+names[i].length
+ }
+ must12(pos===end);return json
+}
+const fingerprint12=v=>JSON.stringify([v.photos,v.notes,v.marks,v.lesson,v.job,v.purpose,v.status,v.chat?{...v.chat,approved:false}:null])
+async function photoPlan12(items,old){
+ must12(Array.isArray(items)&&items.every(valid))
+ const ids=new Map(old.map(v=>[v.id,fingerprint12(v.record)])),seen=new Set(ids.values()),add=[]
+ let conflicts=0
+ for(const x of items){
+  const v=x.record,k=fingerprint12(v)
+  if(ids.has(x.id)&&ids.get(x.id)!==k){conflicts++;continue}
+  if(seen.has(k))continue
+  for(const pic of v.photos){const img=await decode(pic);must12(Math.max(img.width,img.height)<=4096)}
+  if(v.chat)v.chat.approved=false
+  add.push(x);seen.add(k);ids.set(x.id,k)
+ }
+ return {add,conflicts}
+}
+function signature12(rows){return JSON.stringify(rows.map(x=>[x.id,x.record.modified||0]))}
+async function restoreSet12(input){
+ const f=input.files[0],panel=$('#restore12')
+ if(!f)return
+ input.value='';input.disabled=true;panel.textContent='容量・形式・画像と重複を確認中…'
+ try{
+ const [ordinary,photos,extra]=await unpack12(f)
+ const values=ordinary.stores,keys=Object.keys(storeTests)
+ must12(ordinary.format===bundle&&plain(values)&&Object.keys(values).length===keys.length&&keys.every(k=>Object.hasOwn(values,k)&&storeTests[k](values[k])))
+ must12(photos.format==='momo-photos-v1')
+ const old=await all(),sig=signature12(old),plan=await photoPlan12(photos.items,old)
+ const review=readReview12(),revs=new Map(review.map(x=>[JSON.stringify(x),x]))
+ if(extra!==undefined){
+ must12(extra.format==='momo-extra-v1'&&Array.isArray(extra.recent)&&extra.recent.length<=12&&extra.recent.every(x=>line12(x,2000))&&Array.isArray(extra.reviews))
+ for(const row of extra.reviews){
+ must12(plain(row)&&auditFields12.every(k=>line12(row[k],2000)&&row[k].trim()&&row[k]!=='未入力')&&['AI','専門技術者','その他'].includes(row.method)&&lessons.some(l=>l.id===row.lessonId&&l.version===row.version))
+ const r=Object.fromEntries(auditFields12.map(k=>[k,row[k]]));revs.set(JSON.stringify(r),r)
+ }
+ }
+ const current=ordinary12().stores
+ const changed=keys.filter(k=>JSON.stringify(current[k])!==JSON.stringify(values[k]))
+ const orig=new Map([...keys.flatMap(k=>[k,k+'.prev',k+'.date']),'search081'].map(k=>[k,pagesStorage.getItem(k)]))
+ const audit=localStorage.getItem(reviewKey12)
+ panel.innerHTML='<div class="pbox"><h2>復元前の確認</h2><p>'+safe(f.name)+' ／ '+mb(f.size)+' ／ '+safe(ordinary.saved||'日時不明')+'</p><p>案件 '+current[jobKey].length+' → '+values[jobKey].length+'件、講座 '+values[courseKey].length+'件、解答 '+values[attemptKey].length+'件、お気に入り '+values[key].stars.length+'件</p><p>通常データの差分　'+(changed.map(k=>safe(vaultNames()[k])).join('、')||'なし')+'</p><p>追加する相談 '+plan.add.length+'件（写真 '+plan.add.reduce((n,x)=>n+x.record.photos.length,0)+'枚）／ 重複 '+(photos.items.length-plan.add.length-plan.conflicts)+'件 ／ ID競合 '+plan.conflicts+'件</p><p>校閲記録 '+(revs.size-review.length)+'件を追加。'+(extra?'検索履歴は統合し最新12件まで保持。':'旧ZIPのため校閲・検索履歴は変更しません。')+'</p><details><summary>追加する相談を見る</summary>'+plan.add.map(info).join('')+'</details><p>写真・校閲記録は追加のみ。競合は除外し、文案の利用承認は解除します。案件と相談の対応を復元後に照合してください。</p><label><input type="checkbox" id="replace12" style="width:auto"> 通常データの差分を置換する（案件・設定等は統合されません）</label><p>他のタブを閉じ、現在のデータを別に保存してください。</p><button class="pbtn blue" id="apply12">復元内容を確定</button><button class="pbtn" id="cancel12">中止</button></div>'
+ panel.scrollIntoView();$('#cancel12').onclick=()=>panel.textContent='復元を中止しました。'
+ $('#apply12').onclick=async e=>{
+ const replace=$('#replace12').checked
+ if(!confirm(replace?'通常データの差分を上書きし、相談・校閲記録を追加しますか？':'通常データを置換せず、相談・校閲記録と検索履歴だけ追加しますか？'))return
+ e.target.disabled=true;input.disabled=true
+ let wrote=false
+ try{
+ const d=await db()
+ await new Promise((yes,no)=>{
+ const tx=d.transaction('notes','readwrite'),s=tx.objectStore('notes'),rows=[]
+ tx.oncomplete=yes;tx.onabort=no
+ s.openCursor(null,'prev').onsuccess=e=>{
+ try{
+ const cur=e.target.result
+ if(cur){rows.push({id:cur.key,record:cur.value});cur.continue();return}
+ must12(signature12(rows)===sig&&[...orig].every(([k,v])=>pagesStorage.getItem(k)===v)&&localStorage.getItem(reviewKey12)===audit)
+ for(const x of plan.add)s.add(x.record,x.id)
+ s.count().onsuccess=()=>{
+ try{
+ wrote=true
+ if(extra){
+ if(revs.size!==review.length)localStorage.setItem(reviewKey12,JSON.stringify([...revs.values()]))
+ pagesStorage.setItem('search081',JSON.stringify([...new Set([...extra12().recent,...extra.recent])].slice(0,12)))
+ }
+ if(replace&&changed.length)must12(commitNormal12(Object.fromEntries(changed.map(k=>[k,values[k]]))))
+ }catch{tx.abort()}
+ }
+ }catch{tx.abort()}
+ }
+ })
+ initField();render();$('#restore12').textContent='復元しました。相談 '+plan.add.length+'件を追加。通常データは'+(replace?'復元済み':'変更なし')+'。'
+ }catch{
+ let failed=false
+ if(wrote){
+ for(const [k,v] of [...orig].reverse())try{if(pagesStorage.getItem(k)!==v)v===null?pagesStorage.removeItem(k):pagesStorage.setItem(k,v)}catch{failed=true}
+ try{if(localStorage.getItem(reviewKey12)!==audit)audit===null?localStorage.removeItem(reviewKey12):localStorage.setItem(reviewKey12,audit)}catch{failed=true}
+ initField()
+ }
+ panel.textContent=failed?'復旧できない項目があります。保存済みの別バックアップを確認してください。':'復元を中止しました。容量不足や別タブでの変更を確認してください。'
+ }finally{input.disabled=false}
+ }
+ }catch{panel.textContent='復元を中止しました。桃の一括ZIP（80MB以内）の形式・画像・校閲版を確認してください。既存記録は変更していません。'}
+ finally{input.disabled=false}
+}
+
+return {open,home,leave,restoreSet12,zip12,term:'',get paused(){return !!draft}}
 })()
 
 function nav11(){
@@ -14503,7 +14895,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.11.1")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.12.0")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

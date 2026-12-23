@@ -1,8 +1,8 @@
 // The build stamps every runtime response with its expected SHA-256.
-const expected = {"LICENSE-icons.txt":"ec839080fbf1d99f0f6cb40b1d8d136d1c231d1feefe3972a8dc09baceceafc2","LICENSE-three.txt":"852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d","content.json":"f4bef9f51c8de53b7166e8b907d6ea714fd4c2e390aac60f4357cc6beedcda34","icon192.png":"bfa415621bb21cdc01b12fa9cd6d2af15c8854061716d4fb2bb23dd211cfad76","icon512.png":"d735a6513ccfe3a182010c7a851962ac5ccde96f3daec30c973690d2c42d1402","index.html":"370cdd8842acc20df56c46e128a1c3970e689a0be964a81e5c065def3c12368f","manifest.webmanifest":"6f02d60bfc67f2ab9fdbd268cbc08259407c24238892f0a766eb8cf41e4da356","supplements.json":"d61ad57c5db49a6d27bf5076f7e39d78d6bcbcba21ca8bc4c3a1cd84b215f926","three.module.min.js":"3e690ac7d180b0aadf0891bea39eec643e29e2d3e75c99b18689518665f69ba6"};
+const expected = {"LICENSE-icons.txt":"ec839080fbf1d99f0f6cb40b1d8d136d1c231d1feefe3972a8dc09baceceafc2","LICENSE-three.txt":"852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d","content.json":"99c24cb2022d1997423cb77815999b883b642702e280038f03892ee513ec1505","icon192.png":"bfa415621bb21cdc01b12fa9cd6d2af15c8854061716d4fb2bb23dd211cfad76","icon512.png":"d735a6513ccfe3a182010c7a851962ac5ccde96f3daec30c973690d2c42d1402","index.html":"fe96742c0c473d9638249975ffe94d16be7b01ee9534c573208274d93644b070","manifest.webmanifest":"6f02d60bfc67f2ab9fdbd268cbc08259407c24238892f0a766eb8cf41e4da356","supplements.json":"d61ad57c5db49a6d27bf5076f7e39d78d6bcbcba21ca8bc4c3a1cd84b215f926","three.module.min.js":"3e690ac7d180b0aadf0891bea39eec643e29e2d3e75c99b18689518665f69ba6"};
 const base=self.registration.scope;
 const prefix="momo-pages:"+base+":";
-const cache=prefix+"a26fb0a62990aa7ef60e";
+const cache=prefix+"1298d0da1eeb12713b33";
 const paths=new Map(Object.keys(expected).map(path=>[new URL(path,base).href,path]));
 paths.set(base,"index.html");
 self.addEventListener("install",event=>event.waitUntil((async()=>{
@@ -22,7 +22,7 @@ self.addEventListener("install",event=>event.waitUntil((async()=>{
 })()));
 self.addEventListener("message",event=>{
  if(event.data==="momo-activate")event.waitUntil(self.skipWaiting());
- if(event.data==="momo-revision")event.ports[0]?.postMessage("a26fb0a62990aa7ef60e");
+ if(event.data==="momo-revision")event.ports[0]?.postMessage("1298d0da1eeb12713b33");
 });
 self.addEventListener("activate",event=>event.waitUntil((async()=>{
  await self.clients.claim();

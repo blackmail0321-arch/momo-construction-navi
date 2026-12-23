@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.14.0｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.15.0｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -10008,9 +10008,9 @@ function buildings() {
       .join("") +
     "</div>" +
     fieldCard(
-      "<h3>制作予定</h3>" +
+      link("housing","集合住宅・市営住宅 3Dと比較",null,"primary")+"<h3>制作予定</h3>" +
         Object.entries(a.buildings)
-          .filter(([k]) => !["school", "arena", "hall","office","civic"].includes(k))
+          .filter(([k]) => !["school", "arena", "hall","office","civic","housing"].includes(k))
           .map(
             ([k, v]) =>
               '<div class="sheet">' +
@@ -11702,7 +11702,7 @@ const reviewSets = [
   "漫画",
   "図解",
   "ナレーション",
-  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲","最優先5教材","改修・試験 新規6教材",
+  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲","最優先5教材","改修・試験 新規6教材","集合住宅 新規3教材",
 ];
 function reviewOptions() {
   return fieldCard(
@@ -11733,7 +11733,7 @@ function reviewExport(i) {
       null,
       a.hallRelease.added,
       a.hallDesign.items,null,null,null,null,lessons.filter(l=>l.office).map(l=>l.id),lessons.filter(l=>a.lessons[l.id].buildings.includes("office")&&!l.field90).map(l=>l.id),["pbox","hanger","cfix","ecp","seal","grate","crossbrace","erv","cassette","refrigerant","drain","spiral","flex","chamber"],lessons.filter(l=>l.trades[0]==='電気'||a.lessons[l.id].categories.includes('fire')).map(l=>l.id).sort((x,y)=>Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(y))-Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(x))),
-      ["firealarm","firestop","emergency-light","exit-sign","substation"], a.release.added,
+      ["firealarm","firestop","emergency-light","exit-sign","substation"], ["insulation-test","earth-test","lux-test","led-renew","protect-zone","waste-sort"],a.release.added,
     ][i];
   const out = {
     appVersion: data.version,
@@ -11948,7 +11948,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.14.0</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.15.0</small></span>',
       null,
       "brand",
     ) +
@@ -11971,13 +11971,13 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.14.0　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.15.0　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
   chapter = 0;
   filter = "";
-  town.stop();ceilingLab.stop();field90.stop(); if(route==='assist')PhotoUI.open(id);else if(route==='town')town.open(id,type);else if(route==='plan11')plan11(id);else if(route==='renew')renew11(Number(id)||0);else if(route==='audit11')audit11();else if(route==="ceiling3d")ceilingLab.open(id);else if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if(route==="community") compare11();else if (route === "buildings") {buildings();main.insertAdjacentHTML('afterbegin',link('community','公民館・図書館 3D ／ 新築と改修',null,'soft'))}
+  apart.stop();town.stop();ceilingLab.stop();field90.stop(); if(route==='housing')housing15();else if(route==='apart')apart.open(id,type);else if(route==='assist')PhotoUI.open(id);else if(route==='town')town.open(id,type);else if(route==='plan11')plan11(id);else if(route==='renew')renew11(Number(id)||0);else if(route==='audit11')audit11();else if(route==="ceiling3d")ceilingLab.open(id);else if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if(route==="community") compare11();else if (route === "buildings") {buildings();main.insertAdjacentHTML('afterbegin',link('community','公民館・図書館 3D ／ 新築と改修',null,'soft'))}
   else if (route === "inside") insidePage(id);
   else if (route === "office") arenaPage(id,type,false,true);
   else if (route === "office-inside") officeInside(id);
@@ -12070,7 +12070,7 @@ function home() {
  <h1>見て、聞いて、<br>学んで、<em>現場で活かす。</em></h1>
  <p>学校・アリーナ・ホールの工事を、一緒に学ぼう！</p>
  ${link(resume(l), (state.history.length ? "続きから学習する" : "学習をはじめる") + icon("arrow-right"), null, "primary")}${dog}</section>
- <p class="muted">研修用・独立技術校閲前です。施工承認や検査の合否判定には使用しないでください。</p>${atlasHome()}<div class="sectiontitle">${heading("学び方を選ぶ", "graduation-cap")}</div>
+ <p class="muted">研修用・独立技術校閲前です。施工承認や検査の合否判定には使用しないでください。</p>${link('housing','集合住宅・市営住宅　新築と改修',null,'soft')} ${link('apart','集合住宅 3Dを体験',null,'primary')}${atlasHome()}<div class="sectiontitle">${heading("学び方を選ぶ", "graduation-cap")}</div>
  <div class="menus">${[
    ["map", "建物ができるまで", "施工工程マップ"],
    ["comic", "漫画で学ぶ", "6コマで理解する"],
@@ -13274,7 +13274,22 @@ const art90=(()=>{
  const bad=n===4,c=bad?warn:teal,slab=r(85,55,430,24),beam=p('M105 78V220H495V78'),rod=p('M202 80V204M398 80V204'),pipe=r(95,135,130,22)+r(375,135,130,22),unit=r(175,125,250,75,'#b2e7e2')
  let a,b,e,h,caption
  switch(l.id){
-  case 'insulation-test':
+  case 'partywall':
+ a=slab+r(85,225,430,14)+t(174,172,'住戸 A')+t(424,172,'住戸 B')
+ b=p('M85 113H271 M329 113H515',blue,6)+r(280,bad?113:80,40,bad?112:145,teal)
+ e=bad?r(280,80,40,28,warn)+t(405,101,'上端を要確認',15,warn):t(175,105,'天井',15)+t(396,103,'上端納まり',15)
+ h=[300,100];caption='界壁の上端例（天井による例外は別途確認）';break
+case 'tv-distribution':
+ a=p('M120 141H237',blue,6)+t(160,123,'受信側')
+ b=r(237,86,111,126)+t(292,152,'分配器')+p('M348 112H488 M348 187H488',blue,6)
+ e=rep(2,i=>r(369,97+i*75,76,30,bad?warn:teal)+t(407,118+i*75,bad?'不明':'住戸 '+(i?'B':'A'),16,'white'))
+ h=[385,143];caption='同軸ケーブルと行先表示';break
+case 'soil-stack':
+ a=rep(3,i=>p('M88 '+(99+i*62)+'H269 M311 '+(99+i*62)+'H516',ink,7)+t(120,88+i*62,(3-i)+'階',15))
+ b=p('M290 57V247H378',blue,13)+rep(3,i=>p('M170 '+(77+i*62)+'h99l21 16',blue,7))
+ e=rep(3,i=>r(275,62+i*62,31,14,bad?warn:gold))+t(414,145,bad?'閉鎖前に再確認':'試験箇所を照合',17,c)
+ h=[290,133];caption='排水系統例（通気管・区画処理は省略）';break
+case 'insulation-test':
  a=r(114,60,120,169)+t(174,99,'分電盤')+r(144,127,60,55,'white')+p('M204 138H460 M204 168H460',blue,5)
  b=r(295,185,90,68,gold)+t(340,222,'MΩ')+p('M322 186L305 139M364 186L390 168',ink,3)
  e=bad?r(424,114,110,82,warn)+t(479,158,'接続中',16,'white'):r(479,114,74,82)+t(517,157,'分離',15)
@@ -14000,6 +14015,280 @@ refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
 return {open,stop,stages,parts}
 })()
 
+
+const apart=(()=>{
+let dispose=()=>{},generation=0
+const stop=()=>{generation++;dispose();dispose=()=>{}}
+const parts=[["地中梁・基礎",1,"gradebeam",0,0,"設備の地中引込と基礎の交差を確認。"],["RC柱",1,"jointbar",0,0,"開口位置と柱主筋の納まりを調整。"],["梁",1,"jointbar",0,0,"設備が通る高さを梁下で照合。"],["各階スラブ",1,"pour",0,0,"PSの開口と上下階の位置をそろえる。"],["屋根",1,"roof",0,0,"排水方向と立上りの防水を確認。"],["外壁・窓",1,"sash",0,0,"改修時は窓回りの止水と居住者の安全を調整。"],["住戸間の界壁",1,"partywall",0,0,"左右の住戸を仕切る。上端と貫通箇所を確認。"],["共用廊下",1,"protect-zone",0,0,"避難・通行を確保し作業帯を区分。"],["住戸分電盤",2,"distpanel",0,0,"玄関近くの例。回路表示と扉の操作空間を確認。"],["電気幹線",2,"trunk",0,0,"共用の縦経路から階別に分岐。計量方式は設計による。"],["テレビ共聴分配器",2,"tv-distribution",0,0,"機器収容箱で同軸の行先札を照合。"],["住戸内配線",2,"box",0,0,"間仕切りと家具に合わせてスイッチの位置を確認。"],["給水立て管",3,"ps",0,0,"水色は給水の例。止水区分と点検性を確認。"],["換気経路",3,"duct",0,0,"外壁の給排気口と梁の位置関係を確認。"],["排水立て管",3,"soil-stack",0,0,"橙の管。枝管合流と試験位置を隠蔽前に記録。"],["共用階段",1,"protect-zone",0,0,"階段の動線と照明更新の仮設計画を調整。"],["天井下地",1,"sysceil",0,0,"照明器具の支持先と点検口の干渉を確認。"],["天井仕上げ",1,"board",0,0,"天井上の確認を終えてから閉じる。"],["共用廊下照明",2,"led-renew",0,0,"管理区分と点灯制御を確認。更新では仮照明も検討。"],["バルコニー",1,"sash",0,0,"サッシ下端、排水、手すりの取り合いを確認。"],["住戸照明",2,"light",0,0,"器具位置と室用途、スイッチの対応を確認。"],["住戸内間仕切り",1,"stud",0,0,"内部の間仕切りと隣戸との界壁を区別。"],["設備シャフト",3,"ps",0,0,"共用管と住戸枝管の管理境界は図書で確認。"],["居室・家具",1,"coord",0,0,"左右2戸×3階の架空例。最上階を拡大して確認。"]];const birth=[1,2,3,4,5,5,6,6,7,7,7,7,8,8,8,9,10,11,12,6,12,9,8,12];const stages=[["基礎","地中の引込経路を調整。","埋戻し前の位置を記録。",0],["柱","各階の柱を構築。","鉄筋と設備の干渉を確認。",1],["梁","床を支える梁を構築。","貫通を独断で追加しない。",2],["床","住戸ごとに床を構築。","配管スリーブの上下を照合。",3],["外皮","屋根と外壁を納める。","外周の防水端部を確認。",4],["住戸境","界壁・廊下を施工。","界壁の上端と隙間を確認。",6],["電気","幹線から盤、住戸への経路を確認。","住戸番号と系統を突合。",9],["機械","上下階の立て管と枝管を接続。","漏れ試験の準備と区画処理を確認。",14],["動線と内装","階段や間仕切りの納まりを確認。","扉と避難動線の重なりに注意。",15],["天井下地","下地と機器位置を調整。","点検空間と支持先を確認。",16],["閉鎖","隠蔽部分を記録して天井を仕上げる。","指摘の是正と写真を照合。",17],["器具・試験","住戸と共用部を分けて試験。","系統表示と完成図を照合。",18]]
+function fallback(){main.innerHTML='<section class="card"><h1>施設</h1>3Dを開始できませんでした。'+link('housing','2D平面で学ぶ',null,'primary')+'</section>'}
+async function open(mode,stageId){
+ const token=++generation
+ main.innerHTML='施設を読み込んでいます… '+link('housing','2Dに戻る')
+ try{const T=await import('./three.module.min.js');if(token===generation)build(T,stageId)}
+ catch(e){if(token===generation){stop();fallback();console.warn(e.message)}}
+}
+function geometry(T,scene){
+const box=new T.BoxGeometry(),tube=new T.CylinderGeometry(.5,.5,1,12),meshes=[]
+const colors=[0x546f92,0xa3bbce,0xff8138,0xd69134,0xf1a33e,0xc1772b,0xf2a037,0x26a89d,0x299785,0x76c5bd,0xcf6248,0x328eb9,0x8196b1,0xffcd58,0xff9664,0x7190af]
+const V=(...a)=>new T.Vector3(...a)
+function solid(id,x,y,z,w,h,d,color=colors[id],at=birth[id],shape=box){
+ const material=new T.MeshStandardMaterial({color,roughness:.73,side:T.DoubleSide})
+ const m=new T.Mesh(shape,material);m.scale.set(w,h,d);m.position.set(x,y,z);m.userData={id,at,y}
+ scene.add(m);meshes.push(m);return m
+}
+function line(id,a,b,d,color,at){
+ const q=V(...a),v=V(...b).sub(q),m=solid(id,...q.addScaledVector(v,.5).toArray(),d,v.length(),d,color,at,tube)
+ m.quaternion.setFromUnitVectors(V(0,1,0),v.normalize())
+}
+const b=solid,navy=0x42627c,stone=0xa3b4c0,white=0xfffcf2,glass=0x92d5e5,oak=0xdca36f,amber=0xffae24,cyan=0x008ed0
+for(const x of [-4,0,4])for(const z of [-1.8,1.8]){
+ b(0,x,-1.72,z,.8,.42,.85,stone);b(0,x,-1.58,0,.32,.3,3.6,stone)
+ b(1,x,1.51,z,.21,6,.21,navy)
+}
+b(4,0,4.61,0,8.6,.16,4.33,0x328581)
+b(4,0,4.62,-2.52,8.45,.1,1.03,0x429593)
+for(const j of [2,1,0]){
+ const y=j*2-1.48
+ for(const z of [-1.8,1.8])b(2,0,y+1.9,z,8.1,.25,.23,navy)
+ b(3,0,y,0,8.24,.13,3.95,0xf0dabb)
+ b(6,0,y+1,0,.16,1.88,3.72,0xad776b)
+ b(7,0,y,-2.53,8.35,.13,1.12,stone)
+ b(7,0,y+.44,-3.04,8.3,.12,.055,navy)
+ b(19,0,y,2.39,8.3,.13,.93,white)
+ b(19,0,y+.42,2.84,8.3,.69,.06,0x4f919f)
+ for(const x of [-4,4])b(5,x,y+1,0,.13,1.9,3.62,white)
+ for(const x of [-2,2]){
+  b(5,x,y+1,-1.83,3.8,1.84,.1,white)
+  b(5,x,y+.78,-1.91,.77,1.4,.075,navy)
+  b(5,x,y+.91,1.82,3.74,1.64,.12,white)
+  b(5,x,y+.94,1.9,2.8,1.44,.06,glass)
+  for(const dx of [-1.4,0,1.4])b(5,x+dx,y+.94,1.95,.06,1.52,.04,navy)
+  b(21,x+.33,y+.89,-.45,2.35,1.65,.09,0xabc0c6)
+  b(8,x+.53,y+1.16,-1.68,.55,.53,.18,amber)
+  b(10,x-.66,y+1.16,-1.94,.33,.35,.14,0xe17e4f)
+  line(9,[.22,y+1.55,-2.04],[x+.53,y+1.55,-2.04],.075,amber)
+  line(9,[x+.53,y+1.55,-2.04],[x+.53,y+1.25,-1.68],.075,amber)
+  line(11,[x+.53,y+1.37,-1.6],[x+.53,y+1.64,.45],.05,0xf56c32)
+  b(13,x-1,y+1.54,-1,.29,.29,2.2,0x1d9485)
+  b(22,x+1.38,y+.93,-1.25,.73,1.81,.8,0xc4e3db)
+  for(const [id,dx,color] of [[14,1.22,0xd66525],[12,1.56,cyan]]){
+   line(id,[x+dx,y,-1.2],[x+dx,y+2,-1.2],.12,color)
+   line(id,[x+dx,y+.38,-1.2],[x+dx-.72,y+.45,-1.2],.08,color)
+  }
+  b(18,x,y+1.8,-2.48,.96,.08,.19,0xffbb34)
+  b(20,x+.53,y+1.58,.45,.91,.09,.37,0xffd047)
+  b(23,x,y+.45,.73,1.42,.1,.8,oak)
+  for(const dx of [-.6,.6])b(23,x+dx,y+.26,.73,.09,.4,.62,navy)
+  b(23,x-1.42,y+.28,.79,.67,.44,1.55,0x4e8a96)
+  b(23,x-1.72,y+.55,.79,.14,.36,1.56,0x31606c)
+ }
+ line(9,[.22,y,-2.04],[.22,y+2,-2.04],.13,amber)
+ for(let m=-4;m<=4;m++)b(16,m*.9,y+1.76,0,.045,.045,3.55,stone)
+ b(17,0,y+1.68,0,7.86,.045,3.5,white)
+ b(15,-4.63,y,-2.5,1.08,.16,1.13,stone)
+ if(j<2)for(let k=1;k<=14;k++){
+  const t=k<=7?k:14-k
+  b(15,k<=7?-4.36:-4.94,y+k/7,-2.06+t*.29,.56,.14,.32,navy)
+ }
+ if(j<2)b(15,-4.65,y+1,.31,1.16,.14,.53,stone)
+}
+const batches=new Map()
+for(const m of meshes){
+ const {id,at}=m.userData,key=id+'/'+at
+ m.updateMatrix()
+ if(!batches.has(key))batches.set(key,{id,at,anchor:m.position.clone(),xyz:[],normal:[],rgb:[],index:[]})
+ const b=batches.get(key),g=m.geometry.clone().applyMatrix4(m.matrix),offset=b.xyz.length/3
+ for(const j of g.index.array)b.index.push(j+offset)
+ b.xyz.push(...g.attributes.position.array);b.normal.push(...g.attributes.normal.array)
+ for(let i=0;i<g.attributes.position.count;i++)b.rgb.push(...m.material.color.toArray())
+ g.dispose();m.material.dispose();scene.remove(m)
+}
+tube.dispose();box.dispose()
+return Array.from(batches.values(),b=>{
+ const g=new T.BufferGeometry()
+ for(const [key,arr] of [['position',b.xyz],['normal',b.normal],['color',b.rgb]])g.setAttribute(key,new T.Float32BufferAttribute(arr,3))
+ g.setIndex(b.index)
+ const m=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide}))
+ m.material.forceSinglePass=true
+ m.userData={id:b.id,at:b.at,y:0,anchor:b.anchor}
+ scene.add(m)
+ return m
+})
+}
+
+function build(T,stageId){
+const names=['全工種','建築','電気','機械']
+main.innerHTML=`<section class="lab10"><div class="between"><h1>集合住宅 <small>3D</small></h1>${link('housing','2D平面へ',null,'soft')}</div>
+<div class="bar">${link('housing','平面・新築と改修')}${link('renew','照明更新')}</div><div class="bar" id="trade10"></div>
+<div class="grid10"><div><div class="viewer10"><canvas aria-label="施設の立体模型"></canvas><span id="label10"></span><output id="pin10"></output><small>ドラッグで回転 ・ タップで選択</small></div>
+<div class="bar" id="views10"></div><div class="bar" id="layers10"></div></div>
+<section class="card"><small id="tag10"></small><h2 id="name10"></h2><p id="txt10"></p><div class="bar" id="rel10"></div><label>部材を選ぶ<select id="select10"></select></label><small>一覧から選ぶと必要な工程まで進みます。</small></section></div>
+<section class="card"><div class="bar"><button id="prev10">前へ</button><button id="play10" class="primary">連続再生</button><button id="next10">次へ</button><select aria-label="工程" id="stage10"></select></div><p id="how10"></p><b>監督員の確認事項</b><p id="audit10"></p></section>
+<p>教育用の模式モデルです。施工図・BIMではありません。支持や開口補強等は一部省略。順序は現場条件により変わります。独立校閲前。</p></section>`
+PhotoUI.side13();const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
+const scene=new T.Scene(),cam=new T.OrthographicCamera(-6,6,5,-5,.1,100)
+const ray=new T.Raycaster(),meshes=geometry(T,scene)
+let step=12,trade=0,sel=23,angle=-.48,pitch=.39,zoom=1,roof=false,wall=true,inside=false,skin=false,cut=false,ghost=false,explode=false,playing=false,timer,raf,started=0,focus=false
+const V=(...a)=>new T.Vector3(...a)
+const dir=new T.DirectionalLight(0xffffff,2.15);dir.position.set(5,9,4)
+scene.add(new T.HemisphereLight(0xffffff,0xcfe0ff,1.92),dir)
+const plane=new T.Plane(V(0,0,-1),1.24)
+const controls=(id,labels,f)=>labels.map((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>f(i);$(id).append(b);return b})
+const trades=controls('#trade10',names,i=>{pause();inside=false;trade=i;const k=parts.findIndex((p,j)=>p[1]===i&&birth[j]<=step);if(i&&k>=0)sel=k;else if(!i)sel=stages[step-1][3];focus=false;refresh()})
+const views=controls('#views10',['初期視点','見上げ','真上','正面','−','＋','部材へ'],i=>{
+ if(i<4){angle=i===0?.53:0;pitch=[.44,-1.56,1.56,0][i];zoom=1;focus=false}
+ if(i===4||i===5)scale(i===4?.8:1.25)
+ if(i===6){focus=true;zoom=2.1}
+ request()})
+const layers=controls('#layers10',['透視','断面','分解','天井材','屋根','外壁','室内を見る'],i=>{if(i===0)ghost=!ghost;if(i===1){cut=!cut;focus=false;zoom=1};if(i===2)explode=!explode;if(i===3)skin=!skin;if(i===4)roof=!roof;if(i===5)wall=!wall;if(i===6){inside=!inside;if(inside){angle=-.48;cut=explode=false;wall=roof=skin=false;pitch=.82;trade=0;sel=step===12?23:3;ghost=false;focus=false;zoom=1}}else inside=false;started=0;refresh()})
+const options=(arr)=>arr.map(([s],i)=>'<option value="'+i+'">'+(i+1)+'　'+s+'</option>').join('')
+$('#stage10').innerHTML=options(stages);$('#select10').innerHTML=options(parts)
+const scale=k=>zoom=Math.min(4,Math.max(.58,zoom*k))
+function choose(i,fromList){
+ pause();inside=false;sel=i
+ if(fromList){trade=0;step=Math.max(step,birth[i]);cut=false;focus=false;zoom=1;pitch=.63;ghost=true;roof=i===4;wall=true;skin=i===17}
+ refresh()
+}
+$('#select10').onchange=e=>choose(+e.target.value,true)
+const pressed=(b,v)=>{b.className=v?'primary':'soft';b.setAttribute('aria-pressed',v)}
+function refresh(){
+ trades.forEach((b,i)=>{pressed(b,i===trade);b.disabled=i>0&&!parts.some((p,j)=>p[1]===i&&birth[j]<=step)})
+ layers.forEach((b,i)=>pressed(b,[ghost,cut,explode,skin,roof,wall,inside][i]))
+ layers[6].disabled=step<4;layers[3].disabled=step<11;layers[4].disabled=layers[5].disabled=step<5
+ $('#prev10').disabled=step===1;$('#next10').disabled=step===12
+ $('#stage10').value=step-1;$('#select10').value=sel
+ const [name,g,id,,,desc]=parts[sel],info=stages[step-1]
+ $('#tag10').textContent=names[g]+'　・　第'+birth[sel]+'工程から'
+ $('#name10').textContent=(sel+1)+'　'+name
+ $('#txt10').textContent=desc
+ $('#rel10').innerHTML=link('lesson/'+id,'関連教材',null,'primary')+link('guide/'+id+'/check','監督員チェック',null,'soft')
+ $('#how10').textContent=info[1];$('#audit10').textContent=info[2]
+ $('#label10').textContent=step+' / 12　'+info[0]
+ renderer.clippingPlanes=cut?[plane]:[]
+ for(const m of meshes){
+ const {id,at,y}=m.userData,selected=id===sel
+ m.visible=at<=step&&(!inside||[0,1,3,6,7,8,15,19,21,23].includes(id))&&(id!==17||skin)&&(id!==4||roof)&&(id!==5||wall)&&(!trade||parts[id][1]===trade)
+ m.position.y=y+(explode?([4,17,16].includes(id)?(id===4?2.3:id===17?1.3:.8):id===0?-1:0):0)
+ const mat=m.material
+ mat.emissive.setHex(selected?0x8b3904:0)
+ mat.opacity=selected?1:ghost?.16:id===5?.52:1
+ mat.transparent=mat.opacity<1;mat.depthWrite=!mat.transparent
+ }
+ request()
+}
+function request(){if(!raf)raf=requestAnimationFrame(draw)}
+function draw(now){
+ raf=0
+ const ratio=cv.clientWidth/Math.max(1,cv.clientHeight)
+ const h=Math.max(explode?7.2:5.5,6.8/ratio)/zoom
+ cam.left=-h*ratio;cam.right=h*ratio;cam.top=h;cam.bottom=-h;cam.updateProjectionMatrix()
+ const target=V(0,1.53,0)
+ if(focus){const bounds=new T.Box3();meshes.filter(m=>m.visible&&m.userData.id===sel).forEach(m=>bounds.expandByObject(m));bounds.getCenter(target)}
+ cam.position.copy(target).addScaledVector(V(Math.sin(angle)*Math.cos(pitch),Math.sin(pitch),Math.cos(angle)*Math.cos(pitch)),28);cam.lookAt(target)
+ if(started){
+ const k=Math.min(1,(now-started)/820)
+ for(const m of meshes)if(m.visible&&m.userData.at===step)m.position.y=m.userData.y+.65*(1-k)**2
+ if(k<1)request();else started=0
+ }
+ renderer.render(scene,cam)
+ const pin=$('#pin10'),id=meshes.find(m=>m.userData.id===sel&&m.visible)
+ if(!id){pin.hidden=true;return}
+ const pos=id.userData.anchor.clone().add(id.position).project(cam)
+ pin.textContent=parts[sel][0]
+ pin.style.left=Math.min(cv.clientWidth-88,Math.max(88,(pos.x+1)*cv.clientWidth/2))+'px'
+ pin.style.top=Math.min(cv.clientHeight-60,Math.max(42,(1-pos.y)*cv.clientHeight/2-36))+'px'
+ pin.hidden=cut||Math.abs(pos.x)>1||Math.abs(pos.y)>1
+}
+function resize(){
+ renderer.setPixelRatio(Math.min(1.5,window.devicePixelRatio||1))
+ renderer.setSize(cv.clientWidth,cv.clientHeight,false);request()
+}
+const ro=new ResizeObserver(resize);ro.observe(cv)
+const explainBar=document.createElement('div')
+explainBar.className='bar'
+const lab=cv.closest('.lab10')
+lab.querySelector('#layers10').after(explainBar)
+let savedView=null
+function addControl(title,f){
+ const b=document.createElement('button');b.textContent=title;b.onclick=()=>f(b);explainBar.append(b);return b
+}
+addControl('説明画面を拡大',b=>{
+ const on=lab.classList.toggle('wide11')
+ b.textContent=on?'説明を終了':'説明画面を拡大'
+ lab.scrollTop=0;request()
+})
+addControl('視点を保存',b=>{
+ savedView={angle,pitch,zoom,focus,sel};b.textContent='視点を上書き';backView.disabled=false
+})
+const backView=addControl('視点を呼び出す',()=>{
+ if(!savedView)return
+ if(savedView.focus)choose(savedView.sel,true)
+ angle=savedView.angle;pitch=savedView.pitch;zoom=savedView.zoom;focus=savedView.focus;request()
+})
+backView.disabled=true
+backView.title='このモデルを開いている間のみ有効'
+
+function pause(){clearTimeout(timer);playing=false;$('#play10').textContent=step===12?'最初から再生':'連続再生'}
+function stage(n,auto=false){
+ if(!auto)pause()
+ step=n;inside=false;trade=0;sel=stages[n-1][3];skin=n===11;roof=n===5;wall=n===5;explode=ghost=cut=focus=false;zoom=1
+ angle=-.48;pitch=.63
+ started=n===10||matchMedia('(prefers-reduced-motion:reduce)').matches?0:performance.now()
+ refresh()
+ if(auto&&n<12){$('#play10').textContent='一時停止';timer=setTimeout(()=>stage(step+1,true),4700)}
+ else pause()
+}
+$('#prev10').onclick=()=>stage(step-1);$('#next10').onclick=()=>stage(step+1)
+$('#stage10').onchange=e=>stage(+e.target.value+1)
+$('#play10').onclick=()=>{if(playing){pause();return}playing=true;stage(step===12?1:step,true)}
+const touches=new Map()
+let drag=false,fullSize
+function motionResolution(){
+ if(!fullSize)renderer.setPixelRatio(Math.min(.85,620/cv.clientWidth))
+ clearTimeout(fullSize)
+ fullSize=setTimeout(()=>{fullSize=null;resize()},250)
+}
+const distance=()=>{const [a,b]=touches.values();return Math.hypot(a.x-b.x,a.y-b.y)}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);touches.set(e.pointerId,{x:e.clientX,y:e.clientY});drag=touches.size>1}
+cv.onpointermove=e=>{
+ const a=touches.get(e.pointerId);if(!a)return
+ const dx=e.clientX-a.x,dy=e.clientY-a.y
+ if(!drag&&Math.abs(dx)+Math.abs(dy)<4)return
+ drag=true;motionResolution();const prev=touches.size===2?distance():0
+ a.x=e.clientX;a.y=e.clientY
+ if(prev)scale(distance()/prev)
+ else{angle-=dx*.009;pitch=Math.max(-1.565,Math.min(1.565,pitch+dy*.009))}
+ request()
+}
+cv.onpointercancel=e=>touches.delete(e.pointerId)
+cv.onpointerup=e=>{
+ touches.delete(e.pointerId);if(drag)return
+ const rect=cv.getBoundingClientRect()
+ ray.setFromCamera({x:2*(e.clientX-rect.left)/rect.width-1,y:1-2*(e.clientY-rect.top)/rect.height},cam)
+ const hits=ray.intersectObjects(meshes,false).filter(h=>h.object.visible&&(!cut||h.point.z<=plane.constant))
+ const hit=hits.find(h=>!h.object.material.transparent)||hits[0]
+ if(hit)choose(hit.object.userData.id,false)
+}
+cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001));request()};cv.ondblclick=()=>views[0].click()
+cv.onwebglcontextlost=()=>{if(cv.isConnected){stop();fallback()}}
+dispose=()=>{clearTimeout(fullSize);clearTimeout(timer);cancelAnimationFrame(raf);ro.disconnect();meshes.forEach(m=>{m.geometry.dispose();m.material.dispose()});renderer.dispose();renderer.forceContextLoss()}
+refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
+}
+return {open,stop,stages,parts}
+})()
+
+
+function housing15(){
+const list=apart.parts
+main.innerHTML=`<section class="card"><small>集合住宅・市営住宅　／　教育用試作</small><h1>住戸と共用部をつなぐ設備</h1>
+<p>架空のRC造3階・6戸。廊下側を上にした平面です。住戸の境、縦に通る配管、住戸への分岐を追いましょう。</p>
+${link('apart','3Dで建物を開く',null,'primary')}
+<svg viewBox="0 0 490 238" style="width:100%;max-height:300px" role="img" aria-label="基準階の平面"><rect x="64" y="5" width="418" height="42" fill="#d5e9f0"/><rect x="6" y="5" width="55" height="110" fill="#c9d4e0"/><rect x="64" y="49" width="418" height="143" fill="#fcf0d7"/><rect x="64" y="194" width="418" height="36" fill="#d3ece6"/><path d="M273 48V192" stroke="#925c50" stroke-width="9"/><path d="M145 74V40H355V74" stroke="#e48a15" stroke-width="6" fill="none"/><g font-size="15" text-anchor="middle" fill="#153550"><text x="34" y="38">階段</text><text x="265" y="25">共用廊下・幹線</text><text x="144" y="93">盤</text><text x="355" y="93">盤</text><text x="236" y="78">PS</text><text x="448" y="78">PS</text><text x="153" y="141">住戸 A</text><text x="388" y="141">住戸 B</text><text x="235" y="173">界壁 →</text><text x="270" y="218">バルコニー</text></g></svg>
+<h2>新築と改修の違い</h2>
+${[['調査','設備シャフトと住戸割りを上下階で照合','既存図と現地の違いを住戸ごとに調査'],['工事中','躯体施工前に開口・支持を協議','入居者と断水・停電・立入りを調整し、共用経路を確保'],['更新・試験','隠蔽前の記録と系統試験','仮照明、残す回路、既設開口の補修と復旧範囲を確認']].map(([n,a,b])=>'<details open><summary><b>'+n+'</b></summary><p>新築　'+a+'<br>改修　'+b+'</p></details>').join('')}
+<h2>部材から学ぶ</h2>${list.map(([name,g,id,,,txt],i)=>'<details><summary style="padding:12px">'+(i+1)+'　'+name+'</summary><p>'+txt+'</p>'+link('lesson/'+id,'関連教材')+link('guide/'+id+'/check','監督員チェック')+'</details>').join('')}
+<p>模式図は設備の位置関係の一例です。施工図・法令判定には使えません。</p></section>`
+}
 
 const commitNormal12=values=>persist(values,true);
 const PhotoUI=(()=>{
@@ -15151,7 +15440,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.14.0")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.15.0")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

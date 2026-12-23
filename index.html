@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.12.0｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.13.0｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -2924,6 +2924,17 @@ main:is(.expanded, :fullscreen) .lesson {
 .ph11 #side12,.ph11 #phmsg{scroll-margin-top:95px}
 .ph11 .pbox textarea{white-space:pre-wrap}
 @media(max-width:600px){.ph11 .matrix12 td,.ph11 .matrix12 th{padding:5px;font-size:14px}}
+</style><style>.guard13{width:min(94vw,770px);max-height:93dvh;overflow:auto;border:0;border-radius:20px;padding:20px;color:#173556;box-shadow:0 18px 55px #112f5150;line-height:1.6}
+.guard13::backdrop{background:#0d233ab5}
+.guard13 strong{font-size:20px}.guard13 .flag,.guard13 [role=status]:not(:empty){background:#e1f5ef;color:#095949;padding:10px;border-radius:10px;font-weight:700}
+.guard13 button{min-height:44px;padding:8px 14px;margin:4px 4px 4px 0;border-radius:12px;background:#edf4fc;color:#164a86;font-weight:700}
+.guard13 button[aria-pressed=true],.guard13 button.primary{color:white;background:#115bc5}
+.guard13 canvas,.guard13 img{display:block;width:100%;height:auto;margin:10px auto;border-radius:6px;touch-action:none}
+.guard13 img[hidden],.guard13 section[hidden]{display:none}
+.guard13 textarea,.guard13 input[type=password]{width:100%;padding:12px;border:1px solid #99b1ce;border-radius:10px;font:inherit}
+.guard13 label,.guard13 details{display:block;margin:12px 0}.guard13 input[type=checkbox]{width:20px;height:20px;vertical-align:middle}
+.guard13 section{border-top:1px solid #acd;margin-top:16px;overflow-wrap:anywhere}.guard13 button:disabled{opacity:.45}
+@media(min-width:740px){.grid10.pair13{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style></head>
   <body>
     <header></header>
@@ -7090,9 +7101,9 @@ function vault() {
     privateNote +
     '</p><div class="bar">' +
     btn("exportJobs()", "全データ保存", "download", "primary") +
-    btn("PhotoUI.zip12()", "通常＋写真を一括保存（ZIP）", "download") +
+    btn("PhotoUI.zip12(true)", "暗号化して一括保存", "download") + btn("PhotoUI.zip12()", "通常＋写真を一括保存（ZIP）", "download") +
     fileLabel("JSONを復元") +
-    `</div><p>ZIPは未暗号化です。持ち出しに注意。校閲・検索履歴を含み、80MBまで（写真JSONは64MB）。容量超過時は個別に保存してください。</p><div class="ph11"><label class="soft">一括ZIPを復元<input id="zip12" hidden type="file" accept=".zip" onchange="PhotoUI.restoreSet12(this)"></label><div id="restore12" role="status"></div></div><p>保存済みの記録のみ対象です。全データ・案件別・旧版学習バックアップに対応。講座単体のJSONは研修画面で復元します。直前の保存版は同じブラウザ内の1世代です。端末の消去には備えられないため定期的に書き出してください。</p>` +
+    `</div><p>通常ZIP・通常JSON・写真専用JSON・端末内データは未暗号化です。暗号化保存は .momo 形式です。持ち出しに注意。校閲・検索履歴を含み、80MBまで（写真JSONは64MB）。容量超過時は個別に保存してください。</p><div class="ph11"><label class="soft">ZIP・暗号化ファイルを復元<input id="zip12" hidden type="file" accept=".zip,.momo" onchange="PhotoUI.restoreSet12(this)"></label><div id="restore12" role="status"></div></div><p>保存済みの記録のみ対象です。全データ・案件別・旧版学習バックアップに対応。講座単体のJSONは研修画面で復元します。直前の保存版は同じブラウザ内の1世代です。端末の消去には備えられないため定期的に書き出してください。</p>` +
     Object.entries(vaultNames())
       .map(
         ([k, v]) =>
@@ -11937,7 +11948,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.12.0</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.13.0</small></span>',
       null,
       "brand",
     ) +
@@ -11960,7 +11971,7 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.12.0　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.13.0　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
@@ -13543,7 +13554,7 @@ main.innerHTML=`<section class="lab10"><div class="between"><h1>天井内設備 
 <section class="card"><small id="tag10"></small><h2 id="name10"></h2><p id="txt10"></p><div class="bar" id="rel10"></div><label>部材を選ぶ<select id="select10"></select></label><small>一覧から選ぶと必要な工程まで進みます。</small></section></div>
 <section class="card"><div class="bar"><button id="prev10">前へ</button><button id="play10" class="primary">連続再生</button><button id="next10">次へ</button><select aria-label="工程" id="stage10"></select></div><p id="how10"></p><b>監督員の確認事項</b><p id="audit10"></p></section>
 <p>教育用の模式モデルです。施工図・BIMではありません。支持や開口補強等は一部省略。順序は現場条件により変わります。独立校閲前。</p></section>`
-const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
+PhotoUI.side13();const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
 const scene=new T.Scene(),cam=new T.OrthographicCamera(-6,6,5,-5,.1,100)
 const ray=new T.Raycaster(),meshes=geometry(T,scene)
 let step=12,trade=0,sel=4,angle=.53,pitch=.44,zoom=1,skin=false,cut=false,ghost=false,explode=false,playing=false,timer,raf,started=0,focus=false
@@ -13837,7 +13848,7 @@ main.innerHTML=`<section class="lab10"><div class="between"><h1>${lib?'図書館
 <section class="card"><small id="tag10"></small><h2 id="name10"></h2><p id="txt10"></p><div class="bar" id="rel10"></div><label>部材を選ぶ<select id="select10"></select></label><small>一覧から選ぶと必要な工程まで進みます。</small></section></div>
 <section class="card"><div class="bar"><button id="prev10">前へ</button><button id="play10" class="primary">連続再生</button><button id="next10">次へ</button><select aria-label="工程" id="stage10"></select></div><p id="how10"></p><b>監督員の確認事項</b><p id="audit10"></p></section>
 <p>教育用の模式モデルです。施工図・BIMではありません。支持や開口補強等は一部省略。順序は現場条件により変わります。独立校閲前。</p></section>`
-const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
+PhotoUI.side13();const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
 const scene=new T.Scene(),cam=new T.OrthographicCamera(-6,6,5,-5,.1,100)
 const ray=new T.Raycaster(),meshes=geometry(T,scene)
 let step=12,trade=0,sel=23,angle=-.48,pitch=.68,zoom=1,roof=false,wall=true,inside=false,skin=false,cut=false,ghost=false,explode=false,playing=false,timer,raf,started=0,focus=false
@@ -14442,7 +14453,7 @@ function start12(){
 }
 function reference12(l){
  if(!l)return '<p>対象教材が未指定です。根拠は未確認です。</p>'
- return '<h3>照合する資料候補</h3><p>教材登録情報です。この相談への適用は未確認です。</p>'+((l.sources||[]).map(s=>'<div class="src12"><b>'+safe(s.name||'資料名未確認')+'</b><br>版　'+safe(s.edition||'未確認')+' ／ 該当箇所　'+safe(s.section||'未確認')+'<br>条件　'+safe(s.scope||'要照合')+'<br>参照先　'+safe(s.url||'個別の資料を確認')+'</div>').join('')||'登録資料なし')+'<p>一般資料とは別に、案件の契約図書・特記仕様書、採用機器の施工要領書を照合してください。</p>'
+ return '<h3>照合する資料候補</h3><p>この相談の一次資料確認日　未確認。教材登録情報です。この相談への適用は未確認です。</p>'+((l.sources||[]).map(s=>'<div class="src12"><b>'+safe(s.name||'資料名未確認')+'</b><br>版　'+safe(s.edition||'未確認')+' ／ 該当箇所　'+safe(s.section||'未確認')+'<br>条件　'+safe(s.scope||'要照合')+'<br>参照先　'+safe(s.url||'個別の資料を確認')+'</div>').join('')||'登録資料なし')+'<p>一般資料とは別に、案件の契約図書・特記仕様書、採用機器の施工要領書を照合してください。</p>'
 }
 function thought12(c){
  const q=c.question.trim()
@@ -14485,9 +14496,133 @@ function plans12(c){
  const compare=[['施工方法',a,b],['採用条件',issue?.[6]||'現況と設計の一致',issue?.[7]||'変更手続きと適合確認'],['利点と難点','変更範囲を抑えられる可能性。既存の空間条件に制約','干渉解消の余地。再調整と費用の検討が必要'],...matrix12.slice(1)]
  return '<div class="pbox"><h2>'+safe(issue?.[1]||'納まりの検討例')+'</h2><p>独立校閲前の比較例です。現場に当てはまらなければ保留してください。施工承認には使えません。</p><table class="matrix12"><thead><tr><th>観点</th><th>A案</th><th>B案</th></tr></thead><tbody>'+compare.map(row=>'<tr>'+row.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table><label>検討状況<select id="decision12">'+choices12.map((x,i)=>opt(i,x)).join('')+'</select></label><label>検討理由・保留条件<input maxlength="1500" data-c12="reason" value="'+safe(c.reason)+'"></label></div><div class="pbox"><h2>協議用の下書き</h2><p>自動送信・施工指示は行いません。</p><select aria-label="文書の種類" id="doc12">'+docs12.map((s,i)=>opt(i,s)).join('')+'</select>'+B('compose','文章案を作る','pen','mild')+'<textarea rows="7" aria-label="編集用の下書き" data-c12="memo" maxlength="16000">'+safe(c.memo)+'</textarea><label><input type="checkbox" id="approved12" style="width:auto;min-height:auto" '+(c.approved?'checked':'')+'> 文面を確認し、下書きの利用を承認</label>'+B('copy12','承認後にコピー')+B('download12','確認済み文案を端末に保存','save','','disabled')+'</div>'
 }
+function dialog13(title,body){
+ const d=document.createElement('dialog')
+ d.className='guard13'
+ d.innerHTML='<header style="position:static;display:flex;justify-content:space-between;align-items:center"><strong>'+title+'</strong><button type="button">閉じる</button></header>'+body
+ d.querySelector('button').onclick=()=>d.close()
+ document.body.appendChild(d);d.showModal()
+ const close=()=>d.close()
+ window.addEventListener('hashchange',close)
+ d.onclose=()=>{window.removeEventListener('hashchange',close);d.remove()}
+ return d
+}
+async function guard13(){
+ const src=r.photos[r.ix],q=r.chat.question.trim()
+ const d=dialog13('送信前の確認練習',`
+ <p class="flag">端末内の模擬承認のみ。外部AIに送信しません。加工しても外部送信が許可されるわけではありません。</p>
+ ${src?`<p>① 写真${r.ix+1}のみ。道具を選び、指で対角線を引いて範囲を指定してください。相談用の印は含みません。</p>
+ <div class="tools"><button aria-pressed="true">塗りつぶす</button><button>切り抜く</button><button>ぼかす</button><button>戻す</button></div>
+ <canvas aria-label="写真の保護範囲"></canvas>
+ <p>顔・施設名・図面・銘板や番号は黒で隠してください。自動顔認識・自動マスキングはありません。ぼかしでは読める場合があります。切り抜きまたは黒塗りを必ず行ってください。</p>`:'<p>① 写真なし。文章のみを確認します。</p>'}
+ <label>② 今回の質問だけを確認（原文は変更しません）<textarea maxlength="1800" placeholder="場所や人名を外した質問を入力"></textarea></label>
+ <button class="primary" id="make13">③ 確認用コピーを作成</button>
+ <div role="status"></div><section hidden><h3>この内容だけを使用</h3><img hidden alt="加工後の画像"><p class="text"></p><small>模擬処理に限り使用。履歴は件数・日時のみ直近20件をこのタブに保持。閉じると加工内容は破棄されます。</small>
+ <label><input type="checkbox"> 加工後の画像と質問を最終確認しました。変更時は再承認が必要です。架空の内容で、表示した範囲のみ端末内の模擬処理に使用します</label>
+ <button disabled class="primary" id="agree13">承認して模擬確認（送信なし）</button></section><details><summary>模擬確認履歴・削除</summary><div></div><button>履歴を消す</button></details>`)
+ const el=s=>d.querySelector(s),note=el('[role=status]'),area=el('textarea'),panel=el('section'),ok=el('#agree13'),box=el('input'),img=el('img'),make=el('#make13')
+ const key='momo-construction-navi:drylog13'
+ let log=[]
+ try{log=JSON.parse(sessionStorage.getItem(key)||'[]')}catch{}
+ function history13(){el('details div').textContent=log.join(' ｜ ')||'記録なし'}
+ history13()
+ el('details button').onclick=()=>{log=[];sessionStorage.removeItem(key);history13()}
+ area.value=q.slice(0,1800)
+ let canvas=el('canvas'),mode=0,start,base,ops=[],payload=null
+ function invalidate(){
+  payload=null;panel.hidden=true;box.checked=false;ok.disabled=true;img.removeAttribute('src');note.textContent=''
+ }
+ area.oninput=invalidate
+ if(src){
+  make.disabled=true
+  base=new Image();base.src=src
+  try{await base.decode()}catch{note.textContent='画像を開けません。';return}
+  const ctx=canvas.getContext('2d',{willReadFrequently:true})
+  function paint(){
+   canvas.width=base.width;canvas.height=base.height;ctx.drawImage(base,0,0)
+   for(const [tool,x,y,w,h] of ops){
+    if(tool===1){
+     const px=ctx.getImageData(x,y,w,h);canvas.width=w;canvas.height=h;ctx.putImageData(px,0,0)
+    }else if(tool===2){
+     const tmp=document.createElement('canvas');tmp.width=Math.max(1,Math.floor(w/28));tmp.height=Math.max(1,Math.floor(h/28))
+     tmp.getContext('2d').drawImage(canvas,x,y,w,h,0,0,tmp.width,tmp.height)
+     ctx.drawImage(tmp,x,y,w,h)
+    }else{ctx.fillStyle='#000';ctx.fillRect(x,y,w,h)}
+   }
+  }
+  paint();make.disabled=false
+  const tools=[...d.querySelectorAll('.tools button')]
+  tools.forEach((b,i)=>b.onclick=()=>{
+   if(i===3){ops.pop();invalidate();paint();return}
+   mode=i;tools.slice(0,3).forEach((t,j)=>t.setAttribute('aria-pressed',String(i===j)))
+  })
+  function pt(e){
+   const rect=canvas.getBoundingClientRect()
+   return [Math.round(canvas.width*Math.max(0,Math.min(1,(e.clientX-rect.left)/rect.width))),Math.round(canvas.height*Math.max(0,Math.min(1,(e.clientY-rect.top)/rect.height)))]
+  }
+  canvas.onpointerdown=e=>{if(start)return;invalidate();canvas.setPointerCapture(e.pointerId);start=[...pt(e),e.pointerId];make.disabled=true}
+  function mark(e,end=false){
+   if(!start||start[2]!==e.pointerId)return
+   const [a,b]=start,[u,v]=pt(e),x=Math.min(u,a),y=Math.min(v,b),w=Math.abs(u-a),h=Math.abs(v-b)
+   if(end){
+    start=null;make.disabled=false
+    if(w>=5&&h>=5&&ops.length<32)ops.push([mode,x,y,w,h])
+    else note.textContent='少し広く囲んでください。最大32操作です。'
+    paint()
+   }else{paint();ctx.strokeStyle='#ff543e';ctx.lineWidth=Math.max(2,canvas.width/220);ctx.strokeRect(x,y,w,h)}
+  }
+  canvas.onpointermove=e=>mark(e);canvas.onpointerup=e=>mark(e,true)
+  canvas.onpointercancel=()=>{start=null;make.disabled=false;paint()}
+ }
+ make.onclick=()=>{
+  invalidate()
+  if(!area.value.trim()){note.textContent='質問を入力してください。';return}
+  if(src&&!ops.some(([t,,,w,h])=>t===0||t===1&&(w<base.width||h<base.height))){note.textContent='切り抜きまたは黒塗りで不要部分を除いてください。';return}
+  const jpeg=src?canvas.toDataURL('image/jpeg',0.86):null
+  if(src&&(!jpeg.startsWith('data:image/jpeg;base64,')||jpeg.length>4194304)){note.textContent='画像を小さく切り抜いてください。';return}
+  payload=Object.freeze({question:area.value.trim(),jpeg})
+  if(src){img.src=jpeg;img.hidden=false}
+  el('.text').textContent=payload.question;panel.hidden=false;panel.scrollIntoView({block:'nearest'})
+ }
+ box.onchange=()=>ok.disabled=!box.checked||!payload
+ ok.onclick=()=>{
+  if(!box.checked||!payload||payload.question!==area.value.trim())return
+  const count=payload.jpeg?1:0
+  log.unshift(new Date().toLocaleString('ja-JP')+'　模擬 '+count+'枚');log=log.slice(0,20)
+  invalidate();history13()
+  note.textContent='確認完了。送信0件。画像解析なし。閉じて端末内相談へ戻れます。'
+  try{sessionStorage.setItem(key,JSON.stringify(log))}catch{note.textContent+=' 履歴は保存できません。'}
+ }
+}
+function password13(save){
+ return new Promise(resolve=>{
+ const d=dialog13(save?'暗号化して保存':'復元前の認証',`<form><p>端末内で処理します。パスワードを忘れると復元できません。アプリ全体の安全性を保証するものではありません。別に安全に保管してください。大容量ファイルはメモリ不足にご注意ください。</p><label>パスワード（12文字以上）<input type="password" autocomplete="off" minlength="12" maxlength="128" required></label>${save?'<label>もう一度入力<input required type="password" autocomplete="off"></label>':''}<p role="alert"></p><button class="primary">${save?'暗号化する':'認証して内容を確認'}</button></form>`)
+ d.addEventListener('close',()=>resolve(null))
+ d.querySelector('form').onsubmit=e=>{
+  e.preventDefault()
+  const [a,b]=d.querySelectorAll('input')
+  if(b&&a.value!==b.value){d.querySelector('[role=alert]').textContent='入力が一致しません。';return}
+  resolve(a.value);d.close()
+ }
+ })
+}
+async function vault13(blob,save){
+ const pw=await password13(save)
+ if(!pw)return null
+ const bytes=new Uint8Array(await blob.arrayBuffer()),enc=new TextEncoder(),tag=enc.encode('MOMOZIP1')
+ const header=save?crypto.getRandomValues(new Uint8Array(36)):bytes.slice(0,36)
+ if(save)header.set(tag)
+ else must12(header.length===36&&tag.every((v,i)=>v===header[i]))
+ const k=await crypto.subtle.importKey('raw',enc.encode(pw),'PBKDF2',false,['deriveKey'])
+ const op=save?'encrypt':'decrypt'
+ const derived=await crypto.subtle.deriveKey({name:'PBKDF2',salt:header.slice(8,24),iterations:600000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,[op])
+ const output=await crypto.subtle[op]({name:'AES-GCM',iv:header.slice(24),additionalData:header,tagLength:128},derived,save?bytes:bytes.subarray(36))
+ return save?new Blob([header,output]):new File([output],'復号済み.zip')
+}
+
 function desk12(){
  const c=r.chat,t=c.turns.at(-1)
- show('<div class="pbetween"><h1>かんたん相談</h1>'+B('pause','中断して保存','pause')+'</div><div class="hint11">端末内の教材照合と模擬回答です。AI未接続。写真の自動認識・外部送信はありません。候補は検討用で、写真から施工の良否や法令適合性は判定できません。機密情報や個人情報は入力しないでください。</div><div class="ptwo"><div><div class="pbox">'+(r.photos.length?thumbs()+'<img class="preview11" id="comparePhoto" alt="相談する写真と注釈">'+B('edit12','印を付ける','pen'):'')+B('add12','写真を追加','camera')+'<p>選択中の写真と印の数を記録します。写真の内容は読み取りません。</p></div><div class="pbox"><h2>何を確認しますか？</h2><label>関連教材を絞る<input id="term12" type="search" placeholder="例　P.BOX、ダクト"></label><select id="topic12" aria-label="部材候補"></select><div class="prow">'+prompts12.map((s,i)=>B('prompt12:'+i,s,'','mild')).join('')+'</div><label>質問・追加質問<textarea data-c12="question" rows="3" maxlength="1500">'+safe(c.question)+'</textarea></label>'+B('mic12','音声入力を試す')+'<small id="micNote12" role="status"> 日本語の端末内認識のみ。非対応時は文字入力。</small><details '+(t?'open':'')+'><summary>観察したこと・寸法・図面・現場条件</summary>'+meta12.map(([k,h,p])=>'<label>'+h+'<textarea data-c12="'+k+'" placeholder="'+p+'" rows="2" maxlength="1500">'+safe(c[k])+'</textarea></label>').join('')+'</details>'+B('ask12',t?'追加質問の模擬回答を見る':'模擬回答を見る','next','blue big11')+'</div></div><div id="side12"><div class="pbox"><h2>相談の記録　'+c.turns.length+' / 30</h2>'+(t?'<div class="prow">'+B('read12','模擬回答を読む')+B('stop12','停止')+B('resume12','再開')+'</div><p id="sub12" role="status"></p>'+focus12(t)+turns12(c):'<p>質問を選ぶか、文章を入力してください。選んだ教材とキーワードを使い、確認の進め方を例示します。</p>')+'</div></div></div>'+plans12(c)+result12(c)+'<div class="prow">'+B('detail12','詳細相談へ','back')+B('compare12','図解・3Dと比較','guide','mild')+B('save','相談記録を保存','save','blue')+'</div>')
+ show('<div class="pbetween"><h1>かんたん相談</h1>'+B('pause','中断して保存','pause')+'</div><div class="hint11">端末内の教材照合と模擬回答です。AI未接続。写真の自動認識・外部送信はありません。候補は検討用で、写真から施工の良否や法令適合性は判定できません。機密情報や個人情報は入力しないでください。</div>'+B('protect13','写真保護・送信前の確認練習','shield','blue')+'<div class="ptwo"><div><div class="pbox">'+(r.photos.length?thumbs()+'<img class="preview11" id="comparePhoto" alt="相談する写真と注釈">'+B('edit12','印を付ける','pen'):'')+B('add12','写真を追加','camera')+'<p>選択中の写真と印の数を記録します。写真の内容は読み取りません。</p></div><div class="pbox"><h2>何を確認しますか？</h2><label>関連教材を絞る<input id="term12" type="search" placeholder="例　P.BOX、ダクト"></label><select id="topic12" aria-label="部材候補"></select><div class="prow">'+prompts12.map((s,i)=>B('prompt12:'+i,s,'','mild')).join('')+'</div><label>質問・追加質問<textarea data-c12="question" rows="3" maxlength="1500">'+safe(c.question)+'</textarea></label>'+B('mic12','音声入力を試す')+'<small id="micNote12" role="status"> 日本語の端末内認識のみ。非対応時は文字入力。</small><details '+(t?'open':'')+'><summary>観察したこと・寸法・図面・現場条件</summary>'+meta12.map(([k,h,p])=>'<label>'+h+'<textarea data-c12="'+k+'" placeholder="'+p+'" rows="2" maxlength="1500">'+safe(c[k])+'</textarea></label>').join('')+'</details>'+B('ask12',t?'追加質問の模擬回答を見る':'模擬回答を見る','next','blue big11')+'</div></div><div id="side12"><div class="pbox"><h2>相談の記録　'+c.turns.length+' / 30</h2>'+(t?'<div class="prow">'+B('read12','模擬回答を読む')+B('stop12','停止')+B('resume12','再開')+'</div><p id="sub12" role="status"></p>'+focus12(t)+turns12(c):'<p>質問を選ぶか、文章を入力してください。選んだ教材とキーワードを使い、確認の進め方を例示します。</p>')+'</div></div></div>'+plans12(c)+result12(c)+'<div class="prow">'+B('detail12','詳細相談へ','back')+B('compare12','図解・3Dと比較','guide','mild')+B('save','相談記録を保存','save','blue')+'</div>')
  if(!t){const side=$('#side12');side.prepend(side.previousElementSibling.lastElementChild)}
  $('#status12').value=c.status||stages12[0];$('#status12').onchange=e=>c.status=e.target.value
  $('#project12').value=r.job||'';$('#project12').onchange=e=>{r.job=e.target.value||null;resetApproval()}
@@ -14587,8 +14722,8 @@ function pack12(entries){
  const size=directory.reduce((n,v)=>n+v.length,0)
  return new Blob([...files,...directory,u32(0x06054b50),words(0,0,entries.length,entries.length),u32(size),u32(offset),words(0)],{type:'application/zip'})
 }
-async function zip12(){
- if(!confirm('案件・写真・注釈・相談履歴を含む暗号化されていないZIPです。許可された保存先でのみ保管しますか？'))return
+async function zip12(lock=false){
+ if(!lock&&!confirm('案件・写真・注釈・相談履歴を含む暗号化されていないZIPです。許可された保存先でのみ保管しますか？'))return
  try{
  const records=await all(), photos=JSON.stringify({format:'momo-photos-v1',items:records})
  
@@ -14597,7 +14732,12 @@ async function zip12(){
  a.download='momo-set-'+Date.now()+'.zip'
  const zip=pack12([['momo-all.json',JSON.stringify(ordinary12())],['momo-photos.json',photos],['momo-extra.json',JSON.stringify(extra12())]])
  if(zip.size>80*1024**2)throw Error()
- a.href=URL.createObjectURL(zip)
+ if(lock){
+ const encrypted=await vault13(zip,true)
+ if(!encrypted)return
+ a.download+='.momo'
+ a.href=URL.createObjectURL(encrypted)
+ }else a.href=URL.createObjectURL(zip)
  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
  }catch{alert('一括保存できません。通常JSONと写真専用JSONを個別に保存してください。')}
 }
@@ -14608,6 +14748,7 @@ async function act(a,i){
  if(keys().includes(a))picker(a==='camera')
  return
  }
+ if(a==='protect13')return guard13()
  const m=r.marks[r.ix]
  if(keys().includes(a))return picker(a==='camera')
  if((a.endsWith('12')&&a!=='to12')||a==='compose')return actions12(a,i)
@@ -14732,7 +14873,15 @@ async function restoreSet12(input){
  if(!f)return
  input.value='';input.disabled=true;panel.textContent='容量・形式・画像と重複を確認中…'
  try{
- const [ordinary,photos,extra]=await unpack12(f)
+ let raw=f
+ if(/\.momo$/i.test(f.name)){
+ try{
+ must12(f.size<=80*1024**2+52)
+ raw=await vault13(f,false)
+ if(!raw){panel.textContent='復元を中止しました。';return}
+ }catch{panel.textContent='認証失敗。パスワード、破損または容量を確認してください。変更はありません。';return}
+ }
+ const [ordinary,photos,extra]=await unpack12(raw)
  const values=ordinary.stores,keys=Object.keys(storeTests)
  must12(ordinary.format===bundle&&plain(values)&&Object.keys(values).length===keys.length&&keys.every(k=>Object.hasOwn(values,k)&&storeTests[k](values[k])))
  must12(photos.format==='momo-photos-v1')
@@ -14795,7 +14944,23 @@ async function restoreSet12(input){
  finally{input.disabled=false}
 }
 
-return {open,home,leave,restoreSet12,zip12,term:'',get paused(){return !!draft}}
+function side13(){
+ const grid=main.querySelector('.grid10'),card=grid?.querySelector('.card')
+ if(!draft||!r?.photos?.[r.ix]||!card)return
+ const box=document.createElement('details')
+ box.innerHTML='<summary style="padding:12px;background:#e7f3ff;color:#124c88;cursor:pointer;border-radius:10px">相談写真と並べる（注釈付き）</summary><small>周囲に写真を見せてよいか確認してください。保護練習前の写真です。</small><button type="button">写真を表示</button>'
+ card.prepend(box)
+ box.querySelector('button').onclick=async e=>{
+  const img=document.createElement('img')
+  img.alt='相談写真と注釈'
+  img.style='width:100%;max-height:340px;object-fit:contain'
+  try{img.src=await rendered(r.photos[r.ix],r.marks[r.ix]);e.target.replaceWith(img);grid.classList.add('pair13')}
+  catch{e.target.textContent='画像の再読込'}
+ }
+ box.ontoggle=()=>grid.classList.toggle('pair13',box.open&&!!box.querySelector('img'))
+}
+
+return {side13,open,home,leave,restoreSet12,zip12,term:'',get paused(){return !!draft}}
 })()
 
 function nav11(){
@@ -14895,7 +15060,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.12.0")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.13.0")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

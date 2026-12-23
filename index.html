@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.9.0｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.10.0｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -2846,7 +2846,18 @@ main:is(.expanded, :fullscreen) .lesson {
 .hit em{font-style:normal;background:#fff1be}
 .matchLine{color:#405873;font-size:15px}
 @media(max-width:760px){#versions081 dl{grid-template-columns:repeat(2,minmax(0,1fr))}#versions081 dd{font-size:15px}#versions081 dl>div{padding:6px}#versions081{padding:12px}}
-</style><style>.cut90{overflow:auto}.cut90 svg{min-width:820px}.cut90 svg[viewBox$="400 250"]{min-width:340px}.cut90 g:focus circle{stroke:#fa5871}@media(prefers-reduced-motion:no-preference){.run90{stroke-dasharray:1;animation:wire90 1.6s both}@keyframes wire90{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}</style></head>
+</style><style>.cut90{overflow:auto}.cut90 svg{min-width:820px}.cut90 svg[viewBox$="400 250"]{min-width:340px}.cut90 g:focus circle{stroke:#fa5871}@media(prefers-reduced-motion:no-preference){.run90{stroke-dasharray:1;animation:wire90 1.6s both}@keyframes wire90{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}</style><style>.grid10{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(270px,1fr);gap:18px;align-items:start}
+.grid10>*{min-width:0}.lab10 .bar,#talk10 .bar{gap:7px;margin:10px 0}.lab10 button{min-height:44px;min-width:44px;padding:8px 13px}
+.viewer10{position:relative;border:1px solid #c2d6ea;border-radius:19px;background:radial-gradient(ellipse at top,#fff,#dfecf7);overflow:hidden}
+.viewer10 canvas{display:block;width:100%;height:clamp(310px,46vh,490px);touch-action:none;cursor:grab}
+.viewer10 canvas:active{cursor:grabbing}.viewer10 span,.viewer10 small{position:absolute;pointer-events:none;background:#ffffffdf;border-radius:12px;left:12px;padding:5px 10px;font-weight:bold}.viewer10 span{top:10px}.viewer10 small{bottom:8px}
+.lab10 select{max-width:100%;min-height:46px;font-size:16px;margin:6px 0}.lab10 .card{padding:18px}.lab10 .grid10+.card{margin-top:12px}.lab10 h1{margin:4px 0}
+#talk10{background:#eff8ff;border-radius:15px;padding:14px;margin:14px 0}#sub10{font-size:1.1rem;background:white;border-left:4px solid #13797a;padding:10px}
+@media(max-width:850px){.grid10{grid-template-columns:100%;gap:6px}.viewer10 canvas{height:clamp(280px,62vw,410px)}.lab10 button{padding:7px 10px}}
+#pin10{position:absolute;pointer-events:none;transform:translateX(-50%);border-radius:18px;background:#10395c;color:white;padding:5px 12px;font-size:14px;font-weight:700;box-shadow:0 3px 8px #183d6630;white-space:nowrap}
+#pin10:after{position:absolute;content:"";left:calc(50% - 5px);bottom:-9px;border:5px solid transparent;border-top-color:#10395c}
+.lab10 h2{margin:8px 0 12px}
+</style></head>
   <body>
     <header></header>
     <main>教材を読み込んでいます…</main>
@@ -11600,7 +11611,7 @@ const reviewSets = [
   "漫画",
   "図解",
   "ナレーション",
-  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲",
+  "施工教材","庁舎新規26件","庁舎全項目","現場新規14件","電気・防災 優先校閲","最優先5教材",
 ];
 function reviewOptions() {
   return fieldCard(
@@ -11631,6 +11642,7 @@ function reviewExport(i) {
       null,
       a.hallRelease.added,
       a.hallDesign.items,null,null,null,null,lessons.filter(l=>l.office).map(l=>l.id),lessons.filter(l=>a.lessons[l.id].buildings.includes("office")&&!l.field90).map(l=>l.id),a.release.added,lessons.filter(l=>l.trades[0]==='電気'||a.lessons[l.id].categories.includes('fire')).map(l=>l.id).sort((x,y)=>Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(y))-Number(['firealarm','firestop','exit-sign','emergency-light','substation'].includes(x))),
+      ["firealarm","firestop","emergency-light","exit-sign","substation"],
     ][i];
   const out = {
     appVersion: data.version,
@@ -11711,8 +11723,12 @@ function reviewExport(i) {
         { lesson: l, index: a.lessons[l.id] },
       ][i - 10],
     }));
-  if(i===17||i===16){out.reviewForm={primary:'出典の該当範囲を確認',selfCheck:null,independentReviewer:null,decision:null,approval:null};out.feeder=field90.steps;out.ceiling=field90.parts}
-  saveFile("review-090-" + i + ".json", out);
+  if(i===18||i===17||i===16){out.reviewForm={primary:'出典の該当範囲を確認',selfCheck:null,independentReviewer:null,decision:null,approval:null};out.feeder=field90.steps;out.ceiling=field90.parts}
+  if(i===18){
+ out.criteria=["適用版と該当条項","本文・漫画・図の整合","問題と正解・解説","監督確認と写真","適用条件・例外・是正"]
+ out.items.forEach(it=>{it.audit={id:it.lesson.id,sourceVerification:it.lesson.sources.filter(x=>x.checked),selfCheck:null,independentReview:"未完了",reviewer:null,date:null,findings:[],approval:null}})
+ }
+ saveFile("review-0100-" + i + ".json", out);
 }
 </script>
 <script>const $ = (s) => document.querySelector(s),
@@ -11840,7 +11856,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.9.0</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.10.0</small></span>',
       null,
       "brand",
     ) +
@@ -11863,13 +11879,13 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.9.0　" + link("settings", "設定とバックアップ");
+    "桃の建築ナビ　Ver.0.10.0　" + link("settings", "設定とバックアップ");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
   chapter = 0;
   filter = "";
-  field90.stop(); if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if (route === "buildings") buildings();
+  ceilingLab.stop();field90.stop(); if(route==="ceiling3d")ceilingLab.open(id);else if(route==="ceiling") field90.ceiling(field90.parts[+id]?+id:0);else if(route==="feeder")field90.feeder(field90.steps[+id]?+id:0);else if(route==="community") community10();else if (route === "buildings") {buildings();main.insertAdjacentHTML('afterbegin',link('community','公民館・図書館　新築と改修の比較案',null,'soft'))}
   else if (route === "inside") insidePage(id);
   else if (route === "office") arenaPage(id,type,false,true);
   else if (route === "office-inside") officeInside(id);
@@ -11923,7 +11939,7 @@ function render() {
     catalog(route);
   else home();
   enhance081(route,id,type,p);
- if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar">'+link('ceiling','天井内設備を探る','layers','soft')+link('feeder','幹線施工の10工程','zap','soft')+'</div>');
+ if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar">'+link('ceiling','天井内設備を探る','layers','soft')+link('ceiling3d','天井内 3D',null,'soft')+link('feeder','幹線施工の10工程','zap','soft')+'</div>');
   animateMomo(route === "home" ? 3 : route === "stars" ? 8 : 0);
   window.scrollTo(0, 0);
 }
@@ -12576,7 +12592,7 @@ function speak(i, test = false, quiet = false, textOverride, onDone) {
   let token = cycle;
   const l = current,
     auto = () => (test ? runTest : mode === "slide" && $("#auto")?.checked);
-  let input = test
+  let input = textOverride || (test
     ? sampleText
     : i != null
       ? l.comic[i][1]
@@ -12584,8 +12600,7 @@ function speak(i, test = false, quiet = false, textOverride, onDone) {
         ? pages(l)[page][1]
         : mode === "comic"
           ? l.comic.map((a) => a[1]).join(" ")
-          : l.narration;
-  if (textOverride) input = textOverride;
+          : l.narration);
   statusText("読み上げ中");
   function afterPause(fn) {
     if (token !== cycle) return;
@@ -12640,7 +12655,7 @@ function speak(i, test = false, quiet = false, textOverride, onDone) {
     const fallback = auto() && $("#timerOpt")?.checked;
     stopVoice();
     if (!fallback) {
-      if (onDone) {
+      if (onDone && !$("#talk10")) {
         if (mode === "present") {
           haltShow();
           updateShow();
@@ -12980,6 +12995,7 @@ const Finder=(()=>{
    const add=row(s.title,'',name,['建築','電気','機械',...(b==='hall'?['舞台']:[])],[b],[key],name+' ・ 第'+(i+1)+'工程','未校閲')
    add(5,url,[name,s,(s.ids||s.parts||[]).map(k=>find(k.id||k)?.title)])
   }
+  for(const [i,stage] of ceilingLab.stages.entries())row('天井内3D '+stage[0],'てんじょうない','立体',['建築','電気','機械'],[],[],stage[1],'未校閲')(5,'ceiling3d/'+i,stage)
   field90.index(row);for(const c of presets){
    const refs=c.items.map(slideData),ids=refs.map(s=>s.lessonId).filter(k=>a.lessons[k])
    const add=row(c.name,'','講座'+c.id,[...new Set(ids.flatMap(k=>find(k).trades))],[...new Set(ids.flatMap(k=>a.lessons[k].buildings))],[], '講座'+c.id+' ・ '+refs.length+'枚','未校閲')
@@ -13228,7 +13244,7 @@ const field90=(()=>{
  (v===0?'<g opacity="0.22">'+rep(7,j=>p('M'+(j*140+20)+' 380l80 -86','#3e75a4',2))+rep(4,j=>p('M28 '+(j*24+302)+'h900','#3e75a4',2))+r(18,300,923,85,'#96c1df')+'</g>'+r(15,385,930,64,'#bad8f042')+t(230,432,'室内側から天井を透視',20):p('M15 415H945','#97b0ca',2)+t(187,449,'断面　室内側 ↓',20))+
  visible.map(j=>{const [label,k,,cx,cy]=parts[j];return `<g role="button" tabindex="0" aria-label="${label}" style="cursor:pointer" onclick="field90.ceiling(${j},${g},${v})" onkeydown="if(event.key==='Enter')this.onclick()"><circle cx="${cx}" cy="${cy}" r="24" stroke="${j===i?'#fa5871':'white'}" stroke-width="5" fill="${colors[k]}"/>${t(cx,cy+7,j+1,21,'white')}</g>`}).join('')
  const view=v===2?[Math.max(0,Math.min(560,x-200)),Math.max(0,Math.min(210,y-125)),400,250].join(' '):'0 0 960 470'
- main.innerHTML='<div class="bar">'+link('home','ホーム')+link('feeder','幹線10工程')+'</div><h1>天井内設備</h1><div class="bar">'+buttons(groups,g,j=>[j?parts.findIndex(a=>a[1]===j):i,j,v])+buttons(['透視','断面','拡大'],v,j=>[i,g,j])+'</div><div class="card"><div class="cut90">'+svg('天井内の選択図',body,view)+'</div><small>教育用の鉛直断面。透視は天井面を半透明で表示。配線や支持の一部は省略。</small><h2>'+ (i+1)+'　'+name+'</h2><p>'+text+'</p>'+related(id)+'</div><div class="bar">'+visible.map(j=>btn('field90.ceiling('+[j,g,v]+')',(j+1)+' '+parts[j][0],null,i===j?'primary':'soft')).join('')+'</div><section class="card"><h2>天井閉鎖前の合同確認</h2>総合図と断面を重ね、支持先・干渉・排水勾配・区画処理を確認。点検口からふたを開け、消耗品を取り出せるか確かめます。隠れる前に通り芯入りの全景と接合部を記録し、未解決箇所は関係者と協議。'+related('coord')+'</section>'
+ main.innerHTML='<div class="bar">'+link('home','ホーム')+link('ceiling3d','3Dで見る',null,'primary')+link('feeder','幹線10工程')+'</div><h1>天井内設備</h1><div class="bar">'+buttons(groups,g,j=>[j?parts.findIndex(a=>a[1]===j):i,j,v])+buttons(['透視','断面','拡大'],v,j=>[i,g,j])+'</div><div class="card"><div class="cut90">'+svg('天井内の選択図',body,view)+'</div><small>教育用の鉛直断面。透視は天井面を半透明で表示。配線や支持の一部は省略。</small><h2>'+ (i+1)+'　'+name+'</h2><p>'+text+'</p>'+related(id)+'</div><div class="bar">'+visible.map(j=>btn('field90.ceiling('+[j,g,v]+')',(j+1)+' '+parts[j][0],null,i===j?'primary':'soft')).join('')+'</div><section class="card"><h2>天井閉鎖前の合同確認</h2>総合図と断面を重ね、支持先・干渉・排水勾配・区画処理を確認。点検口からふたを開け、消耗品を取り出せるか確かめます。隠れる前に通り芯入りの全景と接合部を記録し、未解決箇所は関係者と協議。'+related('coord')+'</section>'
  if(v!==2){const a=main.querySelector('.cut90');a.scrollLeft=x*a.scrollWidth/960-a.clientWidth/2}
  }
  function work(n,l,i){
@@ -13239,19 +13255,319 @@ const field90=(()=>{
  const graph=r(36,93,124,114)+r(439,93,124,114)+p('M160 150H439',color,10)+t(98,155,'受電側')+t(501,155,'負荷側')
  return svg(state[i],t(300,42,steps[n][0]+'　'+state[i],22)+graph+(i>0?r(205,72,190,156,'white')+t(300,106,test?'対象回路':'責任者・担当者'):'')+(i>=2?t(300,155,test?'導通・絶縁等':'安全・連絡',22,color):'')+(i>=3?t(300,198,test?'条件 ＋ 測定値':'実施時刻 ＋ 結果',18,color):'')+t(300,272,'記録の流れを示す概念図。操作手順は個別の計画による。',17))
  }
+ function controls10(n,play){
+ const [script,caution,photo]=data.talk10[n]
+ const source=n>=8?'<small>国交省 公共建築工事標準仕様書 電気設備工事編 令和7年版 '+(n===8?'2.18.2 施工の試験':'受変電設備 2.3.3 施工の試験')+'。採用版と特記を照合。受電操作は対象外。</small>':''
+ $('#motion90').insertAdjacentHTML('beforebegin','<section id="talk10"><b>桃ちゃんの音声ガイド</b><div class="bar">'+btn('field90.talk('+n+',false)','この工程を聞く',null,'soft')+btn('field90.talk('+n+',true)','ここから連続で聞く',null,'primary')+btn('pauseVoice()','一時停止','pause','pause')+btn('stopVoice()','音声停止')+'</div><small id="status" role="status">'+(play?'図解を自動送り中（音声なし）':'音声は端末の日本語話者を使用')+'</small><p id="sub10">'+script+'</p><b>注意</b>　'+caution+'<br><b>写真</b>　'+photo+'<br>'+source+'</section>')
+ }
+ function talk(n,all){
+ feeder(n)
+ const [script,caution,photo]=data.talk10[n]
+ const lines=[...script.match(/[^。！？]+[。！？]?/g),'確認のポイント。'+steps[n][2],'注意するのは、'+caution+'。','写真の例は、'+photo+'です。']
+ let i=0
+ function next(){
+ if(!$('#talk10'))return
+ if(i===lines.length){
+ if(all&&n<9)return talk(n+1,true)
+ statusText('読み上げ終了');return
+ }
+ const text=lines[i++]
+ $('#sub10').textContent=text
+ $('#motion90').innerHTML=work(n,find(steps[n][1]),Math.min(i-1,3))
+ speak(null,false,false,text.replaceAll('P.BOX','プルボックス'),next)
+ }
+ next()
+ }
+
  function feeder(n=0,play=false){
- stop()
+ stop();stopVoice()
  const [name,id,text]=steps[n],l=find(id)
  const track=rep(10,j=>r(9+j*59,14,50,32,j<=n?'#bee7de':'white')+t(34+j*59,37,j+1))
  main.innerHTML='<div class="bar">'+link('home','ホーム')+link('ceiling','天井内設備')+'</div><h1>幹線施工の流れ</h1><p>工程順は一例です。施工条件・工事計画で前後、並行します。独立校閲前の学習用です。</p><div class="bar">'+steps.map(([s],j)=>btn('field90.feeder('+j+')',(j+1)+' '+s,null,j===n?'primary':'soft')).join('')+'</div><section class="card"><h2>'+ (n+1)+' / 10　'+name+'</h2><div class="bar">'+(n?btn('field90.feeder('+(n-1)+')','前へ'):'')+btn('field90.feeder('+(n===9?0:n)+','+!play+')',play?'一時停止':n===9?'最初から再生':'連続再生',null,'primary')+(n<9?btn('field90.feeder('+(n+1)+')','次へ'):'')+'</div>'+svg(name,track+'<path class="run90" d="M9 56H'+(59+n*59)+'" stroke="#158579" stroke-width="6" pathLength="1"/>','0 0 600 65')+'<p>'+text+'</p><div style="max-width:600px;margin:auto" id="motion90">'+work(n,l,play?0:3)+'</div>関連図と記録例　'+related(id)+'</section>'
- if(play){let frame=0;timer=setInterval(()=>{if(++frame===5){feeder(Math.min(9,n+1),n<9);return}$('#motion90').innerHTML=work(n,l,n>=8?frame:[0,1,2,3,5][frame])},1800)}
+ controls10(n,play);if(play){let frame=0;timer=setInterval(()=>{if(++frame===5){feeder(Math.min(9,n+1),n<9);return}$('#motion90').innerHTML=work(n,l,n>=8?frame:[0,1,2,3,5][frame])},1800)}
  }
  function index(row){
- for(const [j,[title,id,body]] of steps.entries())row('幹線施工 '+title,'かんせんせこう','通し学習',['電気'],[],[],body,'未校閲')(5,'feeder/'+j,[title,body,find(id).title])
+ for(const [j,[title,id,body]] of steps.entries())row('幹線施工 '+title,'かんせんせこう','通し学習',['電気'],[],[],body,'未校閲')(5,'feeder/'+j,[title,body,find(id).title,data.talk10[j]])
  parts.forEach(([title,k,id,,,body],j)=>row('天井内 '+title,'てんじょうない','天井閉鎖前検査',[groups[k]],[],[],body,'未校閲')(5,'ceiling/'+j,[title,body,find(id).title]))
  }
- return {ceiling,feeder,stop,index,steps,parts}
+ return {ceiling,feeder,stop,index,steps,parts,talk}
 })()
+
+const ceilingLab=(()=>{
+let dispose=()=>{},generation=0
+const stop=()=>{generation++;dispose();dispose=()=>{}}
+const birth=[1,2,3,4,5,5,5,6,6,6,7,7,9,12,12,12]
+const stages=[
+ ['鉄骨・躯体','梁の上に床を組む。梁下の有効高さを設備担当と照合。','支持位置と計画開口を構造図で確認。梁の無断加工を避ける。',0],
+ ['デッキプレート','梁に掛けて固定。設備の先行開口を割り付ける。','掛かり、固定、スリーブとの干渉を確認。',1],
+ ['インサート・支持金物','打設前に吊り位置を決め、指定の金物を固定。','機器荷重、支持点数、ずれを確認し隠蔽前に撮影。',2],
+ ['吊りボルト','床が必要な強度に達した後、支持点から横材を吊る。','掛かりと緩み止め、耐震支持の計画を確認。',3],
+ ['電気配管・ラック','ラックを横材に載せ、通線用の箱と管を接続。','曲がり、ダクトとの離隔、ふたを開く空間を確認。',4],
+ ['空調・換気設備','機器を支持し、給気と排気の経路を分けてダクトを接続。','点検側、振れ止め、天井の開口位置を照合。',7],
+ ['冷媒・ドレン配管','保温を考慮し、冷媒管と排水管を別経路に納める。','継手の点検性と排水方向、試験記録を確認。',11],
+ ['ケーブル布設','ラック上にケーブルを並べて固定。曲がりに余裕を持たせる。','外被の傷と荷重の集中、固定状態を確認。',4],
+ ['天井下地','器具、空調機、点検口の開口を避けて下地を割り付ける。','下地補強と設備の独立した支持を確認。',12],
+ ['天井閉鎖前確認','下から見上げ、三工種の総合図と照合。箱の直下から工具が届くか調べる。','支持・区画・保温・漏れ・試験結果と写真を照合。未解決箇所は閉鎖前に協議。',6],
+ ['天井仕上げ','確認後に天井材を張る。設備開口と仕上げ面をそろえる。','配線・配管を傷つけていないか、開口のずれがないか確認。',12],
+ ['器具・点検口','先行した開口に照明器具や感知器、点検口を納める。','器具の固定、点検口の開閉と機器の動作を確認。',15]]
+function fallback(){main.innerHTML='<section class="card"><h1>天井内設備</h1>3Dを開始できませんでした。'+link('ceiling','2D断面で学ぶ',null,'primary')+'</section>'}
+async function open(stageId){
+ const token=++generation
+ main.innerHTML='天井内設備を読み込んでいます… '+link('ceiling','2Dに戻る')
+ try{const T=await import('./three.module.min.js');if(token===generation)build(T,stageId)}
+ catch(e){if(token===generation){stop();fallback();console.warn(e.message)}}
+}
+function geometry(T,scene){
+const box=new T.BoxGeometry(),tube=new T.CylinderGeometry(.5,.5,1,12),meshes=[]
+const colors=[0x546f92,0xa3bbce,0xff8138,0xd69134,0xf1a33e,0xc1772b,0xf2a037,0x26a89d,0x299785,0x76c5bd,0xcf6248,0x328eb9,0x8196b1,0xffcd58,0xff9664,0x7190af]
+const V=(...a)=>new T.Vector3(...a)
+function solid(id,x,y,z,w,h,d,color=colors[id],at=birth[id],shape=box){
+ const material=new T.MeshStandardMaterial({color,roughness:.73,side:T.DoubleSide})
+ const m=new T.Mesh(shape,material);m.scale.set(w,h,d);m.position.set(x,y,z);m.userData={id,at,y}
+ scene.add(m);meshes.push(m);return m
+}
+function line(id,a,b,d,color,at){
+ const q=V(...a),v=V(...b).sub(q),m=solid(id,...q.addScaledVector(v,.5).toArray(),d,v.length(),d,color,at,tube)
+ m.quaternion.setFromUnitVectors(V(0,1,0),v.normalize())
+}
+for(const x of [-4.7,4.7]){
+ for(const y of [2.49,3.28])solid(0,x,y,0,.45,.09,6)
+ solid(0,x,2.89,0,.09,.72,6)
+}
+for(let i=0;i<20;i++){
+ const x=-4.75+i*.5
+ solid(1,x,3.42,0,.505,.055,6)
+ solid(1,x,3.36,0,.19,.105,6,0x7a94ac)
+}
+function suspend(id,x,z,y,at){
+ solid(id===3?2:id,x,3.32,z,.16,.24,.16,0xed7838,id===3?3:at)
+ line(id,[x,3.3,z],[x,y,z],.052,0x88949f,at)
+ solid(id,x,y,z,.12,.11,.12,0x4a5b72,at)
+}
+for(const x of [-3.75,-1.25,1.25,3.75]){
+ for(const z of [1.34,2.56])suspend(3,x,z,1.79,4)
+ solid(3,x,1.8,1.95,.1,.1,1.43)
+}
+for(const z of [1.46,2.44])solid(4,0,1.98,z,9,.25,.075)
+for(let x=-4.35;x<4.45;x+=.42)solid(4,x,1.88,1.95,.08,.06,.98)
+for(let j=0;j<5;j++)line(4,[-4.5,1.98,1.62+j*.16],[4.5,1.98,1.62+j*.16],.102,j%2?0x293d5b:0x426dac,8)
+solid(6,1.5,1.05,.5,.86,.43,.74);solid(6,1.5,.819,.5,.9,.05,.78,0xffd492)
+for(const x of [1.15,1.85])for(const z of [.23,.77])suspend(6,x,z,1.25,5)
+for(const z of [.36,.61])for(const [a,b] of [[-4.5,1.07],[1.93,4.5]])line(5,[a,1.05,z],[b,1.05,z],.099)
+for(const x of [-3.39,-1.61])for(const z of [-2.35,-.65])suspend(7,x,z,.95,6)
+solid(7,-2.5,.52,-1.5,1.97,.99,1.97)
+solid(7,-2.5,-.05,-1.5,2.12,.12,2.12,0xf8fcff,12)
+for(let j=0;j<7;j++)solid(7,-2.5,-.12,-2.16+j*.22,1.62,.04,.085,0x396774,12)
+solid(8,1.7,1.77,-1.62,2,.78,1.7)
+solid(8,1.7,2.18,-1.62,1.85,.06,1.54,0xc1e1d9)
+for(const x of [.84,2.56])for(const z of [-2.36,-.88])suspend(8,x,z,1.4,6)
+for(const z of [-2.04,-1.18])for(const [a,b] of [[-4.48,.7],[2.7,4.48]]){
+ line(9,[a,1.75,z],[b,1.75,z],.49)
+ for(let x=a+.25;x<b;x+=1.2)line(9,[x,1.75,z],[x+.055,1.75,z],.53,0x468c8b)
+}
+for(const z of [-.9,-1.15])line(10,[-1.52,.68,z],[4.5,.68,z],.136)
+line(11,[-1.52,.45,-1.7],[4.5,.22,-1.7],.16)
+for(let i=-5;i<=5;i++)if(i!==-3&&i!==-2)solid(12,i,.065,0,.045,.095,6)
+for(let z=-3;z<=3;z++){
+ if(z===-1||z===-2){solid(12,-4.25,.07,z,1.5,.09,.045);solid(12,1.75,.07,z,6.5,.09,.045)}
+ else solid(12,0,.07,z,10,.09,.045)
+}
+for(let x=-4.5;x<5;x++)for(let z=-2.5;z<3;z++){
+ if((x>=-3.5&&x<=-1.5&&z<0)||(x===1.5&&z===.5))continue
+ solid(12,x,-.018,z,.991,.056,.991,0xe8eef4,11)
+}
+for(const x of [-3.75,-1.25]){
+ solid(12,x,-.018,-1.5,.49,.056,2.99,0xe8eef4,11)
+ solid(12,x+(x<-2?.25:-.25),.07,-1.5,.045,.09,3)
+}
+for(const z of [-2.75,-.25]){
+ solid(12,-2.5,-.018,z,1.99,.056,.49,0xe8eef4,11)
+ solid(12,-2.5,.07,z+(z<-1?.25:-.25),2,.09,.045)
+}
+for(const x of [-2,2]){
+ solid(13,x,-.1,1.5,1.85,.12,.42,0x697990);solid(13,x,-.17,1.5,1.72,.05,.35,0xffed94)
+}
+solid(14,0,-.13,.6,.38,.18,.38,0xf7f0de,12,tube)
+solid(14,0,-.23,.6,.28,.065,.28,0xe46246,12,tube)
+for(const x of [1.04,1.96])solid(15,x,-.01,.5,.08,.14,1)
+for(const z of [.04,.96])solid(15,1.5,-.01,z,.96,.14,.08)
+solid(15,1.5,-.33,.19,.86,.065,.87,0xb3c9db).rotation.x=.79
+// Batch geometry by selectable part and installation stage. Keep picking and clipping in world space.
+const batches=new Map()
+for(const m of meshes){
+ const {id,at}=m.userData,key=id+'/'+at
+ m.updateMatrix()
+ if(!batches.has(key))batches.set(key,{id,at,anchor:m.position.clone(),xyz:[],normal:[],rgb:[],index:[]})
+ const b=batches.get(key),g=m.geometry.clone().applyMatrix4(m.matrix),offset=b.xyz.length/3
+ for(const j of g.index.array)b.index.push(j+offset)
+ b.xyz.push(...g.attributes.position.array);b.normal.push(...g.attributes.normal.array)
+ for(let i=0;i<g.attributes.position.count;i++)b.rgb.push(...m.material.color.toArray())
+ g.dispose();m.material.dispose();scene.remove(m)
+}
+tube.dispose();box.dispose()
+return Array.from(batches.values(),b=>{
+ const g=new T.BufferGeometry()
+ for(const [key,arr] of [['position',b.xyz],['normal',b.normal],['color',b.rgb]])g.setAttribute(key,new T.Float32BufferAttribute(arr,3))
+ g.setIndex(b.index)
+ const m=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide}))
+ m.material.forceSinglePass=true
+ m.userData={id:b.id,at:b.at,y:0,anchor:b.anchor}
+ scene.add(m)
+ return m
+})
+}
+
+function build(T,stageId){
+const parts=field90.parts,names=['全工種','建築','電気','機械']
+main.innerHTML=`<section class="lab10"><div class="between"><h1>天井内設備 <small>3D</small></h1>${link('ceiling','2D断面へ',null,'soft')}</div>
+<div class="bar" id="trade10"></div>
+<div class="grid10"><div><div class="viewer10"><canvas aria-label="天井内の立体模型"></canvas><span id="label10"></span><output id="pin10"></output><small>ドラッグで回転 ・ タップで選択</small></div>
+<div class="bar" id="views10"></div><div class="bar" id="layers10"></div></div>
+<section class="card"><small id="tag10"></small><h2 id="name10"></h2><p id="txt10"></p><div class="bar" id="rel10"></div><label>部材を選ぶ<select id="select10"></select></label><small>一覧から選ぶと必要な工程まで進みます。</small></section></div>
+<section class="card"><div class="bar"><button id="prev10">前へ</button><button id="play10" class="primary">連続再生</button><button id="next10">次へ</button><select aria-label="工程" id="stage10"></select></div><p id="how10"></p><b>監督員の確認事項</b><p id="audit10"></p></section>
+<p>教育用の模式モデルです。施工図・BIMではありません。支持や開口補強等は一部省略。順序は現場条件により変わります。独立校閲前。</p></section>`
+const cv=main.querySelector('canvas'),renderer=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'low-power'})
+const scene=new T.Scene(),cam=new T.OrthographicCamera(-6,6,5,-5,.1,100)
+const ray=new T.Raycaster(),meshes=geometry(T,scene)
+let step=12,trade=0,sel=4,angle=.53,pitch=.44,zoom=1,skin=false,cut=false,ghost=false,explode=false,playing=false,timer,raf,started=0,focus=false
+const V=(...a)=>new T.Vector3(...a)
+const dir=new T.DirectionalLight(0xffffff,2.15);dir.position.set(5,9,4)
+scene.add(new T.HemisphereLight(0xffffff,0xcfe0ff,1.92),dir)
+const plane=new T.Plane(V(0,0,-1),1.24)
+const controls=(id,labels,f)=>labels.map((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>f(i);$(id).append(b);return b})
+const trades=controls('#trade10',names,i=>{pause();trade=i;const k=parts.findIndex((p,j)=>p[1]===i&&birth[j]<=step);if(i&&k>=0)sel=k;focus=false;refresh()})
+const views=controls('#views10',['初期視点','見上げ','真上','正面','−','＋','部材へ'],i=>{
+ if(i<4){angle=i===0?.53:0;pitch=[.44,-1.56,1.56,0][i];zoom=1;focus=false}
+ if(i===4||i===5)scale(i===4?.8:1.25)
+ if(i===6){focus=true;zoom=2.1}
+ request()})
+const layers=controls('#layers10',['透視','断面','分解','天井材'],i=>{if(i===0)ghost=!ghost;if(i===1){cut=!cut;focus=false;zoom=1};if(i===2)explode=!explode;if(i===3)skin=!skin;started=0;refresh()})
+const options=(arr)=>arr.map(([s],i)=>'<option value="'+i+'">'+(i+1)+'　'+s+'</option>').join('')
+$('#stage10').innerHTML=options(stages);$('#select10').innerHTML=options(parts)
+const scale=k=>zoom=Math.min(4,Math.max(.58,zoom*k))
+function choose(i,fromList){
+ pause();sel=i
+ if(fromList){trade=0;step=Math.max(step,birth[i]);cut=false;focus=false;zoom=1;pitch=i>=13?-.67:.44;ghost=true}
+ refresh()
+}
+$('#select10').onchange=e=>choose(+e.target.value,true)
+const pressed=(b,v)=>{b.className=v?'primary':'soft';b.setAttribute('aria-pressed',v)}
+function refresh(){
+ trades.forEach((b,i)=>{pressed(b,i===trade);b.disabled=i>0&&!parts.some((p,j)=>p[1]===i&&birth[j]<=step)})
+ layers.forEach((b,i)=>pressed(b,[ghost,cut,explode,skin][i]))
+ layers[3].disabled=step<11
+ $('#prev10').disabled=step===1;$('#next10').disabled=step===12
+ $('#stage10').value=step-1;$('#select10').value=sel
+ const [name,g,id,,,desc]=parts[sel],info=stages[step-1]
+ $('#tag10').textContent=names[g]+'　・　第'+birth[sel]+'工程から'
+ $('#name10').textContent=(sel+1)+'　'+name
+ $('#txt10').textContent=desc
+ $('#rel10').innerHTML=link('lesson/'+id,'関連教材',null,'primary')+link('guide/'+id+'/check','監督員チェック',null,'soft')
+ $('#how10').textContent=info[1];$('#audit10').textContent=info[2]
+ $('#label10').textContent=step+' / 12　'+info[0]
+ renderer.clippingPlanes=cut?[plane]:[]
+ for(const m of meshes){
+ const {id,at,y}=m.userData,selected=id===sel
+ m.visible=at<=step&&(at!==11||skin)&&(!trade||parts[id][1]===trade)
+ m.position.y=y+(explode?(at-6)*-.245:0)
+ const mat=m.material
+ mat.emissive.setHex(selected?0x8b3904:0)
+ mat.opacity=selected?1:ghost?.16:id===1?.16:at===11?.94:1
+ mat.transparent=mat.opacity<1;mat.depthWrite=!mat.transparent
+ }
+ request()
+}
+function request(){if(!raf)raf=requestAnimationFrame(draw)}
+function draw(now){
+ raf=0
+ const ratio=cv.clientWidth/Math.max(1,cv.clientHeight)
+ const h=Math.max(explode?5.6:4.15,6.28/ratio)/zoom
+ cam.left=-h*ratio;cam.right=h*ratio;cam.top=h;cam.bottom=-h;cam.updateProjectionMatrix()
+ const target=V(0,1.53,0)
+ if(focus){const bounds=new T.Box3();meshes.filter(m=>m.visible&&m.userData.id===sel).forEach(m=>bounds.expandByObject(m));bounds.getCenter(target)}
+ cam.position.copy(target).addScaledVector(V(Math.sin(angle)*Math.cos(pitch),Math.sin(pitch),Math.cos(angle)*Math.cos(pitch)),28);cam.lookAt(target)
+ if(started){
+ const k=Math.min(1,(now-started)/820)
+ for(const m of meshes)if(m.visible&&m.userData.at===step)m.position.y=m.userData.y+.65*(1-k)**2
+ if(k<1)request();else started=0
+ }
+ renderer.render(scene,cam)
+ const pin=$('#pin10'),id=meshes.find(m=>m.userData.id===sel&&m.visible)
+ const pos=id.userData.anchor.clone().add(id.position).project(cam)
+ pin.textContent=parts[sel][0]
+ pin.style.left=Math.min(cv.clientWidth-88,Math.max(88,(pos.x+1)*cv.clientWidth/2))+'px'
+ pin.style.top=Math.min(cv.clientHeight-60,Math.max(42,(1-pos.y)*cv.clientHeight/2-36))+'px'
+ pin.hidden=cut||Math.abs(pos.x)>1||Math.abs(pos.y)>1
+}
+function resize(){
+ renderer.setPixelRatio(Math.min(1.5,window.devicePixelRatio||1))
+ renderer.setSize(cv.clientWidth,cv.clientHeight,false);request()
+}
+const ro=new ResizeObserver(resize);ro.observe(cv)
+function pause(){clearTimeout(timer);playing=false;$('#play10').textContent=step===12?'最初から再生':'連続再生'}
+function stage(n,auto=false){
+ if(!auto)pause()
+ step=n;trade=0;sel=stages[n-1][3];skin=n>=11;explode=ghost=cut=focus=false;zoom=1
+ angle=.53;pitch=n>=10?-.49:.39
+ started=n===10||matchMedia('(prefers-reduced-motion:reduce)').matches?0:performance.now()
+ refresh()
+ if(auto&&n<12){$('#play10').textContent='一時停止';timer=setTimeout(()=>stage(step+1,true),4700)}
+ else pause()
+}
+$('#prev10').onclick=()=>stage(step-1);$('#next10').onclick=()=>stage(step+1)
+$('#stage10').onchange=e=>stage(+e.target.value+1)
+$('#play10').onclick=()=>{if(playing){pause();return}playing=true;stage(step===12?1:step,true)}
+const touches=new Map()
+let drag=false,fullSize
+function motionResolution(){
+ if(!fullSize)renderer.setPixelRatio(Math.min(.85,620/cv.clientWidth))
+ clearTimeout(fullSize)
+ fullSize=setTimeout(()=>{fullSize=null;resize()},250)
+}
+const distance=()=>{const [a,b]=touches.values();return Math.hypot(a.x-b.x,a.y-b.y)}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);touches.set(e.pointerId,{x:e.clientX,y:e.clientY});drag=touches.size>1}
+cv.onpointermove=e=>{
+ const a=touches.get(e.pointerId);if(!a)return
+ const dx=e.clientX-a.x,dy=e.clientY-a.y
+ if(!drag&&Math.abs(dx)+Math.abs(dy)<4)return
+ drag=true;motionResolution();const prev=touches.size===2?distance():0
+ a.x=e.clientX;a.y=e.clientY
+ if(prev)scale(distance()/prev)
+ else{angle-=dx*.009;pitch=Math.max(-1.565,Math.min(1.565,pitch+dy*.009))}
+ request()
+}
+cv.onpointercancel=e=>touches.delete(e.pointerId)
+cv.onpointerup=e=>{
+ touches.delete(e.pointerId);if(drag)return
+ const rect=cv.getBoundingClientRect()
+ ray.setFromCamera({x:2*(e.clientX-rect.left)/rect.width-1,y:1-2*(e.clientY-rect.top)/rect.height},cam)
+ const hits=ray.intersectObjects(meshes,false).filter(h=>h.object.visible&&(!cut||h.point.z<=plane.constant))
+ const hit=hits.find(h=>!h.object.material.transparent)||hits[0]
+ if(hit)choose(hit.object.userData.id,false)
+}
+cv.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001))};cv.ondblclick=()=>views[0].click()
+cv.onwebglcontextlost=()=>{if(cv.isConnected){stop();fallback()}}
+dispose=()=>{clearTimeout(fullSize);clearTimeout(timer);cancelAnimationFrame(raf);ro.disconnect();meshes.forEach(m=>{m.geometry.dispose();m.material.dispose()});renderer.dispose();renderer.forceContextLoss()}
+refresh();resize();pause();if(stages[stageId])stage(Number(stageId)+1)
+}
+return {open,stop,stages}
+})()
+
+
+function community10(){
+const items=[
+['既存施設の調査','敷地と周辺の埋設・供給ルートを調査','竣工図と現況を照合。隠蔽部や石綿等の事前調査範囲を専門担当と整理','coord'],
+['撤去・保護','既設埋設物の存置・撤去範囲を明示','残す回路や配管と撤去範囲を区別し、蔵書や集会備品を養生','buried'],
+['照明・LED化','机上や書架面の照明と器具支持を計画','既設下地・回路・調光方式と交換器具の適合性を照合。非常用は別に確認','light'],
+['電源','幹線経路と盤の容量を計画','既存負荷と予備回路を調査。停電範囲を分け貸出端末の復旧を調整','distpanel'],
+['空調・換気','室用途、人数、静けさを考慮して計画','既設風道の再利用可否と休館中の機器搬出経路を確認','erv'],
+['天井・内装','設備支持と開口を同じ図面で調整','天井の部分復旧範囲、既設支持と点検口の変更を協議','sysceil'],
+['施設利用者','開館前に利用動線と案内を点検','集会予約、返却窓口、仮設動線と騒音時間帯を施設側と調整','coord'],
+['工事中の安全','仮囲いと搬入経路を計画','利用者と作業区画の分離、避難経路の確保を工区ごとに確認','exit-sign'],
+['完成検査','設備の単独試験と連動試験を実施','更新設備と残した設備の連動、復旧範囲を含めて試験','test-light'],
+['完成図書','系統図と取扱説明書、試験記録を引渡し','既存図へ撤去・残置・新設を反映し保守履歴を更新','change']]
+main.innerHTML=link('buildings','建築物一覧')+'<h1>公民館・図書館</h1><p>新築と改修の比較案 ・ 独立校閲前。順序や休館の要否は案件ごとに協議します。</p>'+items.map(([title,a,b,k])=>'<article class="card"><h2>'+title+'</h2>'+paired('<b>新築</b><p>'+a+'</p>','<b>改修</b><p>'+b+'</p>')+link('lesson/'+k,find(k).title,null,'soft')+'</article>').join('')
+}
 
 window.onhashchange = render;
 window.onpagehide = () => {
@@ -13261,7 +13577,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.9.0")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.10.0")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();

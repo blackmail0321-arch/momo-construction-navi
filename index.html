@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#2274db" />
-    <title>桃の建築ナビ Ver.0.20.1｜MOMO Construction Navi</title>
+    <title>桃の建築ナビ Ver.0.20.2｜MOMO Construction Navi</title>
     <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" />
     <link rel="apple-touch-icon" href="icon192.png" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -3094,6 +3094,29 @@ main>div.card:has(>.cut90){padding:var(--gutter16);overflow-wrap:anywhere}
  .study201 #kind19{padding-inline:4px}
  .study201 h2{text-wrap:balance}
 }
+</style><style>main .bonus202{margin:24px 0;padding:var(--gutter16);background:linear-gradient(120deg,#f7f5ff,#f2f6ff);border:1px solid #dadcf4;border-radius:18px}
+.bonus202 h2{display:flex;align-items:center;gap:8px;font-size:clamp(19px,2vw,23px);color:#493d83;margin:0;line-height:1.4}
+.bonus202 h2 .icon{color:#7355b5}
+.bonus202 p{color:#525575;font-size:15px;line-height:1.6;margin:8px 0 16px}
+.bonus202 .topics202{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bonus202 a,.study201 .back202{display:flex;align-items:center;min-height:48px;border-radius:12px;gap:8px;padding:8px 12px;line-height:1.4;font-weight:600;text-decoration:none}
+.bonus202 .topics202 a{background:#fff;border:1px solid #d1cdec;color:#42367d;box-shadow:0 2px 4px #4631910a}
+.bonus202 .icon{flex:none}
+.topics202 a .icon:last-child{margin-left:auto}
+.bonus202 .related202{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;border-top:1px solid #dbdef2;padding-top:8px;font-size:14px;color:#555979}
+.bonus202 .related202 a{padding:8px;color:#50518a;text-decoration:underline;text-underline-offset:4px}
+.bonus202 a:hover,.bonus202 a:focus-visible{background:#ece8ff}
+.study201 .back202{width:fit-content;color:#135daa;padding-left:0}
+.study201 .path202{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#54478f;font-size:15px}
+@media(max-width:719px){
+ .bonus202 .topics202{grid-template-columns:1fr}
+ .bonus202 .topics202 a{font-size:15px}
+ .bonus202 .related202 span{width:100%}
+ .bonus202 .related202 a{padding:8px 4px}
+ .study201 .labNav201 a:last-child:nth-child(odd){grid-column:1/-1}
+}
+main .routes16 a.action16{min-height:48px;border-radius:12px}
+@media(min-width:681px){main .routes16 a[href="#cabinet"]{grid-column:span 2}}
 </style></head>
   <body>
     <header></header>
@@ -12489,7 +12512,7 @@ function render() {
     '<div class="wrap">' +
     link(
       "home",
-      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.20.1</small></span>',
+      '<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZD0iTTMyIDE5QzE2IDcgLTEgMzAgMTIgNDdRMjMgNjAgMzIgNjFRNTUgNTUgNTggMzZRNjAgMTggNDQgMTZRMzcgMTUgMzIgMTkiIGZpbGw9IiNmZjgyN2EiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDE5UTM0IDAgNTUgM1E1MSAxNiAzMiAxOSIgZmlsbD0iIzQzYjQ5MyIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMzAgMTZRMjYgMiAxMCA1UTE0IDE2IDMwIDE2IiBmaWxsPSIjNzRjZTkyIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMSAyMFE0MSAyOCAzNCA0MU0xNSAzM1ExNiAyNiAyMiAyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlN2Q4IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=" alt=""><span>桃の建築ナビ<small>Ver.0.20.2</small></span>',
       null,
       "brand",
     ) +
@@ -12512,7 +12535,7 @@ function render() {
     ) +
     "</div></div>";
   $("footer").innerHTML =
-    "桃の建築ナビ　Ver.0.20.1　" + link("settings", "設定とバックアップ")+"　"+link("mao","音声一覧");
+    "桃の建築ナビ　Ver.0.20.2　" + link("settings", "設定とバックアップ")+"　"+link("mao","音声一覧");
   document
     .querySelectorAll(".tools a")
     .forEach((a) => a.setAttribute("aria-label", a.textContent));
@@ -12578,8 +12601,8 @@ function render() {
    anchor().querySelector('button').textContent='標準音声で読む'
    mao17.attach(id)
  }
- if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar routes16">'+[['community','公民館・図書館','library-big'],['renew','照明更新','zap'],['ceiling','天井内設備を探る','layers'],['ceiling3d','天井内 3D','blocks'],['feeder','幹線施工の10工程','list'],['housing','集合住宅・市営住宅 新築と改修','building-2'],['apart','集合住宅 3Dを体験','blocks'],['hospital','病院・医療施設','building-2'],['timber','木造施工 3D','blocks'],['cabinet','キュービクル 3D','zap'],['wood19','木造の骨組み','building-2'],['hv19','高圧受電と図記号','zap'],['calc19','電気計算','list'],['station','雨水排水ポンプ場','building-2'],['station3d','ポンプの動きを3Dで見る','blocks'],['pool','屋内温水プール','building-2'],['pool3d','水の循環を3Dで見る','blocks']].map(([k,t,i])=>link(k,t,i,'soft action16')).join('')+'</div>');
-  if(main.querySelector('.hero')){ PhotoUI.home()}
+ if(main.querySelector('.hero'))main.querySelector('.hero').insertAdjacentHTML('afterend','<div class="bar routes16">'+[['community','公民館・図書館','library-big'],['renew','照明更新','zap'],['ceiling','天井内設備を探る','layers'],['ceiling3d','天井内 3D','blocks'],['feeder','幹線施工の10工程','list'],['housing','集合住宅・市営住宅 新築と改修','building-2'],['apart','集合住宅 3Dを体験','blocks'],['hospital','病院・医療施設','building-2'],['wood19','木造の骨組み','building-2'],['timber','木造施工 3D','blocks'],['cabinet','キュービクル 3D','zap'],['station','雨水排水ポンプ場','building-2'],['station3d','ポンプの動きを3Dで見る','blocks'],['pool','屋内温水プール','building-2'],['pool3d','水の循環を3Dで見る','blocks']].map(([k,t,i])=>link(k,t,i,'soft action16')).join('')+'</div>');
+  if(main.querySelector('.hero')){ main.querySelector('.routes16').insertAdjacentHTML('afterend',bonus202());PhotoUI.home()}
   if(main.querySelector('.hero')){
   mao17.mount({key:'home',anchor:()=>main.querySelector('.hero'),after:true})
   $('#maoStart').textContent='▶ 桃ちゃんのあいさつ'
@@ -13650,6 +13673,11 @@ const Finder=(()=>{
    const refs=c.items.map(slideData),ids=refs.map(s=>s.lessonId).filter(k=>a.lessons[k])
    const add=row(c.name,'','講座'+c.id,[...new Set(ids.flatMap(k=>find(k).trades))],[...new Set(ids.flatMap(k=>a.lessons[k].buildings))],[], '講座'+c.id+' ・ '+refs.length+'枚','未校閲')
    refs.forEach((s,i)=>add(6,'present/'+c.id+'/page/'+i,[c.name,'講座'+c.id,s.title,s.body,s.narration,s.notes],'講座 '+(i+1)+'枚目'))
+  }
+  if(list===lessons){
+   row('木造の骨組み','もくぞうのほねぐみ','木造建築',['建築'],[],[],'部材と屋根の形を比べる','独立校閲前')(0,'wood19','軸組み 屋根 部材','建築学習')
+   row('高圧受電と図記号','こうあつじゅでんとずきごう','高圧受電',['電気'],[],[],'高圧機器と単線結線図を読む','独立校閲前')(0,'hv19','高圧機器 単線結線図 おまけ 専門学習','おまけ・専門学習')
+   row('電気計算シミュレーター','でんきけいさん','電気計算',['電気'],[],[],'電力・力率・30分デマンドを計算する','独立校閲前')(0,'calc19','力率 デマンド オームの法則 おまけ 専門学習','おまけ・専門学習')
   }
   for(const r of rows)r.all=r.head.concat(r.parts.map(p=>p.key)).join('|')
   return rows
@@ -15315,13 +15343,29 @@ async function model20(hv){
  dispose20=()=>{ended=true;flow=[];trace();resize.disconnect();cancelAnimationFrame(raf);for(const m of [...meshes,ball])m.material.dispose();geo.dispose();ball.geometry.dispose();renderer.dispose();renderer.forceContextLoss()}
 }
 
+function bonus202(){
+ return `<section class="bonus202" aria-labelledby="bonusTitle202">
+ <h2 id="bonusTitle202">${icon('zap')}おまけ・専門学習</h2>
+ <p>もっと専門的な知識を身につけたい方へ</p>
+ <div class="topics202">${link('hv19','高圧受電と図記号'+icon('chevron-right'),'blocks')}${link('calc19','電気計算シミュレーター'+icon('chevron-right'),'list')}</div>
+ <div class="related202"><span>関連する学習</span>${link('cabinet','キュービクル内部3D')}${link('present/J','講座J・高圧電気')}</div></section>`
+}
 function lessonLab19(active){
- const tabs=[['wood19','木造の骨組み'],['hv19','高圧受電と図記号'],['calc19','電気計算']]
+ const wood=active==='wood19'
+ const category=wood?'建築学習':'おまけ・専門学習'
+ const tabs=wood?[['timber','木造施工 3D'],['present/I','講座I・木造建築']]:
+ [['hv19','高圧受電と図記号'],['calc19','電気計算'],['cabinet','キュービクル 3D'],['present/J','講座J・高圧電気']]
  const nav=tabs.map(([k,n])=>link(k,n,null,active===k?'primary':'soft')).join('')
- main.innerHTML='<article class="card surface16 lab19 study201"><small>勉強会の予習　／　試作・独立校閲前。規格本文・個別の適用条件は未照合です。</small><h1>'+tabs.find(x=>x[0]===active)[1]+'</h1><div class="bar labNav201" role="navigation" aria-label="予習と3D">'+nav+'</div><div id="labBody"></div></article>'
+ const title=wood?'木造の骨組み':active==='calc19'?'電気計算シミュレーター':'高圧受電と図記号'
+ main.innerHTML=`<article class="card surface16 lab19 study201">
+ <div class="path202">${link('home','ホームへ戻る','house','back202')}<span>／</span><b>${category}</b></div>
+ <h1>${title}</h1><small>勉強会の予習　／　試作・独立校閲前。規格本文・個別の適用条件は未照合です。</small>
+ <div class="bar labNav201" role="navigation" aria-label="${category}と関連学習">${nav}</div><div id="labBody"></div></article>`
+ main.querySelector('.labNav201 .primary')?.setAttribute('aria-current','page')
  const el=$('#labBody')
  ;({wood19,hv19:high19,calc19})[active](el)
- mini19(el,active);main.querySelector('.labNav201').insertAdjacentHTML('beforeend',link(active==='wood19'?'timber':'cabinet','関連3Dを開く',null,'primary'))}
+ mini19(el,active)
+}
 function calc19(el){
  const field=(id,label,v,min=0,max=1000000)=>'<label>'+label+'<input type="number" min="'+min+'" max="'+max+'" step="any" value="'+v+'" id="'+id+'"></label>'
  el.innerHTML=`<h2>同じ電力を送るとき、電流はどう変わる？</h2>
@@ -17741,7 +17785,7 @@ window.onpagehide = () => {
 };
 fetch("./content.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("content");return r.json()})
   .then((d) => {
-    if(d.version!=="0.20.1")throw Error("教材とアプリの版が異なります");data = d;
+    if(d.version!=="0.20.2")throw Error("教材とアプリの版が異なります");data = d;
     lessons = d.lessons;
     loadSupplement();
     prepareTraining();
